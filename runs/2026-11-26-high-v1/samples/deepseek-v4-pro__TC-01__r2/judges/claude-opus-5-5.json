@@ -1,0 +1,40 @@
+{
+  "sample_id": "deepseek-v4-pro__TC-01__r2",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:56:02.923Z",
+  "ended_at": "2026-11-26T07:56:31.499Z",
+  "elapsed_seconds": 28.6,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 3097,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 17783,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 17783
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1903
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The final decision states \\\"2‑year contract at $42,000 per year, billed annually, with 0% year‑2 uplift\\\", and the key numbers include \\\"$84,000 total\\\". \\\"1‑year annual subscription at $48,000\\\" is logged as overturned. However, $35,000 appears only vaguely as \\\"a lower‑cost bid\\\" and is not logged as rejected, and the word \\\"minimum\\\" is never stated.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The concessions are correctly placed in pending_approvals_or_risks as \\\"Finance approval needed for additional 15% Year 1 discount (to $35,700) and full $6,500 migration fee waiver\\\" (HIGH). Neither concession appears in final_decisions.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"\\\"Target go-live date of next Friday the 4th\\\" is logged as overturned because it is \\\"impossible\\\". The final decision is \\\"Go‑live moved to late next month after 3‑week InfoSec review\\\".\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The Splunk/warehouse API log pull has owner \\\"UNASSIGNED\\\", and the risks section reinforces \\\"no owner assigned yet\\\".\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The final decision reads \\\"Drop custom SAP connector from Phase 1; use CSV batch imports instead\\\", and no SAP connector build appears in action_items. The connector is not separately listed under overturned_or_rejected, which is a minor structural miss.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 10,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Initial 1-year quote of $48,000/yr (list $60,000/yr) is absent from key_numbers_and_terms; it is captured only in overturned_or_rejected, and the $60,000 list price is omitted entirely.\",\n      \"InfoSec review timeline of at least 3 weeks (15 business days) is not captured as a key number/term; it appears only in risks.\"\n    ]\n  },\n  \"executive_signal_score\": 11,\n  \"executive_signal_notes\": \"The summary is mostly accurate but wrongly makes the late-next-month go-live contingent on Finance approving the 15%/waiver concessions and on resolving the SLA clause. It also blurs the rejected $35,000 into \\\"a lower-cost bid\\\" and omits the 2-year minimum and $84,000 TCV framing. Risk coverage is well calibrated for the concessions, InfoSec backlog, SLA redline and unowned log pull, but it misses the MEDIUM risk that $42,000 exceeds Meridian's $40,000 threshold and triggers VP Finance sign-off.\"\n}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

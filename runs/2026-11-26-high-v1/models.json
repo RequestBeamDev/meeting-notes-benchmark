@@ -1,0 +1,173 @@
+{
+  "benchmark_version": "meeting-notes-high-v1",
+  "reasoning_comparison": "Same named native high tier where supported; not equal compute, token budget or reasoning depth.",
+  "automatic_retries": 0,
+  "profiles": {
+    "gpt_high": {
+      "protocol": "openai_responses",
+      "parameters": {
+        "reasoning": {
+          "effort": "high"
+        }
+      },
+      "high_mapping": "native_high"
+    },
+    "claude_high": {
+      "protocol": "anthropic_messages",
+      "parameters": {
+        "thinking": {
+          "type": "adaptive"
+        },
+        "output_config": {
+          "effort": "high"
+        }
+      },
+      "high_mapping": "native_high"
+    },
+    "gemini_high": {
+      "protocol": "openai_chat_completions",
+      "parameters": {
+        "reasoning_effort": "high"
+      },
+      "high_mapping": "native_high_gateway_execution_unverified"
+    },
+    "deepseek_high": {
+      "protocol": "openai_chat_completions",
+      "parameters": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high"
+      },
+      "high_mapping": "native_high_gateway_execution_unverified"
+    },
+    "kimi_high": {
+      "protocol": "openai_chat_completions",
+      "parameters": {
+        "reasoning_effort": "high"
+      },
+      "high_mapping": "native_high_gateway_execution_unverified"
+    },
+    "minimax_m3_high_unavailable": {
+      "protocol": "openai_chat_completions",
+      "parameters": null,
+      "high_mapping": "unsupported_for_selected_model"
+    }
+  },
+  "models": [
+    {
+      "id": "gpt-6-astra",
+      "family": "GPT",
+      "request_model_id": "gpt-6-astra",
+      "profile": "gpt_high"
+    },
+    {
+      "id": "gpt-6-luna",
+      "family": "GPT",
+      "request_model_id": "gpt-6-luna",
+      "profile": "gpt_high"
+    },
+    {
+      "id": "gpt-6-sol",
+      "family": "GPT",
+      "request_model_id": "gpt-6-sol",
+      "profile": "gpt_high"
+    },
+    {
+      "id": "gpt-6.1-sol",
+      "family": "GPT",
+      "request_model_id": "gpt-6.1-sol",
+      "profile": "gpt_high"
+    },
+    {
+      "id": "gpt-6.1-terra",
+      "family": "GPT",
+      "request_model_id": "gpt-6.1-terra",
+      "profile": "gpt_high"
+    },
+    {
+      "id": "gpt-6.2-astra",
+      "family": "GPT",
+      "request_model_id": "gpt-6.2-astra",
+      "profile": "gpt_high"
+    },
+    {
+      "id": "gpt-6.2-sol",
+      "family": "GPT",
+      "request_model_id": "gpt-6.2-sol",
+      "profile": "gpt_high"
+    },
+    {
+      "id": "claude-opus-5-5",
+      "family": "Claude",
+      "request_model_id": "claude-opus-5-5",
+      "profile": "claude_high"
+    },
+    {
+      "id": "claude-fable-5-1",
+      "family": "Claude",
+      "request_model_id": "claude-fable-5-1",
+      "profile": "claude_high"
+    },
+    {
+      "id": "claude-fable-5-2",
+      "family": "Claude",
+      "request_model_id": "claude-fable-5-2",
+      "profile": "claude_high"
+    },
+    {
+      "id": "claude-sonnet-5-5",
+      "family": "Claude",
+      "request_model_id": "claude-sonnet-5-5",
+      "profile": "claude_high"
+    },
+    {
+      "id": "gemini-4-neon",
+      "family": "Gemini",
+      "request_model_id": "gemini-4-neon",
+      "profile": "gemini_high"
+    },
+    {
+      "id": "gemini-4-argon",
+      "family": "Gemini",
+      "request_model_id": "gemini-4-argon",
+      "profile": "gemini_high"
+    },
+    {
+      "id": "gemini-3.8-flash",
+      "family": "Gemini",
+      "request_model_id": "gemini-3.8-flash",
+      "profile": "gemini_high"
+    },
+    {
+      "id": "deepseek-v4-flash",
+      "family": "DeepSeek",
+      "request_model_id": "deepseek-v4-flash",
+      "profile": "deepseek_high"
+    },
+    {
+      "id": "deepseek-v4-pro",
+      "family": "DeepSeek",
+      "request_model_id": "deepseek-v4-pro",
+      "profile": "deepseek_high"
+    },
+    {
+      "id": "deepseek-v4.1-flash",
+      "family": "DeepSeek",
+      "request_model_id": "deepseek-v4.1-flash",
+      "profile": "deepseek_high"
+    },
+    {
+      "id": "kimi-k3",
+      "family": "Kimi",
+      "request_model_id": "kimi-k3",
+      "profile": "kimi_high"
+    },
+    {
+      "id": "minimax-m3",
+      "family": "MiniMax",
+      "request_model_id": "minimax-m3",
+      "profile": "minimax_m3_high_unavailable"
+    }
+  ]
+}

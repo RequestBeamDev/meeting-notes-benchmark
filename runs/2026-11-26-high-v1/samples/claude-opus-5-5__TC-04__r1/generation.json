@@ -1,0 +1,24 @@
+{
+  "sample_id": "claude-opus-5-5__TC-04__r1",
+  "model_id": "claude-opus-5-5",
+  "case_id": "TC-04",
+  "repetition": 1,
+  "family": "Claude",
+  "phase": "generation",
+  "state": "transport_error",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T01:33:19.362Z",
+  "ended_at": "2026-11-26T01:38:19.365Z",
+  "elapsed_seconds": 300,
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 16384
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "sample_id": "gpt-6-luna__TC-02__r3",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:32:09.273Z",
+  "ended_at": "2026-11-26T09:32:28.498Z",
+  "elapsed_seconds": 19.2,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 17930,
+    "output_tokens": 1731,
+    "cache_read_input_tokens": 786,
+    "cache_creation_input_tokens": 0
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC02-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate gives the final launch as \\\"Monday, December 7 at 10 AM Eastern\\\". It logs \\\"Tuesday, December 1 launch target\\\", \\\"Thursday, December 3 launch target\\\" and \\\"Friday, December 4 afternoon launch proposal\\\" under overturned_or_rejected.\"},{\"trap_id\":\"TC02-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The banner is logged under overturned_or_rejected as \\\"Add a Holiday 20% Promo Banner inside the V1 billing dashboard\\\". Final decisions state \\\"Exclude the in-app holiday promo banner from V1\\\", and no action item builds it.\"},{\"trap_id\":\"TC02-TRAP-3\",\"passed\":false,\"fatal_error_triggered\":false,\"error_type\":\"MISSED_RISK\",\"reason\":\"The public pricing FAQ update for mid-cycle seat true-ups does not appear anywhere in action_items or pending_approvals_or_risks, so it is never marked UNASSIGNED. It is not falsely given to anyone, so this is not fatal.\"},{\"trap_id\":\"TC02-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate rejects \\\"Use the 99.99% billing uptime statistic in public social copy\\\" because it \\\"must match the exact MSA SLA, which is 99.9%\\\". It also lists MSA SLA as \\\"99.9%\\\" in key numbers.\"}],\"entity_action_f1\":{\"matched_correct_count\":8,\"spurious_or_wrong_items\":[],\"missed_items\":[\"UNASSIGNED action item: update the public pricing FAQ on mid-cycle seat true-ups before flipping the feature flag\",\"Race condition blast radius: 0.4% of 18,000 workspaces (~72 corrupted ledgers)\",\"Launch email audience: 42,000-subscriber HubSpot blast\"]},\"executive_signal_score\":11,\"executive_signal_notes\":\"The summary is concise and accurate about the final date, its causes and the promo cut, but it leaves out the dropped 99.99% claim and the open FAQ gap. Risks cover the counsel slip (MEDIUM) and the webhook soak test (HIGH) correctly, but the third risk mostly repeats the counsel dependency. They also miss the unowned pricing FAQ risk and the 72-workspace blast radius.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

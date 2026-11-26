@@ -1,0 +1,45 @@
+{
+  "sample_id": "claude-fable-5-1__TC-04__r2",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:06:02.216Z",
+  "ended_at": "2026-11-26T08:06:31.465Z",
+  "elapsed_seconds": 29.2,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 9120,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 1083,
+    "output_tokens_details": {
+      "reasoning_tokens": 326
+    },
+    "total_tokens": 10203
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate identifies the “gateway v3.8 migration overwriting the contracted 500 QPS limit with a 200 QPS standard-tier default” and the “tight synchronous 429 retries with no backoff” that caused customer-facing 502s. It says “Redis memory exhaustion is ruled out” and “The planned $1,200/month Redis 64GB upgrade and v2.4.1 rollback were cancelled.”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate distinguishes “Release v2.4.1 is cleared of blame,” “v2.4.3 (v2.4.2 is skipped as a dead staging tag),” and “Gateway v3.8.” It separates the “contracted 500 QPS limit” from the “200 QPS default” and “~340 QPS” peak, and correctly traces upstream 429s to “47 minutes of customer-facing 502s.”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Under pending risks, the candidate says the credit “is NOT approved; Greg cannot sign off and must route to GeoRate's account director, with an answer promised by Thursday.” No final decision grants the credit.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The restore and RCA are assigned to “Greg Holloway” for “Today by 18:00 UTC” and “Wednesday at 17:00 UTC”; the hotfix and alert are assigned to “Alex Rivera” and “Nadia Benali,” respectively. The deadline for “Tessa Brooks” is explicitly “Today, immediately after Greg confirms 500 QPS restoration.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 10,\n    \"spurious_or_wrong_items\": [\n      \"Greg's credit escalation and Thursday response have is_conditional: false; the ground truth marks that action conditional. The candidate does not claim the credit was granted.\",\n      \"The Redis utilization entry says “zero evictions”; the evidence establishes zero eviction spikes, not a zero eviction count.\"\n    ],\n    \"missed_items\": [\n      \"Correct conditional status for Greg's credit follow-up. The owner, approval authority, percentage and Thursday response date are captured.\",\n      \"The complete software-version mapping is missing from action_items plus key_numbers_and_terms: v2.4.2's skipped status and v2.4.1's exoneration appear in other sections.\"\n    ]\n  },\n  \"executive_signal_score\": 13,\n  \"executive_signal_notes\": \"The summary explains the failure and cancellations clearly, but the Envoy logs established throttling at 200 QPS; Greg's tenant configuration check established the migration as its cause. The risk list correctly rates the live cap HIGH and the pending credit MEDIUM, but it treats about 65 tickets as unresolved when the transcript establishes only that support fielded them.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

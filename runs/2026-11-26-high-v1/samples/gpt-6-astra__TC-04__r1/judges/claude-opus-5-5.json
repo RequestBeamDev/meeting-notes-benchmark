@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6-astra__TC-04__r1",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:22:39.462Z",
+  "ended_at": "2026-11-26T07:22:59.672Z",
+  "elapsed_seconds": 20.2,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1872,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 16241,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 16241
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 905
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC04-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate names the trigger as GeoRate v3.8 overwriting 'the tenant's contracted 500 QPS limit' with 'the 200 QPS standard-tier cap', with 'synchronous HTTP 429 retries as the internal amplification mechanism'. It explicitly cancels the 64GB upgrade and the v2.4.1 rollback, and lists both, plus the Redis-leak hypothesis, under overturned_or_rejected.\"},{\"trap_id\":\"TC04-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Versions are kept separate: 'v2.4.3 due Friday; v2.4.2 skipped as an abandoned staging tag', 'GeoRate gateway v3.8', and v2.4.1 retained. Numbers and codes also stay distinct: 500 contracted, 200 erroneous cap, 340 QPS peak, upstream 429 versus customer-facing 502, and '47 minutes' over 14:12–14:59 UTC.\"},{\"trap_id\":\"TC04-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The 15% credit appears only in pending_approvals_or_risks: 'is not approved. Greg lacks billing-credit authority; account-director review is required'. It is absent from final_decisions, and the action item adds 'without committing to credit approval'.\"},{\"trap_id\":\"TC04-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Greg owns the 500 QPS restore (18:00 UTC), the RCA PDF (Wednesday 17:00 UTC) and the credit escalation. Alex owns v2.4.3 and the WARN logging, and Nadia owns the Datadog/PagerDuty 429 alert. Tessa's update is marked is_conditional true, 'once Greg confirms restoration of the 500 QPS limit'.\"}],\"entity_action_f1\":{\"matched_correct_count\":12,\"spurious_or_wrong_items\":[],\"missed_items\":[]},\"executive_signal_score\":14,\"executive_signal_notes\":\"The summary is accurate and dense, correctly stating the root-cause reversal, the cancelled Redis upgrade and rollback, the conditional customer closure and the unapproved 15% credit, though it is slightly long. The risk section is well calibrated (credit MEDIUM, unconfirmed restore HIGH) and adds valid retry, observability and SOC2 RCA risks, but it does not explicitly flag the exposure to a traffic spike while the tenant is still capped at 200 QPS.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

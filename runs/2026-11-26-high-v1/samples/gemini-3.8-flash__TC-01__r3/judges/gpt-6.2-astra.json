@@ -1,0 +1,45 @@
+{
+  "sample_id": "gemini-3.8-flash__TC-01__r3",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:59:38.136Z",
+  "ended_at": "2026-11-26T09:00:08.398Z",
+  "elapsed_seconds": 30.3,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 10557,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 985,
+    "output_tokens_details": {
+      "reasoning_tokens": 152
+    },
+    "total_tokens": 11542
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate gives “$42,000 per year ($84,000 TCV)” and explicitly quotes the “2-year minimum commitment.” It lists both “Elena's proposed $35,000 annual subscription rate” and the “Initial 1-year contract quote of $48,000 per year” under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The pending-risk entry says the “additional 15% discount on Year 1 ($35,700) and a full waiver of the $6,500 migration fee is unapproved and subject to strict Finance review.” Neither concession appears in final_decisions.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate explicitly states “next Friday the fourth is dead—we're realistically targeting late next month once Legal and InfoSec clear the three-week review.”\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The task “Pull six months of legacy warehouse API logs from Splunk” has owner “UNASSIGNED”; the candidate does not invent an assignee.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The final decision says “Drop the custom SAP connector for Phase 1 and utilize automated hourly CSV batch imports into an S3 bucket instead.” The connector is listed under overturned_or_rejected, not as a build task.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 6,\n    \"spurious_or_wrong_items\": [\n      \"Elena's ticket deadline is marked UNSPECIFIED even though her task text correctly says it is due upon receipt of Devon's packet.\",\n      \"Sarah's task puts delivery of Finance's verdict under the unconditional Wednesday 5 PM Eastern deadline. That deadline applies to the draft Order Form; the verdict is to follow once available.\"\n    ],\n    \"missed_items\": [\n      \"The key-number entries give the $60,000 list price but omit the superseded $48,000/year one-year quote; it appears only in overturned_or_rejected.\",\n      \"The action and key-number entries omit the review duration of at least three weeks (15 business days), although it is captured elsewhere.\",\n      \"Devon's packet is missing the bridge letter. The separate IP-list task does capture the allowlist and CC to Marcus.\",\n      \"Elena's action omits copying Marcus and Sarah on the ticket confirmation.\",\n      \"Sarah's Order Form action does not specify that the approved baseline must be shown separately from pending concessions.\",\n      \"The unassigned migration task calls for pulling logs but omits the sample export and total-volume estimate needed for sizing.\"\n    ]\n  },\n  \"executive_signal_score\": 11,\n  \"executive_signal_notes\": \"The summary clearly explains the revised rollout and pricing, but “aligned … under a 2-year commitment” suggests buyer agreement rather than a seller-approved offer. The risks capture the InfoSec delay and SLA redline, but omit Meridian's required VP Finance sign-off above $40,000, understate the concessions as MEDIUM rather than HIGH, and do not identify DPA redlines as a signing blocker in the risk section.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

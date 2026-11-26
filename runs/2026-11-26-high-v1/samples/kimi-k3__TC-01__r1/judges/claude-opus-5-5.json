@@ -1,0 +1,40 @@
+{
+  "sample_id": "kimi-k3__TC-01__r1",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:19:48.283Z",
+  "ended_at": "2026-11-26T07:20:11.664Z",
+  "elapsed_seconds": 23.4,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2628,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 19101,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 19101
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1533
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate logs 'Final approved pricing: $42,000 per year on a 2-year minimum term billed annually, $84,000 total contract value, 0% price increase in year two' as a final decision. It also lists '$48,000/year 1-year quote (superseded)' and '$35,000 annual rate requested by Elena' under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The summary says the 15% discount and $6,500 waiver were 'NOT approved on the call and is pending CloudPulse Finance review'. pending_approvals_or_risks lists it as HIGH: 'Sarah lacks authority and must take it to Finance with no promises', and it does not appear in final_decisions.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"'Go-live next Friday (the 4th), ten days out' appears under overturned_or_rejected with the 15-business-day InfoSec reason. The final decision reads 'Go-live target revised to late next month, contingent on Legal and InfoSec clearing the three-week review'.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The action item 'Pull a 50MB sample export plus total GB estimate of the last six months of legacy Splunk warehouse API logs' has owner 'UNASSIGNED', matching Marcus's 'Somebody on our side needs to pull...'.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"'Custom SAP ECC connector (RFC bridge / MuleSoft middleware) in Phase 1' is logged under overturned_or_rejected. 'CSV batch import via S3 adopted instead' is a final decision, and no SAP connector build appears in action_items.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 12,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": []\n  },\n  \"executive_signal_score\": 13,\n  \"executive_signal_notes\": \"The summary is accurate and concise and correctly separates the approved $42K/2-year baseline from the pending concessions. However, it overstates that Meridian 'accepted' the offer, when Meridian still needs VP Finance sign-off, and it omits the mid-December signing target. Risk coverage is strong, but the SLA termination redline is rated MEDIUM despite Sarah calling it not a dealbreaker, and the VP Finance trigger is not tied explicitly to the $42K price still exceeding the $40K threshold.\"\n}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

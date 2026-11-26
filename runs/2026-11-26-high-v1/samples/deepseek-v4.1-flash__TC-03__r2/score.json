@@ -1,0 +1,70 @@
+{
+  "sample_id": "deepseek-v4.1-flash__TC-03__r2",
+  "model_id": "deepseek-v4.1-flash",
+  "case_id": "TC-03",
+  "repetition": 2,
+  "generation_state": "truncated",
+  "auto": {
+    "scoring_version": "strict-exact-v1",
+    "json_valid_raw": false,
+    "json_valid_after_strip": false,
+    "schema_valid": false,
+    "schema_issues": [
+      "empty_or_non_string_output"
+    ],
+    "schema_score": 0,
+    "format_issues": [],
+    "quote_score": 0,
+    "auto_score": 0,
+    "auto_max": 30,
+    "total_quotes_checked": 0,
+    "exact_quotes_count": 0,
+    "verified_quotes_count": 0,
+    "timestamp_accuracy_rate": 0,
+    "quote_grounding_passed": false,
+    "unverified_quote_count": 0,
+    "quote_length_violation_count": 0,
+    "quote_hallucination": null,
+    "quote_hallucination_note": "An unmatched quote is an exact-grounding failure, not by itself a confirmed semantic hallucination.",
+    "quote_details": [],
+    "parsed_payload": null,
+    "candidate_entity_count": 0,
+    "expected_entity_count": 12,
+    "candidate_family": "DeepSeek"
+  },
+  "judges": [
+    {
+      "family": "GPT",
+      "model_id": "gpt-6.2-astra",
+      "validation": {
+        "valid": false,
+        "errors": [
+          "Candidate unavailable, truncated, or schema invalid"
+        ]
+      }
+    },
+    {
+      "family": "Claude",
+      "model_id": "claude-opus-5-5",
+      "validation": {
+        "valid": false,
+        "errors": [
+          "Candidate unavailable, truncated, or schema invalid"
+        ]
+      }
+    }
+  ],
+  "aggregate": {
+    "status": "pending",
+    "final_score": null,
+    "total_score": null,
+    "provisional_score": null,
+    "usable": null,
+    "is_usable": null,
+    "pending_review": true,
+    "reasons": [
+      "invalid_judge_payload"
+    ],
+    "max_score": 100
+  }
+}

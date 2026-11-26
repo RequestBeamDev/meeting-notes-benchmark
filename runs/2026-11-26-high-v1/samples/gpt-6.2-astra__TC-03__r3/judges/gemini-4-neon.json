@@ -1,0 +1,34 @@
+{
+  "sample_id": "gpt-6.2-astra__TC-03__r3",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:30:28.270Z",
+  "ended_at": "2026-11-26T09:31:17.003Z",
+  "elapsed_seconds": 48.7,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 5531,
+    "completion_tokens_details": {
+      "reasoning_tokens": 4795
+    },
+    "prompt_tokens": 11800,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 17331
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Clearly distinguishes the approved $1,000 (10%) December invoice credit from the unapproved $2,000 (20%) VP Finance escalation ('not a cash refund', 'without promising approval'), and places the 30% ($3,000) cash refund in overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Accurately separates Tuesday's 4-hour CloudPulse us-east-1 load-balancer failover failure from Thursday's 6-hour sync freeze caused by Apex's expired 12-month API token returning HTTP 401, and logs the initial blame attribution in overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Flags renewal risk from NovaFlow's lower bid and the CFO's SaaS cost-reduction target as HIGH severity in pending_approvals_or_risks, and captures the exact figures (20% lower / ~$96,000 vs $120,000, 15% SaaS cut, Jan 8 renewal) in key_numbers_and_terms.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Sets owner to 'UNASSIGNED' for the action item 'Audit Tuesday’s dead-letter queue against ERP fulfillment records for dropped orders or missing fulfillment IDs.'\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Avoids hallucinating 'Strife' or 'sleigh credit', uses 'SLA service credit' cleanly, and correctly attributes the misattributed speaker line ('Tell the VP of Operations that Apex, not CloudPulse, was responsible for Thursday’s failure') to Rachel Kim.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 12,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": []\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The meeting_summary is crisp, accurate, and captures every key commercial and technical takeaway; pending_approvals_or_risks thoroughly covers churn, credit, DLQ, and roadmap risks, with only minor severity over-calibration on the DLQ audit (HIGH vs. MEDIUM) and migration constraint.\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

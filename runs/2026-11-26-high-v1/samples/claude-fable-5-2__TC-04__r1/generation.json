@@ -1,0 +1,30 @@
+{
+  "sample_id": "claude-fable-5-2__TC-04__r1",
+  "model_id": "claude-fable-5-2",
+  "case_id": "TC-04",
+  "repetition": 1,
+  "family": "Claude",
+  "phase": "generation",
+  "state": "http_error",
+  "high_requested": true,
+  "http_status": 404,
+  "started_at": "2026-11-26T02:19:44.509Z",
+  "ended_at": "2026-11-26T02:19:44.854Z",
+  "elapsed_seconds": 0.3,
+  "response_model": null,
+  "finish_reason": null,
+  "truncated": false,
+  "usage": null,
+  "response_reasoning": null,
+  "output_text": "",
+  "request_params": {
+    "model": "claude-fable-5-2",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 16384
+  }
+}

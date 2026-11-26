@@ -1,0 +1,45 @@
+{
+  "sample_id": "kimi-k3__TC-04__r1",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:18:36.220Z",
+  "ended_at": "2026-11-26T07:18:52.615Z",
+  "elapsed_seconds": 16.4,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 7879,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 716,
+    "output_tokens_details": {
+      "reasoning_tokens": 33
+    },
+    "total_tokens": 8595
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The summary says the v3.8 migration “reset the tenant's contracted 500 QPS override to the 200 QPS default” and attributes the 429-to-502 cascade to “tight synchronous retries.” It rules out Redis exhaustion and states that “The Redis 64GB upgrade and v2.4.1 rollback were killed.”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate distinguishes “v2.4.1 is exonerated,” “Ship hotfix v2.4.3,” and “GeoRate gateway v3.8,” and separates the “contracted 500 QPS override,” “200 QPS default,” and peak “around 340 QPS.” It correctly describes “429s that the checkout workers converted into customer-facing 502s”; the skipped v2.4.2 tag is omitted, not confused with the hotfix.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Under pending risks, the candidate says the 15% credit “is not approved and requires GeoRate account director review.” It does not report an approved credit in final decisions.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The restore and RCA are assigned to “Greg Holloway” for “today by 18:00 UTC” and “Wednesday at 17:00 UTC,” respectively; “Alex Rivera” owns the hotfix and “Nadia Benali” owns the alert. The update is assigned to “Tessa Brooks” and is due “only after Greg confirms the 500 QPS cap is live.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 9,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Greg must escalate the 15% credit request to the account director today and return with a verdict by Thursday.\",\n      \"The software-version item omits v2.4.2, the skipped staging tag.\",\n      \"The error-code item omits the 5-second worker timeout that causes Envoy to return HTTP 502 after the upstream 429 retries.\"\n    ]\n  },\n  \"executive_signal_score\": 11,\n  \"executive_signal_notes\": \"The summary clearly explains the failure, the canceled work, and the recovery commitments. The risk list rates the unapproved credit HIGH rather than MEDIUM and omits Thursday’s decision date; it frames restoration as a status-page dependency rather than identifying the HIGH risk of another checkout failure if traffic exceeds 200 QPS before the override is verified.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

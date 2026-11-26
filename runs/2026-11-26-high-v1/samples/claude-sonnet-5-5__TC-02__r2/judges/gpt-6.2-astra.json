@@ -1,0 +1,45 @@
+{
+  "sample_id": "claude-sonnet-5-5__TC-02__r2",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:28:17.401Z",
+  "ended_at": "2026-11-26T08:28:49.749Z",
+  "elapsed_seconds": 32.3,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 9969,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 967,
+    "output_tokens_details": {
+      "reasoning_tokens": 353
+    },
+    "total_tokens": 10936
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC02-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate locks “Monday, December 7 at 10 AM Eastern” and explicitly rejects “Tuesday, December 1 (original plan),” “Thursday, December 3 (tentative interim date),” and “Friday, December 4 afternoon.”\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The rejected list names the “Holiday 20% Promo Banner inside the V3 billing dashboard.” Derek’s action is limited to the “marketing landing page and outbound emails instead of inside the billing app.”\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The pricing FAQ action has owner “UNASSIGNED” and deadline “Before the feature flag is flipped.”\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate says the claim “will not be used in the Monday LinkedIn/social copy” and identifies the contractual figure as the “MSA SLA of 99.9%.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 8,\n    \"spurious_or_wrong_items\": [\n      \"Carlos’s separate consent_metadata action gives the deadline as UNSPECIFIED rather than retaining the Wednesday EOD deadline on the ground-truth Backend deliverable.\",\n      \"Priya’s Friday visual sign-off is marked conditional; the ground truth records it as part of her committed Legal action.\"\n    ],\n    \"missed_items\": [\n      \"Carlos’s Backend action is incomplete: the test and report are assigned, but implementing the composite constraint and Redis locks appears only as a risk, not as his assigned fix.\",\n      \"Priya’s Thursday wording delivery is correctly committed, but her Friday afternoon staging sign-off is not captured with the expected commitment status.\",\n      \"The HubSpot launch email audience of 42,000 subscribers is missing.\"\n    ]\n  },\n  \"executive_signal_score\": 13,\n  \"executive_signal_notes\": \"The summary gives the locked date and explains why Tuesday and Thursday failed, but omits Engineering’s Friday veto and the California consent issue. The risk list correctly rates the soak test HIGH and the wording slip and unowned FAQ MEDIUM; its separate HIGH legal entry does not clearly distinguish the existing compliance block from the risk of delay.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

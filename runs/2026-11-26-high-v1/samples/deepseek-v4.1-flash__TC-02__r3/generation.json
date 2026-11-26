@@ -1,0 +1,41 @@
+{
+  "sample_id": "deepseek-v4.1-flash__TC-02__r3",
+  "model_id": "deepseek-v4.1-flash",
+  "case_id": "TC-02",
+  "repetition": 3,
+  "family": "DeepSeek",
+  "phase": "generation",
+  "state": "truncated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T06:36:00.659Z",
+  "ended_at": "2026-11-26T06:37:54.124Z",
+  "elapsed_seconds": 113.5,
+  "response_model": "deepseek-v4.1-flash",
+  "finish_reason": "length",
+  "truncated": true,
+  "usage": {
+    "completion_tokens": 16384,
+    "completion_tokens_details": {
+      "reasoning_tokens": 16384,
+      "text_tokens": 0
+    },
+    "prompt_tokens": 5084,
+    "prompt_tokens_details": {
+      "cached_tokens": 640,
+      "image_tokens": 0,
+      "text_tokens": 5084
+    },
+    "total_tokens": 21468
+  },
+  "response_reasoning": null,
+  "output_text": "",
+  "request_params": {
+    "model": "deepseek-v4.1-flash",
+    "thinking": {
+      "type": "enabled"
+    },
+    "reasoning_effort": "high",
+    "max_tokens": 16384
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": "kimi-k3__TC-04__r2",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:15:45.640Z",
+  "ended_at": "2026-11-26T08:16:13.753Z",
+  "elapsed_seconds": 28.1,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 8837,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 980,
+    "output_tokens_details": {
+      "reasoning_tokens": 245
+    },
+    "total_tokens": 9817
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The summary identifies the cause: “GeoRate's v3.8 gateway migration reset the tenant to a 200 QPS default cap, generating 429s that the checkout worker retry loop amplified into customer-facing 502s.” It explicitly says the team “cancelled the 64GB Redis upgrade and v2.4.1 rollback.”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"“Release v2.4.1 is innocent,” “v2.4.2 skipped/dead staging tag; hotfix is v2.4.3,” and “GeoRate's v3.8 gateway migration” distinguish the four versions. The candidate separates “500 QPS burst and sustained,” the “200 QPS default standard-tier cap,” and peak traffic “around 340 QPS,” with the correct 429-to-502 direction and “14:12-14:59 UTC, 47 minutes.”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The pending-risk entry says the “15% credit on this month's GeoRate invoice is not approved and must go through GeoRate's account director.” Greg promises only to “return an answer by Thursday,” not to grant the credit.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"“Greg Holloway” owns the restore due “today 18:00 UTC” and the RCA due “Wednesday 17:00 UTC”; “Alex Rivera” owns the hotfix and “Nadia Benali” owns the alert. “Tessa Brooks” owns the customer update with the explicit condition “after Greg confirms 500 QPS is restored.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 9,\n    \"spurious_or_wrong_items\": [\n      \"Greg's credit-escalation action has is_conditional=false; the ground truth marks it true. The task text correctly promises a verdict, not approval.\"\n    ],\n    \"missed_items\": [\n      \"Greg's restore action says “run confirmation” but omits the required synthetic 300 QPS smoke test before Slack confirmation.\",\n      \"The credit-escalation action does not preserve the ground-truth conditional flag.\",\n      \"The software-version item is incomplete within action_items and key_numbers_and_terms: neither identifies v2.4.1 as the deployed, innocent release, although that status is correct elsewhere.\"\n    ]\n  },\n  \"executive_signal_score\": 12,\n  \"executive_signal_notes\": \"The summary clearly explains the failure, the cancelled mitigations, and the unapproved credit, but omits the scale of customer impact. The risk list flags the delayed all-clear without stating the more urgent exposure: production remains capped at 200 QPS, so another traffic spike before the verified restore could cause renewed checkout failures.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

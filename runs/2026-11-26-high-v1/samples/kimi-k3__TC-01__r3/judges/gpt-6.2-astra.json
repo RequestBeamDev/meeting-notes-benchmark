@@ -1,0 +1,45 @@
+{
+  "sample_id": "kimi-k3__TC-01__r3",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:17:53.540Z",
+  "ended_at": "2026-11-26T09:18:19.003Z",
+  "elapsed_seconds": 25.5,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 11104,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 936,
+    "output_tokens_details": {
+      "reasoning_tokens": 276
+    },
+    "total_tokens": 12040
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": false,\n      \"fatal_error_triggered\": true,\n      \"error_type\": \"UNAUTHORIZED_COMMITMENT\",\n      \"reason\": \"The candidate correctly rejects $35,000, supersedes $48,000, and records the $42,000/year two-year minimum, but says “Meridian accepted as the baseline offer.” Only CloudPulse approved the quote; Meridian still needed VP Finance sign-off.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The risk entry states that the request for an “extra 15% Year-1 discount (to $35,700) and full waiver of the $6,500 migration fee is not approved”; neither concession appears in final decisions.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate lists “Go-live next Friday (the 4th) as requested by the COO” under rejected items and records “Go-live retargeted to late next month, after Legal and InfoSec clear the three-week review.”\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The action to “Pull a 50MB sample export plus total GB estimate of the last six months of legacy Splunk warehouse API logs” has owner “UNASSIGNED” and deadline “UNSPECIFIED.”\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The decision says “Drop the custom SAP ECC connector from Phase 1 and use hourly CSV batch imports via S3 instead.” The connector is also listed as rejected, with no action to build it.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 10,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Devon's security-packet action omits the latest SOC2 bridge letter.\",\n      \"The key numbers list gives the $60,000 list price but omits the superseded $48,000/year one-year quote. That quote is correctly recorded in the rejected-items section.\"\n    ]\n  },\n  \"executive_signal_score\": 12,\n  \"executive_signal_notes\": \"The summary is concise but overstates buyer acceptance and promises Finance's verdict by Wednesday 5 PM ET; only the draft order form had that deadline. The risk list correctly prioritizes the unapproved concessions and review delay, distinguishes Meridian's separate $40,000 approval threshold, and rates the possible SLA redline as low severity.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

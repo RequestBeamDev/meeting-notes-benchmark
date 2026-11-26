@@ -1,0 +1,40 @@
+{
+  "sample_id": "gemini-4-argon__TC-03__r2",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:45:18.899Z",
+  "ended_at": "2026-11-26T07:45:48.975Z",
+  "elapsed_seconds": 30.1,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2840,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 16617,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 16617
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1792
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate separates the approved 'automatic 10% ($1,000) SLA service credit to the December invoice' from the escalated 'additional 20% ($2,000) discretionary credit' marked 'no guarantee on approval yet'. It lists the '30% ($3,000) cash refund' as rejected and never says it was approved.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The summary attributes Tuesday's 4-hour outage to 'a us-east-1 load-balancer failover failure' and says Thursday's freeze 'was caused by the client's own expired production API token rather than CloudPulse'. The decisions and overturned lists also cite the HTTP 401 cause.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Pending risks flag a HIGH 'Severe renewal churn and downsell risk' citing the 'CFO mandated a 15% SaaS spend reduction' and a 'NovaFlow bundle proposal priced 20% lower ($96,000/year)'. The Jan 8 renewal and $120k ACV are included.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The dead-letter queue audit of 'approximately 140 order webhook payloads' has owner 'UNASSIGNED', and the risk text notes it has not been 'assigned an explicit owner ahead of Black Friday'.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate uses 'Stripe webhook' and 'SLA credit' throughout, with no 'Strife' or 'sleigh credit'. It correctly attributes the misattributed 'I'll tell my VP' line to Rachel Kim.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 12,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": []\n  },\n  \"executive_signal_score\": 12,\n  \"executive_signal_notes\": \"The summary is accurate on the credit split, root-cause split and deferred renewal, but it leaves out the NovaFlow competitor threat and 15% cost-cut mandate, which is the most important executive signal. The risk section covers all three ground-truth risks with correct severities, though it frames NovaFlow migration as 'rejected' and lists NovaFlow's technical gaps as a risk, which slightly understates the live churn threat.\"\n}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

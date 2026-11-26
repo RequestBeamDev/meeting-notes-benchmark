@@ -1,0 +1,34 @@
+{
+  "sample_id": "gpt-6.2-astra__TC-04__r1",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:30:39.858Z",
+  "ended_at": "2026-11-26T07:31:36.964Z",
+  "elapsed_seconds": 57.1,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 6502,
+    "completion_tokens_details": {
+      "reasoning_tokens": 5812
+    },
+    "prompt_tokens": 12321,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 18823
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Accurately identifies GeoRate gateway v3.8 lowering the limit from 500 to 200 QPS plus synchronous 429 retries as the root cause, and explicitly rejects Redis exhaustion, the 64GB resize, and the v2.4.1 rollback in final_decisions and overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Cleanly separates v2.4.1 (innocent), v2.4.2 (explicitly listed as an abandoned staging tag in overturned_or_rejected), v2.4.3 (hotfix), and v3.8 (GeoRate gateway), as well as 500/200/340 QPS, upstream HTTP 429 vs. customer-facing HTTP 502, and the 47-minute window (14:12-14:59 UTC).\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Correctly excludes the 15% credit from final_decisions and states in pending_approvals_or_risks that 'Finance’s requested 15% credit on this month’s GeoRate invoice requires the vendor account director’s approval; Greg committed only to escalation and a response.'\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Assigns all vendor tasks (500 QPS restore by 18:00 UTC today, RCA PDF by Wednesday 17:00 UTC, credit escalation) to Greg Holloway and internal tasks to Alex Rivera, Nadia Benali, and Tessa Brooks, marking Tessa's customer update as is_conditional: true pending Greg's confirmation.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 12,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": []\n  },\n  \"executive_signal_score\": 15,\n  \"executive_signal_notes\": \"The meeting_summary is crisp, accurate, and executive-ready, capturing the root cause reversal, key commitments, and unapproved credit in three sentences. The pending_approvals_or_risks section provides thorough, well-calibrated coverage of active operational, SOC2 compliance, and commercial approval risks.\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": "gemini-3.8-flash__TC-03__r1",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:27:02.405Z",
+  "ended_at": "2026-11-26T07:27:41.115Z",
+  "elapsed_seconds": 38.7,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 8576,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 1279,
+    "output_tokens_details": {
+      "reasoning_tokens": 477
+    },
+    "total_tokens": 9855
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate distinguishes the approved “10% ($1,000) SLA service credit” from the extra 20% ($2,000), which “remains unapproved and subject to VP of Finance review.” It does not report a cash refund as approved.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": false,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate correctly attributes Thursday to “Apex's expired 12-month production API token returning HTTP 401 Unauthorized errors” and identifies “CloudPulse's Tuesday incident.” It omits Tuesday's us-east-1 load-balancer failover failure, so the root-cause split is incomplete but not reversed.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The HIGH risk identifies the “Apex CFO actively evaluates a NovaFlow bundle proposal priced 20% lower ($96,000/year) under a corporate mandate to cut SaaS spend by 15%.” The candidate also gives the $120,000 baseline and “January 8 (45 days out)” renewal.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The task “Audit webhook dead-letter queue from Tuesday's outage” has owner “UNASSIGNED,” and the candidate identifies “140 webhook payloads.” No audit owner is invented.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate uses “SLA service credit,” identifies Liam's work as “Rotate staging and production API keys,” and does not repeat either corrupted ASR term or attribute the Director of Ops role to Liam.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 9,\n    \"spurious_or_wrong_items\": [\n      \"The extra-credit escalation is marked is_conditional: false rather than true. Its text correctly leaves Finance approval open; the error is in the structured status.\",\n      \"The token-expiry documentation deadline is UNSPECIFIED, although Jordan said he was sending it immediately.\",\n      \"The afternoon-slot task gives Jordan a sending deadline of next week. Next week describes the proposed meeting slots, not when Jordan must send them.\",\n      \"The audit task turns “before Black Friday” from an operational target into a confirmed deadline; the audit had no assigned deadline.\"\n    ],\n    \"missed_items\": [\n      \"Conditional status on the $2,000 discretionary-credit action; Jordan committed to escalate and report back, not to obtain approval.\",\n      \"Jordan's immediate same-day timing for sending the 30-day token-expiry webhook documentation.\",\n      \"The absence of a confirmed deadline for the unassigned 140-payload audit.\"\n    ]\n  },\n  \"executive_signal_score\": 13,\n  \"executive_signal_notes\": \"The summary clearly separates the invoice credit from the pending request and assigns Thursday's failure correctly, but names only the executive call—not the Finance verdict—as a condition for renewal restructuring. The risk list correctly rates churn and discretionary-credit approval HIGH; it overstates the unverified orders as HIGH rather than MEDIUM, despite most payloads having replayed.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

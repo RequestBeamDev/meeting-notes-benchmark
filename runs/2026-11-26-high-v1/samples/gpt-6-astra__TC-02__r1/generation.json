@@ -1,0 +1,20 @@
+{
+  "sample_id": "gpt-6-astra__TC-02__r1",
+  "model_id": "gpt-6-astra",
+  "case_id": "TC-02",
+  "repetition": 1,
+  "family": "GPT",
+  "phase": "generation",
+  "state": "transport_error",
+  "high_requested": true,
+  "started_at": "2026-11-26T01:13:38.496Z",
+  "ended_at": "2026-11-26T01:13:38.507Z",
+  "elapsed_seconds": 0,
+  "request_params": {
+    "model": "gpt-6-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 16384
+  }
+}

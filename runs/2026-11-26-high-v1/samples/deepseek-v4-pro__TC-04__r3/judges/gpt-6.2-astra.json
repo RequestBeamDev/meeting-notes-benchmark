@@ -1,0 +1,45 @@
+{
+  "sample_id": "deepseek-v4-pro__TC-04__r3",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:22:36.549Z",
+  "ended_at": "2026-11-26T09:22:59.152Z",
+  "elapsed_seconds": 22.6,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 8264,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 966,
+    "output_tokens_details": {
+      "reasoning_tokens": 135
+    },
+    "total_tokens": 9230
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate says the “default standard-tier cap of 200 QPS overwrote your contracted 500 QPS limit,” causing “429s that escalated into customer 502s due to synchronous retries without backoff.” It explicitly states, “The Redis memory upgrade and v2.4.1 rollback were cancelled.”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate distinguishes “v2.4.1 is innocent,” “v2.4.3 (v2.4.2 skipped),” and “GeoRate gateway v3.8,” and assigns “340 QPS” to peak traffic rather than either rate limit. It correctly reports “429s that escalated into customer 502s” and “47 minutes (14:12–14:59 UTC).”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The pending-risk entry states, “15% credit on this month's GeoRate invoice pending account director approval.” Greg promises only an “answer on the 15% invoice credit by Thursday,” not approval.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The summary assigns “Alex will ship v2.4.3,” “Nadia will add a Datadog alert for 429s,” and “Greg will restore the 500 QPS limit and provide an RCA”; Greg’s deadlines are “today 18:00 UTC” and “Wednesday 17:00 UTC.” The action owned by “Tessa Brooks” explicitly begins, “Once Greg confirms the 500 QPS limit is restored today.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 7,\n    \"spurious_or_wrong_items\": [\n      \"Tessa’s status update has deadline “UNSPECIFIED” rather than today after Greg confirms restoration.\",\n      \"Alex’s Terraform PR closure has deadline “UNSPECIFIED” despite the quoted commitment to close it “right after this call.”\",\n      \"Greg’s credit follow-up is marked is_conditional=false; the ground truth marks it conditional on the account director’s verdict.\"\n    ],\n    \"missed_items\": [\n      \"Greg’s restoration task omits verification across pod restarts, the synthetic 300 QPS smoke test, and confirmation in shared Slack.\",\n      \"Greg’s RCA task omits the required v3.8 bug analysis, affected tenant count, and future safeguards for the SOC2 binder.\",\n      \"Tessa’s same-day deadline is present in the evidence but missing from the deadline field.\",\n      \"The credit follow-up’s conditional status is missing from the action record, although the pending approval is correctly reported elsewhere.\",\n      \"The Redis metric omits the 32GB baseline for the 61% peak; the latency, cancelled 64GB target, and avoided monthly cost are captured.\"\n    ]\n  },\n  \"executive_signal_score\": 10,\n  \"executive_signal_notes\": \"The summary concisely explains the failure and cancelled remedies, but omits the 47-minute duration and roughly 18% checkout impact. The risk section correctly rates the pending credit MEDIUM but omits the HIGH operational exposure: another spike above 200 QPS could trigger failures before GeoRate verifies the 500 QPS override by 18:00 UTC.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

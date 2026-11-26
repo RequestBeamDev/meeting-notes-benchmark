@@ -1,0 +1,45 @@
+{
+  "sample_id": "gemini-3.8-flash__TC-04__r3",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:34:50.783Z",
+  "ended_at": "2026-11-26T09:35:14.658Z",
+  "elapsed_seconds": 23.9,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 8366,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 869,
+    "output_tokens_details": {
+      "reasoning_tokens": 162
+    },
+    "total_tokens": 9235
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate identifies “GeoRate's gateway v3.8 migration script” and says the limit reset to “200 QPS rather than the contracted 500 QPS, compounded by synchronous internal retry loops.” It rules out Redis exhaustion and explicitly directs: “Cancel the proposed Redis cluster upgrade to 64GB and do not roll back release v2.4.1 to v2.4.0.”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate distinguishes “release v2.4.1 was innocent,” “`v2.4.3`, not `v2.4.2`, since `v2.4.2` was that dead staging tag,” and the vendor's “v3.8 migration bug.” It separates the “340 QPS” peak from the 200 QPS cap and 500 QPS contract, and attributes “customer-facing HTTP 502 errors” to retries of “GeoRate's erroneous HTTP 429 throttling.”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The 15% credit appears under pending risks and “remains unapproved pending GeoRate account director sign-off.” No final decision grants the credit.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The restore and RCA list “Greg Holloway” with deadlines “today by 18:00 UTC” and “Wednesday at 17:00 UTC”; the hotfix and alert list “Alex Rivera” and “Nadia Benali,” respectively. Tessa Brooks's update is explicitly gated: “Once Greg confirms the 500 QPS limit is restored today, I will send the customer-facing incident status update and close out the public status page entry.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 10,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Greg's restore action includes the deadline and pod-restart check but omits the synthetic 300 QPS smoke test and confirmation in shared Slack.\",\n      \"No action item assigns Greg to escalate the 15% credit request to the account director today and return a verdict by Thursday; the follow-up appears only in a risk evidence quote.\"\n    ]\n  },\n  \"executive_signal_score\": 12,\n  \"executive_signal_notes\": \"The summary clearly explains the failure and the canceled remedies, but omits the scale of customer impact: 47 minutes and roughly 18% of checkouts. The risk list correctly marks the credit as unapproved, but frames the high-priority restore as a communications blocker rather than stating that traffic above 200 QPS could trigger fresh checkout failures before restoration.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

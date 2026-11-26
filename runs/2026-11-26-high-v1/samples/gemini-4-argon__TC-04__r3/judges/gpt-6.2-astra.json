@@ -1,0 +1,45 @@
+{
+  "sample_id": "gemini-4-argon__TC-04__r3",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:03:20.820Z",
+  "ended_at": "2026-11-26T09:03:43.701Z",
+  "elapsed_seconds": 22.9,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 8965,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 876,
+    "output_tokens_details": {
+      "reasoning_tokens": 116
+    },
+    "total_tokens": 9841
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The summary identifies the full cause: a “GeoRate gateway v3.8 migration bug overwrote the contracted 500 QPS limit with a 200 QPS default cap, causing HTTP 429s that cascaded into customer-facing HTTP 502s due to tight synchronous retries in the checkout worker.” It explicitly says the team “ruled out initial hypotheses of a v2.4.1 memory leak and Redis memory exhaustion” and “canceled the $1,200/month 64GB Redis upgrade and v2.4.1 rollback.”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate distinguishes the retained “release v2.4.1” from “hotfix v2.4.3 (skipping dead staging tag v2.4.2)” and the vendor’s “gateway v3.8.” It separates “340 QPS peak” from the “500 QPS contracted Enterprise limit overwritten by 200 QPS default standard-tier cap,” identifies “HTTP 429s that cascaded into customer-facing HTTP 502s,” and gives “47 minutes (14:12 UTC to 14:59 UTC).”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The pending-risk entry calls the credit an “Unapproved request from Finance for a 15% SLA breach credit” and states that “Greg Holloway lacks commercial sign-off authority.” No final decision grants the credit.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"“Greg Holloway” owns the restore due “Today by 18:00 UTC” and RCA due “Wednesday at 17:00 UTC”; “Alex Rivera” owns the hotfix and “Nadia Benali” the alert. The “Tessa Brooks” action explicitly waits until “Greg confirms the 500 QPS limit is restored.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 10,\n    \"spurious_or_wrong_items\": [\n      \"Greg’s Thursday credit follow-up has is_conditional=false; ground truth marks it true. The owner and deadline are correct, and the candidate does not claim the credit was granted.\"\n    ],\n    \"missed_items\": [\n      \"The conditional status of Greg’s credit follow-up is not captured in its action item.\",\n      \"The software-version mapping is incomplete within action_items and key_numbers_and_terms: neither records v2.4.2 as the skipped staging tag. The candidate correctly records it elsewhere.\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary explains both the vendor trigger and the internal retry failure, but omits the scale of customer impact: roughly 18% of checkouts returned 502s over 47 minutes. The risk list appropriately rates the live 200 QPS cap as high and the unapproved credit as medium, while distinguishing restoration from the later retry hotfix.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

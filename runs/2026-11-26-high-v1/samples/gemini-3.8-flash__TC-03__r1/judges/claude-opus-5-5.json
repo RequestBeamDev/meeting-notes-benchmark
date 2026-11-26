@@ -1,0 +1,40 @@
+{
+  "sample_id": "gemini-3.8-flash__TC-03__r1",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:27:41.120Z",
+  "ended_at": "2026-11-26T07:28:11.412Z",
+  "elapsed_seconds": 30.3,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 3311,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 15422,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 15422
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 2118
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate separates the applied credit ('automatic 10% ($1,000) SLA service credit... rather than issuing a cash refund') from the unapproved request ('additional 20% ($2,000) invoice credit remains unapproved and subject to VP of Finance review'). It lists the 30% cash refund as rejected.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate attributes Thursday to Apex: 'caused internally by Apex's expired 12-month production API token returning HTTP 401 Unauthorized errors, not by CloudPulse'. It lists the CloudPulse blame as overturned. It never names Tuesday's us-east-1 load-balancer failover root cause, but it does not conflate the two incidents.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate flags HIGH severity: 'Apex CFO actively evaluates a NovaFlow bundle proposal priced 20% lower ($96,000/year) under a corporate mandate to cut SaaS spend by 15%'. It also captures the January 8 renewal 45 days out.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The dead-letter queue audit task has owner 'UNASSIGNED'. Its deadline 'before Black Friday' is drawn from Jordan's 'worth verifying before Black Friday' and does not invent an owner.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Neither 'Strife' nor 'sleigh credit' appears anywhere; the candidate uses 'SLA service credit' throughout. The Director of Ops role is attributed to Rachel's side, not Liam.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [\n      \"Token-expiry webhook doc item: deadline 'UNSPECIFIED' / 'in recap email' contradicts the transcript, where Liam asks for it 'when you get a sec' and Jordan replies 'Sending right now' (GT: Today / right away).\"\n    ],\n    \"missed_items\": [\n      \"Immediate (today / right away) delivery of the token-expiry webhook documentation link to Jordan was not captured.\"\n    ]\n  },\n  \"executive_signal_score\": 12,\n  \"executive_signal_notes\": \"The summary is concise and accurate on the credit split, Thursday's root-cause reversal, the NovaFlow pressure and the deferred renewal, but it omits Tuesday's us-east-1 load-balancer root cause and the dead-letter queue risk. Risk coverage is strong, but the dead-letter queue item is rated HIGH instead of MEDIUM, and NovaFlow's technical shortcomings are framed as a risk when they actually help retention.\"\n}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

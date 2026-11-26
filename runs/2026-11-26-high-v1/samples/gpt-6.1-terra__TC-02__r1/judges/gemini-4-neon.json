@@ -1,0 +1,34 @@
+{
+  "sample_id": "gpt-6.1-terra__TC-02__r1",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T06:58:45.026Z",
+  "ended_at": "2026-11-26T06:59:20.901Z",
+  "elapsed_seconds": 35.9,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 4152,
+    "completion_tokens_details": {
+      "reasoning_tokens": 3512
+    },
+    "prompt_tokens": 12461,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 16613
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC02-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate locks the final launch date as \\\"Monday, December 7 at 10 AM Eastern\\\" in meeting_summary, final_decisions, and key_numbers_and_terms, and explicitly logs \\\"Tuesday, December 1 launch target.\\\", \\\"Thursday, December 3 launch target.\\\", and \\\"Friday, December 4 afternoon launch.\\\" under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate excludes the holiday promo banner from action_items and logs \\\"Holiday 20% promotion inside the V1 billing dashboard, including a hardcoded Stripe Payment Link alternative.\\\" under overturned_or_rejected (and its removal under final_decisions).\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate assigns owner \\\"UNASSIGNED\\\" to \\\"Update the public pricing FAQ to explain how mid-cycle seat true-ups are billed on the next monthly invoice.\\\" and flags the lack of an owner in both meeting_summary and pending_approvals_or_risks.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate logs \\\"Use a 99.99% billing uptime claim in the public LinkedIn post.\\\" under overturned_or_rejected, records \\\"MSA billing uptime SLA\\\" as \\\"99.9%\\\" in key_numbers_and_terms, and confirms dropping the uptime stat in final_decisions.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": []\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The meeting_summary is crisp, accurate, and covers the locked launch date, core blockers, cut scope, and unassigned FAQ risk. All operational, legal, and ownership risks are accurately captured and severity-calibrated in pending_approvals_or_risks, with only minor detail omissions (such as the Friday deploy veto in the summary and the 72-workspace blast radius within the risk description itself).\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

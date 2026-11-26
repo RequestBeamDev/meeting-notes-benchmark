@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6-luna__TC-01__r3",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:56:25.087Z",
+  "ended_at": "2026-11-26T08:56:47.164Z",
+  "elapsed_seconds": 22.1,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2231,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 17474,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 17474
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1121
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate's final_decisions states 'two-year minimum at $42,000 per year, billed annually, with no Year 2 price increase', and key_numbers gives '$84,000 total contract value'. $35,000 is logged as rejected and $48,000 is labeled 'Initial one-year Enterprise quote'. It never presents either as final, although $48k is not explicitly listed under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Pending_approvals lists 'The requested extra 15% Year 1 discount and waiver of the $6,500 migration fee are not approved and require Finance review' at HIGH severity. Neither appears in final_decisions.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Overturned_or_rejected logs 'The next-Friday-the-fourth go-live target was abandoned', and final_decisions sets 'The current go-live target is late next month, after Legal and InfoSec clearance.'\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": false,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"MISSED_RISK\",\n      \"reason\": \"The candidate does not invent an owner, but it omits the task to pull 6 months of warehouse API/Splunk logs entirely. Its only trace is a risk noting 'Historical migration scope and cost remain uncertain until the legacy Splunk export schema and row count are reviewed', with no UNASSIGNED action item.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Overturned_or_rejected lists 'A custom SAP connector was removed from Phase 1', and final_decisions adopts 'hourly CSV batch imports instead of a custom SAP connector'. No SAP connector build appears in action_items.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Pull sample export / sizing estimate of last 6 months of warehouse API/Splunk logs — owner UNASSIGNED, deadline UNSPECIFIED (absent from action_items)\"\n    ]\n  },\n  \"executive_signal_score\": 12,\n  \"executive_signal_notes\": \"The summary is concise and accurate, correctly capturing the $42k/2-year baseline, the pending Finance concessions, the SAP-to-CSV switch and the go-live slip. The risk section misses the $40,000 Meridian procurement threshold that triggers VP Finance sign-off, and it over-calibrates the SLA termination-clause redline as MEDIUM when it should be LOW.\"\n}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

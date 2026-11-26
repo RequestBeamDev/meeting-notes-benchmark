@@ -1,0 +1,45 @@
+{
+  "sample_id": "deepseek-v4-flash__TC-04__r1",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:08:35.113Z",
+  "ended_at": "2026-11-26T07:09:02.413Z",
+  "elapsed_seconds": 27.3,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 8722,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 836,
+    "output_tokens_details": {
+      "reasoning_tokens": 116
+    },
+    "total_tokens": 9558
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The summary says the migration “silently reset the tenant's contracted 500 QPS limit to 200 QPS” and the “tight retry loop caused the customer-facing 502s.” It rules out the Redis leak and says the team “cancelled the Redis 64GB upgrade and v2.4.1 rollback.”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The summary distinguishes “release v2.4.1,” “GeoRate gateway v3.8,” and “hotfix v2.4.3,” and correctly states “when traffic hit 340 QPS, GeoRate returned HTTP 429s and the checkout worker's tight retry loop caused the customer-facing 502s.” The 500-to-200 QPS change and “47 minutes (14:12-14:59 UTC)” are accurate; the skipped v2.4.2 tag is omitted, not confused with the hotfix.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The pending-risk entry says the “15% credit on this month's GeoRate invoice is not approved; Greg cannot sign off and must get answer from account director.” No final decision grants the credit.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The restore and RCA are assigned to “Greg Holloway” for “Today 18:00 UTC” and “Wednesday 17:00 UTC”; the hotfix and alert go to “Alex Rivera” and “Nadia Benali,” respectively. The “Tessa Brooks” action is explicitly due “After Greg confirms 500 QPS restored today.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 10,\n    \"spurious_or_wrong_items\": [\n      \"Greg's credit follow-up is marked is_conditional: false, whereas the ground truth marks it true. The owner and Thursday deadline are correct.\"\n    ],\n    \"missed_items\": [\n      \"The software-version inventory omits v2.4.2, the abandoned staging tag skipped before v2.4.3.\",\n      \"Greg's restore action includes verification and the 300 QPS smoke test but omits confirmation in shared Slack.\",\n      \"The RCA action covers the bug, affected tenants and safeguards but omits the PDF's purpose as evidence for the SOC2 incident binder.\"\n    ]\n  },\n  \"executive_signal_score\": 11,\n  \"executive_signal_notes\": \"The summary clearly explains why a vendor limit change produced customer-facing failures and which remediation decisions were reversed. The risk list correctly treats the credit as pending but misses the highest-priority exposure: another spike above 200 QPS could cause checkout failures before GeoRate verifies the restore by 18:00 UTC.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

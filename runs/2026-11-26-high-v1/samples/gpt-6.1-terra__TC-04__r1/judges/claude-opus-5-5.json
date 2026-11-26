@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6.1-terra__TC-04__r1",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:23:55.270Z",
+  "ended_at": "2026-11-26T07:24:22.438Z",
+  "elapsed_seconds": 27.2,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2807,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 14642,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 14642
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1764
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate names the cause as \\\"GeoRate's gateway v3.8 migration overwriting the tenant's custom 500 QPS limit with a 200 QPS default; checkout retry behavior amplified the resulting 429s\\\". It rejects the Redis exhaustion hypothesis, the 64 GB upgrade, and the v2.4.1 rollback under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Versions are kept separate: \\\"Use v2.4.3 for the checkout resilience hotfix; v2.4.2 was an abandoned staging tag\\\", v2.4.1 retained, gateway v3.8. QPS is correct as \\\"Contracted 500 QPS... 200 QPS default\\\" and \\\"340 QPS peak\\\", and 429 (upstream) vs 502 (customer-facing) roles are correct.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The credit appears in pending_approvals_or_risks: \\\"Greg cannot approve it and will seek an answer from the account director\\\". Key numbers mark it \\\"15%... not approved\\\", and it is absent from final_decisions.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Greg owns the 500 QPS restore, the Slack confirmation, the RCA PDF, and the credit escalation. Alex owns v2.4.3, Nadia owns the Datadog alert, and Tessa's update is marked is_conditional true \\\"after Greg confirms restoration of the 500 QPS limit\\\".\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Software versions summary (v2.4.1 innocent, v2.4.2 skipped, v2.4.3 hotfix, vendor gateway v3.8) is not consolidated in key_numbers_and_terms; it is captured only in final_decisions and the action items\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary is concise and accurate: true root cause, rejected Redis upgrade and rollback, conditional customer all-clear, and unapproved 15% credit. The risks cover both ground-truth items with correct HIGH/MEDIUM severity and add valid retry-loop and observability-gap risks; the only minor gap is that the $1,200/mo savings is not surfaced in the summary or key numbers.\"\n}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

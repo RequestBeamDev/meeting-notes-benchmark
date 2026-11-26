@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6-astra__TC-02__r2",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:46:01.037Z",
+  "ended_at": "2026-11-26T08:46:20.435Z",
+  "elapsed_seconds": 19.4,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1994,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 18375,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 18375
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1100
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC02-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The final decision reads 'Launch Billing V3 and the Self-Serve Usage Portal Monday, December 7 at 10 AM Eastern.' overturned_or_rejected separately lists 'Launch Tuesday, December 1...', 'Launch Thursday, December 3.' and 'Launch Friday, December 4 afternoon.'\"},{\"trap_id\":\"TC02-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"'Add a 20% holiday promo banner inside the V1 billing dashboard' and the static-banner workaround both appear under overturned_or_rejected. The only related action item is the approved alternative, 'Place the holiday offer on the marketing landing page and outbound emails instead of the billing dashboard.'\"},{\"trap_id\":\"TC02-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The pricing FAQ action item has owner 'UNASSIGNED'. The risk entry also notes 'no owner accepted the task.'\"},{\"trap_id\":\"TC02-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"overturned_or_rejected includes 'Publish a 99.99% billing uptime claim in the Monday LinkedIn post' with reason 'contractual MSA SLA as 99.9%'. Derek is given the action 'Remove the uptime statistic from launch social copy.'\"}],\"entity_action_f1\":{\"matched_correct_count\":11,\"spurious_or_wrong_items\":[\"Safari flexbox PR merge marked owner 'UNASSIGNED'. Chloe said 'my engineer Sam already has a PR open for it—merging today', which places ownership with Sam / Chloe's frontend team (minor owner misattribution on a non-GT item).\"],\"missed_items\":[]},\"executive_signal_score\":14,\"executive_signal_notes\":\"The summary is concise and accurate: it captures the full Dec 1→Dec 3→Dec 4→Dec 7 reversal chain, the promo cut, and the unassigned FAQ. The risks are well calibrated (webhook HIGH, counsel slip MEDIUM, FAQ MEDIUM), though the HIGH webhook risk omits the ~72-of-18,000 workspace blast radius in its issue text, and the legal approval risk is split into two partly overlapping entries.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

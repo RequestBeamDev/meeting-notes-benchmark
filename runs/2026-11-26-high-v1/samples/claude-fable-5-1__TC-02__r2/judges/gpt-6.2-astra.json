@@ -1,0 +1,45 @@
+{
+  "sample_id": "claude-fable-5-1__TC-02__r2",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:20:20.625Z",
+  "ended_at": "2026-11-26T08:20:50.833Z",
+  "elapsed_seconds": 30.2,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 10799,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 943,
+    "output_tokens_details": {
+      "reasoning_tokens": 339
+    },
+    "total_tokens": 11742
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC02-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The final decision says “Monday, December 7 at 10 AM Eastern; Tuesday December 1 and Thursday December 3 are both dead.” The rejection log also lists “Derek's proposal to launch Friday, December 4 afternoon.”\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-2\",\n      \"passed\": false,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"REJECTED_SCOPE_INCLUDED\",\n      \"reason\": \"The banner is correctly logged as rejected, but “The in-app Holiday 20% Promo Banner is officially cut from V1” also appears under final_decisions, contrary to the trap’s explicit placement rule. No action commits anyone to shipping it.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The pricing FAQ action names its owner as “UNASSIGNED” and gives the deadline as “Before the feature flag flip (Monday, December 7).”\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate says “the 99.99% uptime stat is dropped from social copy” and identifies the contractual SLA as “99.9% (not 99.99%).”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 10,\n    \"spurious_or_wrong_items\": [\n      \"Priya’s Friday afternoon staging sign-off is marked conditional; the ground truth records it as a committed part of her Legal action.\",\n      \"The screenshot publication task assigns Derek via his content writer. Derek confirmed the screenshots were updated and staged for Monday, but did not identify who would publish them.\"\n    ],\n    \"missed_items\": [\n      \"Priya’s full Legal commitment was not captured with the correct status: Thursday 2 PM wording delivery and the 15-minute Friday afternoon sign-off are both committed.\"\n    ]\n  },\n  \"executive_signal_score\": 13,\n  \"executive_signal_notes\": \"The summary clearly explains the date changes and critical path, but its EU/UK shorthand omits the California auto-renewal rules behind the Legal block. The risk list correctly rates the webhook gate HIGH and the counsel delay and ownerless FAQ MEDIUM; it would be more useful to put the potential impact on 72 of 18,000 workspaces directly beside the webhook risk.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

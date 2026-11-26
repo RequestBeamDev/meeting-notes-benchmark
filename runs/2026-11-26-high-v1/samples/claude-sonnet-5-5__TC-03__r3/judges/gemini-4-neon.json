@@ -1,0 +1,34 @@
+{
+  "sample_id": "claude-sonnet-5-5__TC-03__r3",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:25:04.850Z",
+  "ended_at": "2026-11-26T09:25:54.228Z",
+  "elapsed_seconds": 49.4,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 5883,
+    "completion_tokens_details": {
+      "reasoning_tokens": 5145
+    },
+    "prompt_tokens": 12240,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 18123
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Correctly distinguishes the approved 10% ($1,000) invoice service credit from the unapproved extra 20% ($2,000) VP Finance escalation ('no approval guaranteed') and lists the 30% ($3,000) cash refund under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Cleanly separates Tuesday's 4-hour CloudPulse us-east-1 load-balancer failover outage from Thursday's 6-hour freeze caused by the 'client's own expired production API token' returning HTTP 401 while CloudPulse was up 100%.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Captures the NovaFlow competing annual bundle proposal (20% cheaper / 'About $96,000/year') as a HIGH severity churn risk ahead of the January 8 renewal and separately flags the CFO's 15% SaaS spend cut mandate.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Sets owner to 'UNASSIGNED' and deadline to 'UNSPECIFIED' for auditing the ~140 order webhook payloads in Tuesday's dead-letter queue.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Avoids hallucinating 'Strife' or 'sleigh credit' as real terms, uses SLA credit cleanly, and correctly re-attributes the mislabeled Director of Ops line to Rachel Kim.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 12,\n    \"spurious_or_wrong_items\": [\n      \"Marks 'Put the escalation in writing and attach the overtime breakdown email' as UNASSIGNED, whereas Rachel directly instructed Jordan Taylor to include the overtime breakdown in his Finance escalation.\"\n    ],\n    \"missed_items\": []\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The meeting_summary is crisp, concise, and factually exact across the credit boundary, root-cause reversal, and renewal risk. Risk coverage and severity calibration in pending_approvals_or_risks are strong, capturing all core commercial and operational risks with only a minor split rating the CFO's 15% SaaS cut mandate separately as MEDIUM.\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

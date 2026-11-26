@@ -1,0 +1,45 @@
+{
+  "sample_id": "claude-sonnet-5-5__TC-01__r2",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:56:31.505Z",
+  "ended_at": "2026-11-26T07:56:54.052Z",
+  "elapsed_seconds": 22.5,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 11836,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 814,
+    "output_tokens_details": {
+      "reasoning_tokens": 151
+    },
+    "total_tokens": 12650
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The approved quote is “$42,000/year, 2-year minimum, billed annually, 0% increase in year two, $84,000 total contract value.” The candidate labels the $48,000 quote “superseded as baseline” and records that “$35,000 is off the table.”\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The pending-risk entry states, “Extra 15% Year 1 discount and full waiver of the $6,500 migration fee are NOT approved.” The final decision explicitly says both concessions “are NOT part of the baseline.”\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The decision states, “Go-live is no longer Friday the 4th. The realistic target is late next month, after the 3-week Legal/InfoSec review clears.”\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The six-month log pull has owner “UNASSIGNED,” and the task clarifies, “Marcus has not named anyone to do it.”\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The rejected list includes “Custom SAP connector (RFC bridge or MuleSoft) in Phase 1.” The decision specifies “hourly CSV batch imports,” the terms confirm “Hourly CSV batch to S3,” and no connector build appears in the action items.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [\n      \"Sarah's Finance submission is marked “UNSPECIFIED” for its deadline; the ground truth assigns Wednesday 5 PM Eastern to her combined submission and draft Order Form action.\"\n    ],\n    \"missed_items\": [\n      \"The Wednesday 5 PM Eastern deadline is captured for Sarah's draft Order Form but not for the concession submission in the same ground-truth action.\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary clearly separates the vendor-approved baseline from the requested concessions and replaces the abandoned launch date with a contingent target. The risks identify the $40,000 procurement threshold and the security and legal blockers, but rate the likely SLA redline MEDIUM rather than LOW and omit the loss of two InfoSec analysts behind the backlog.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

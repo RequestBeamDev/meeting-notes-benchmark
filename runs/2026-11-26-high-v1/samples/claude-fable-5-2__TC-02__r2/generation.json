@@ -1,0 +1,9 @@
+{
+  "sample_id": "claude-fable-5-2__TC-02__r2",
+  "model_id": "claude-fable-5-2",
+  "case_id": "TC-02",
+  "repetition": 2,
+  "family": "Claude",
+  "state": "blocked_not_sent",
+  "ended_at": "2026-11-26T03:53:23.727Z"
+}

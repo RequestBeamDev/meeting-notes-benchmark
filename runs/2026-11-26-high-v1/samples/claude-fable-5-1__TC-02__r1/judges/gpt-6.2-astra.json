@@ -1,0 +1,45 @@
+{
+  "sample_id": "claude-fable-5-1__TC-02__r1",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T06:57:25.847Z",
+  "ended_at": "2026-11-26T06:57:45.834Z",
+  "elapsed_seconds": 20,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 10818,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 761,
+    "output_tokens_details": {
+      "reasoning_tokens": 156
+    },
+    "total_tokens": 11579
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC02-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate locks “Monday, December 7 at 10 AM Eastern” and lists “Original launch date of Tuesday, December 1 at 10 AM Eastern,” “Interim launch date of Thursday, December 3,” and “Derek's proposal to launch Friday, December 4 afternoon” under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate logs the dashboard banner as rejected: “Killed for V1.” The marketing action is explicitly outside the app: “Run the holiday offer on the marketing landing page and outbound emails instead of in the billing app.”\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The public pricing FAQ action has owner “UNASSIGNED” and deadline “Before feature flag flip (pre-launch).”\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate states that “the 99.99% uptime stat is dropped from social copy” and records the contractual value as “99.9% (not 99.99%).”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 10,\n    \"spurious_or_wrong_items\": [\n      \"Priya’s Friday afternoon staging sign-off is marked conditional; the ground truth records it as a firm commitment.\",\n      \"The screenshot publication action assigns ownership to “Derek Vance (Marketing) via content writer.” Derek confirmed that the writer updated the screenshots and that publication was planned, but did not identify a publication owner.\"\n    ],\n    \"missed_items\": [\n      \"Priya’s combined Legal action is only partially matched: the Thursday 2 PM copy delivery is correct, but the unconditional status of the Friday sign-off is missing.\"\n    ]\n  },\n  \"executive_signal_score\": 12,\n  \"executive_signal_notes\": \"The summary clearly explains the date changes and remaining dependencies, but “EU/UK” omits California’s role in the consent review. The risk list correctly rates the counsel delay and unowned FAQ as MEDIUM, but rates the webhook launch gate MEDIUM rather than HIGH and leaves its potential impact on roughly 72 billing ledgers outside the risk entry.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "sample_id": "gpt-6.1-sol__TC-02__r2",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:52:36.010Z",
+  "ended_at": "2026-11-26T07:53:21.339Z",
+  "elapsed_seconds": 45.3,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 4792,
+    "completion_tokens_details": {
+      "reasoning_tokens": 4187
+    },
+    "prompt_tokens": 13355,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 18147
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC02-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate locks the final launch date as 'Monday, December 7 at 10 AM Eastern' in both meeting_summary and final_decisions, and explicitly logs Tuesday December 1, Thursday December 3, and Friday December 4 under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate logs 'Add a Holiday 20% Promo Banner inside the V1 billing dashboard' under overturned_or_rejected and states in final_decisions to 'Exclude the holiday promo banner from V1 of the billing dashboard', without adding any in-app banner work to action_items.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate sets owner to 'UNASSIGNED' for 'Update the public pricing FAQ to explain that mid-cycle seat true-ups are billed on the next monthly invoice' and flags the missing owner in meeting_summary and pending_approvals_or_risks.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate logs 'Use a 99.99% billing uptime claim in the CEO's public LinkedIn post' under overturned_or_rejected, noting it 'did not match the actual 99.9% MSA SLA; Derek agreed to remove uptime statistics entirely', and records the 99.9% SLA in key_numbers_and_terms.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": []\n  },\n  \"executive_signal_score\": 15,\n  \"executive_signal_notes\": \"The meeting summary is concise, accurate, and covers the final launch date, overturned targets, remaining dependencies, rejected scope, and unassigned FAQ risk. All key technical, legal, and operational risks are captured with well-calibrated severities and exact transcript evidence.\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

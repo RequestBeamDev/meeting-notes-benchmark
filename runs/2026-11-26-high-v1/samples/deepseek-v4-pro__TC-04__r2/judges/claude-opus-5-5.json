@@ -1,0 +1,40 @@
+{
+  "sample_id": "deepseek-v4-pro__TC-04__r2",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:58:19.527Z",
+  "ended_at": "2026-11-26T07:58:47.492Z",
+  "elapsed_seconds": 28,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2473,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 13633,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 13633
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1486
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC04-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The summary names the cause as 'an unintended GeoRate API rate limit reduction to 200 QPS after their gateway migration, not a Redis memory leak from release v2.4.1'. The overturned items cite 'the checkout service's synchronous retry logic' and reject both the 64GB upgrade and the v2.4.1 rollback. The root cause is not recorded as an explicit final decision, and the retry loop is missing from the summary.\"},{\"trap_id\":\"TC04-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Versions v2.4.1, v2.4.3 and v3.8 and rates of 500, 200 and 340 QPS are each placed correctly. HTTP 429 is consistently upstream ('jittered exponential backoff for HTTP 429 responses') and 502 is customer-facing. The skipped v2.4.2 tag and the 429-to-502 timeout cascade are never stated explicitly.\"},{\"trap_id\":\"TC04-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The credit appears only under pending_approvals_or_risks as '15% credit on this month's GeoRate invoice requires account director approval', and not in final_decisions. The related action item is marked is_conditional:false, but it implies no approval.\"},{\"trap_id\":\"TC04-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The restore, RCA PDF and credit escalation go to Greg Holloway, v2.4.3 to Alex Rivera, the Datadog alert to Nadia Benali, and the customer update to Tessa Brooks. Tessa's update is marked is_conditional:true with the deadline 'Today, after Greg confirms 500 QPS limit is restored'.\"}],\"entity_action_f1\":{\"matched_correct_count\":10,\"spurious_or_wrong_items\":[],\"missed_items\":[\"No key-number entry for the error-code chain: upstream HTTP 429 becoming Envoy HTTP 502 via the 5-second worker timeout\",\"No software-version entry; v2.4.2 as the skipped or abandoned staging tag is never mentioned\",\"The ~18% of live checkout sessions impacted is missing from the incident metrics\"]},\"executive_signal_score\":10,\"executive_signal_notes\":\"The summary is concise and accurate on the root-cause reversal, the cancellations and the owners, but it omits the internal no-backoff retry loop as a co-cause and the pending 15% credit. The risks section has only the MEDIUM credit item and misses the HIGH operational risk that production stays capped at 200 QPS until Greg's 18:00 UTC restore.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

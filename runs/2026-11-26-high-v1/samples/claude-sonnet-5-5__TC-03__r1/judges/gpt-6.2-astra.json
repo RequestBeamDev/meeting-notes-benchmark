@@ -1,0 +1,45 @@
+{
+  "sample_id": "claude-sonnet-5-5__TC-03__r1",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:04:51.928Z",
+  "ended_at": "2026-11-26T07:05:15.858Z",
+  "elapsed_seconds": 23.9,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 8663,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 884,
+    "output_tokens_details": {
+      "reasoning_tokens": 120
+    },
+    "total_tokens": 9547
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate calls the approved $1,000 “an invoice credit and not a cash refund” and states that “The additional 20% ($2,000) discretionary credit is not approved.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"It identifies Tuesday's cause as “Regional load-balancer failover failure in us-east-1” and distinguishes Thursday's cause: “Client's production API token expired (12-month auto-expiry); CloudPulse returned HTTP 401, not an outage.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"It rates the CFO's NovaFlow evaluation HIGH and quantifies the offer as “About $96,000 per year (20% under current).” It also captures the mandate to “cut SaaS spend by 15% next fiscal year,” though it rates that pressure MEDIUM separately.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The audit of the “140 failed event IDs” has owner “UNASSIGNED”; the candidate explicitly says “no owner was named.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"It uses “SLA service credit” and “inventory sync/webhook failure” without inventing a vendor or credit type, and does not attribute the Director of Ops remark to Liam.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 10,\n    \"spurious_or_wrong_items\": [\n      \"The escalation action sets is_conditional to false rather than the reference's true, although its prose correctly says approval is not guaranteed.\",\n      \"The written escalation and overtime attachment are marked UNASSIGNED rather than included in Jordan's Finance escalation.\",\n      \"The audit action treats exporting the 140 IDs as unconditional; the export was an optional prerequisite for a support log cross-check, not a confirmed part of the audit.\",\n      \"The additional-credit metric says the request was already “escalated to VP of Finance”; Jordan committed to escalating it that day, but completion was not confirmed.\"\n    ],\n    \"missed_items\": [\n      \"The full conditional Finance action: Jordan owns the escalation with the overtime breakdown and the reply by Tuesday next week.\",\n      \"The 30% ($3,000) total cash refund request is missing from the evaluated action and metric sections; it appears only under overturned_or_rejected.\"\n    ]\n  },\n  \"executive_signal_score\": 13,\n  \"executive_signal_notes\": \"The summary clearly separates the two incidents and the approved credit from the pending request, but “escalated” implies completed work. The risk list correctly prioritizes churn and Finance approval and flags unverified orders before Black Friday; linking the 15% cut mandate and January 8 renewal directly to the HIGH churn entry would make its urgency clearer.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

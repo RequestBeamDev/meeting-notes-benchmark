@@ -1,0 +1,45 @@
+{
+  "sample_id": "claude-fable-5-1__TC-04__r1",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T06:51:24.219Z",
+  "ended_at": "2026-11-26T06:51:45.193Z",
+  "elapsed_seconds": 21,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 8828,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 736,
+    "output_tokens_details": {
+      "reasoning_tokens": 25
+    },
+    "total_tokens": 9564
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The summary identifies the full causal chain: “GeoRate's gateway v3.8 migration wiped the contracted 500 QPS limit down to 200 QPS, producing HTTP 429s that the checkout service's tight retry loop turned into 47 minutes of customer-facing 502s.” It rules out Redis exhaustion and states, “The $1,200/month Redis 64GB upgrade and the v2.4.1 rollback were cancelled.”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate distinguishes “v2.4.1 deployed 12:05 UTC (innocent); v2.4.2 abandoned staging tag; hotfix is v2.4.3” from “gateway v3.8,” and “340 QPS peak” from the “contracted 500 QPS limit” and “200 QPS default.” It correctly maps “synchronous zero-backoff retry loop on 429s” to “Customer-facing 502s” and gives “47 minutes, 14:12 to 14:59 UTC.”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The credit appears under pending risks, not final decisions: “15% credit on this month's GeoRate invoice requested by Finance; TAM cannot approve, pending account director decision by Thursday.”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Greg Holloway owns the restore due “Today by 18:00 UTC” and the RCA due “Wednesday 17:00 UTC”; Alex Rivera owns “Ship hotfix v2.4.3” and Nadia Benali owns “Add a dedicated Datadog alert triggering PagerDuty.” Tessa Brooks owns the customer update with the explicit condition “Today, after Greg confirms 500 QPS restoration.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [\n      \"Greg's credit-escalation action has is_conditional: false; ground truth specifies true. The owner and Thursday response deadline are correct.\"\n    ],\n    \"missed_items\": [\n      \"The conditional status of Greg's credit follow-up is not captured in the action item, although the credit itself is correctly marked unapproved.\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary clearly separates the vendor throttling from the internal retry failure, but attributes the migration diagnosis to Envoy logs alone; the logs showed throttling, while Greg confirmed the overwritten limit in the tenant configuration. The risks correctly distinguish the high-severity live cap from the pending commercial credit and identify the monitoring gap and SOC2 documentation dependency.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

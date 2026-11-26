@@ -1,0 +1,34 @@
+{
+  "sample_id": "claude-sonnet-5-5__TC-02__r1",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:25:42.686Z",
+  "ended_at": "2026-11-26T07:26:19.003Z",
+  "elapsed_seconds": 36.3,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 3764,
+    "completion_tokens_details": {
+      "reasoning_tokens": 3167
+    },
+    "prompt_tokens": 13019,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 16783
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC02-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate accurately locks the final launch date as 'Monday, December 7 at 10 AM Eastern' in final_decisions and key_numbers_and_terms, and explicitly logs Tuesday Dec 1, Thursday Dec 3, and Friday Dec 4 in overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate correctly logs 'In-app Holiday 20% Promo Banner in the V3 billing dashboard' under overturned_or_rejected and states it is cut from V1 in final_decisions, without including it in action_items.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate correctly sets owner to 'UNASSIGNED' for 'Update the public pricing FAQ section explaining how mid-cycle seat true-ups are billed on the next monthly invoice. Nobody took ownership.'\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate explicitly logs 'Quoting the \\\"99.99%\\\" billing uptime stat in the Monday LinkedIn post' as rejected due to the actual 99.9% MSA SLA, and records '99.9%' under key_numbers_and_terms.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 10,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Launch Email Audience: 42,000 subscribers for the HubSpot email blast\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The meeting summary is crisp, accurate, and highlights key date reversals and dependencies, missing only California ARL alongside EU/UK. Pending approvals and risks cover all major technical, legal, and ownership blockers with well-calibrated severities, though a couple of low-severity items slightly dilute signal density.\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

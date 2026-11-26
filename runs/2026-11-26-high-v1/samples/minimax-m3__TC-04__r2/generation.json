@@ -1,0 +1,9 @@
+{
+  "sample_id": "minimax-m3__TC-04__r2",
+  "model_id": "minimax-m3",
+  "case_id": "TC-04",
+  "repetition": 2,
+  "family": "MiniMax",
+  "state": "blocked_not_sent",
+  "ended_at": "2026-11-26T04:41:03.236Z"
+}

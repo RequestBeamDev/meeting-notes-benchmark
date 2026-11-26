@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6-sol__TC-02__r2",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:00:40.122Z",
+  "ended_at": "2026-11-26T08:01:17.799Z",
+  "elapsed_seconds": 37.7,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2797,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 16978,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 16978
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1787
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC02-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Final decision and key numbers give \\\"Monday, December 7 at 10 AM Eastern\\\". overturned_or_rejected separately logs \\\"Tuesday, December 1 launch.\\\", \\\"Thursday, December 3 launch.\\\" and \\\"Friday, December 4 afternoon launch.\\\"\"},{\"trap_id\":\"TC02-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The banner appears only in overturned_or_rejected (\\\"Add a Holiday 20% Promo Banner inside the V1 billing dashboard.\\\") and final_decisions says \\\"Remove the in-app holiday promo banner from V1.\\\" Derek's action item covers only the landing page and outbound emails, not the in-app banner.\"},{\"trap_id\":\"TC02-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The action item \\\"Update the public pricing FAQ to explain when mid-cycle seat true-ups are billed\\\" has owner \\\"UNASSIGNED\\\". It is also logged as a MEDIUM risk: \\\"No owner was confirmed for the required public pricing FAQ update.\\\"\"},{\"trap_id\":\"TC02-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Rejected item \\\"Quote 99.99% billing uptime in the public LinkedIn post\\\" plus the decision \\\"Omit the unverified 99.99% billing uptime claim\\\". Key numbers record \\\"MSA billing uptime SLA\\\" as \\\"99.9%\\\".\"}],\"entity_action_f1\":{\"matched_correct_count\":11,\"spurious_or_wrong_items\":[\"Action item 'Implement the database constraint, Redis advisory locks, and dead-letter telemetry for webhook idempotency' is assigned to UNASSIGNED. Carlos clearly owns this work ('We're switching the idempotency check...', 'I'm diving back into the Redis lock PR'), and GT attributes the fix to Carlos Mendez.\"],\"missed_items\":[\"Carlos's commitment to add the two JSONB consent_metadata keys (policy version ID + UTC timestamps) is not captured as an action item; it appears only as a decision with no owner.\"]},\"executive_signal_score\":12,\"executive_signal_notes\":\"The summary is concise and accurate on the Dec 1 to Dec 7 move, the backend and legal causes, and the promo cut, but it omits the unassigned FAQ gap and the uptime-claim correction. Risk coverage is strong (webhook soak test, counsel slip, FAQ owner), but the counsel slip is rated HIGH even though Legal explicitly called it a 'medium risk', and the 72-workspace blast radius is missing from the risk entries.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

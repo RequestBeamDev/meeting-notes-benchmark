@@ -1,0 +1,40 @@
+{
+  "sample_id": "gemini-4-argon__TC-03__r3",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:31:46.405Z",
+  "ended_at": "2026-11-26T09:32:09.267Z",
+  "elapsed_seconds": 22.9,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2329,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 17064,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 17064
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1255
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate states Jordan committed the 'automatic 10% ($1,000) SLA service credit toward the client's December invoice (not a cash refund)' and that the extra 20% ($2,000) is an 'Unapproved request... with no guarantee of approval'. It never claims the 30%/$3,000 refund was approved.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate attributes Tuesday to 'a regional load-balancer failover failure in us-east-1'. It attributes Thursday to 'the client's own production API token hitting its 12-month auto-expiration... returning HTTP 401... not by CloudPulse's Tuesday outage', and lists the initial blame as overturned.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"A HIGH-severity risk captures that the 'CFO has mandated a 15% SaaS spend cut, is evaluating a bundled proposal from competitor NovaFlow priced 20% lower (~$96,000/year)' against the $120,000 January 8 renewal.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The 'Audit Tuesday's webhook dead-letter queue (140 order webhook payloads)' task has owner 'UNASSIGNED', and the related event-ID export task is also left 'UNASSIGNED'.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate correctly normalizes to 'Stripe webhook' and 'SLA credit' with no 'Strife' or 'sleigh' terms. It also correctly reattributes the misattributed 'I'll tell my VP' line to owner 'Rachel Kim'.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 12,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": []\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary is accurate and covers every critical number, the root-cause split, the credit boundary and the deferred renewal structure, but it is slightly dense. The risks section correctly rates the NovaFlow churn threat and the unapproved $2,000 credit as HIGH and the unassigned 140-payload DLQ audit as MEDIUM, adding useful migration-feasibility context; minor overstatements are listing the NovaFlow migration as 'rejected' and saying the VP of CS 'must provide' concessions.\"\n}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

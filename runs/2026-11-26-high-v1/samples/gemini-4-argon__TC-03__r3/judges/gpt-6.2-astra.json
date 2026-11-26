@@ -1,0 +1,45 @@
+{
+  "sample_id": "gemini-4-argon__TC-03__r3",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:31:17.034Z",
+  "ended_at": "2026-11-26T09:31:46.401Z",
+  "elapsed_seconds": 29.4,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 9474,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 1062,
+    "output_tokens_details": {
+      "reasoning_tokens": 342
+    },
+    "total_tokens": 10536
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate distinguishes the “10% ($1,000) SLA service credit toward the client's December invoice (not a cash refund)” from the additional request, which has “no guarantee of approval.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"It attributes Tuesday to a “regional load-balancer failover failure in us-east-1” and Thursday to a “12-month production API token auto-expiration returning HTTP 401 Unauthorized.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"It labels the January 8 renewal risk “HIGH” and identifies both the CFO's “15% SaaS spend cut” and the NovaFlow proposal “priced 20% lower (~$96,000/year)” against the $120,000 renewal.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The task “Audit Tuesday's webhook dead-letter queue (140 order webhook payloads)” has owner “UNASSIGNED.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"It uses “Stripe webhook” and “SLA service credit” and correctly assigns “Inform the client's VP of Operations” to Rachel Kim.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 9,\n    \"spurious_or_wrong_items\": [\n      \"The Finance escalation action sets is_conditional to false rather than the expected true. Jordan committed to escalating and reporting back, not to securing the credit.\",\n      \"The 140-payload audit has a stated deadline of “Before Black Friday”; that was a recommended verification target, not an agreed deadline.\",\n      \"The conditional event-ID export and support cross-check also carry “Before Black Friday” as a deadline, although no deadline was set for that offer.\",\n      \"The requested-refund metric says the extra $2,000 was “escalated to VP of Finance”; Jordan promised to escalate it that day but did not confirm submission.\"\n    ],\n    \"missed_items\": [\n      \"Expected conditional status on the discretionary-credit action.\",\n      \"Unspecified deadline on the unassigned dead-letter audit.\",\n      \"Pending, rather than completed, escalation status in the requested-refund metric.\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary clearly separates the incidents, the approved credit, and the deferred renewal; the risk list correctly rates churn and discretionary approval HIGH and fulfillment exposure MEDIUM. It overstates the executive call by saying the VP must provide concessions and delivery dates, and the fulfillment risk entry omits the lack of an audit owner.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

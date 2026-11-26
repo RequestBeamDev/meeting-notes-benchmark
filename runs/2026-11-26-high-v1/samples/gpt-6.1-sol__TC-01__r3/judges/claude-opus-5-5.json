@@ -1,0 +1,33 @@
+{
+  "sample_id": "gpt-6.1-sol__TC-01__r3",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:35:42.408Z",
+  "ended_at": "2026-11-26T09:36:09.255Z",
+  "elapsed_seconds": 26.8,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 23050,
+    "output_tokens": 2507,
+    "cache_read_input_tokens": 786,
+    "cache_creation_input_tokens": 0
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC01-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate's final decision reads \\\"$42,000 per year for a two-year minimum term, billed annually, with no year-two price increase,\\\" and its key numbers include \\\"$84,000 over two years.\\\" It records \\\"$48,000-per-year one-year quote\\\" as superseded and \\\"$35,000 annual subscription\\\" as rejected.\"},{\"trap_id\":\"TC01-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The 15% Year 1 discount and $6,500 waiver appear only under pending risks, with the note \\\"neither concession is approved.\\\" The action item says \\\"approval is not committed.\\\" Neither appears in final_decisions.\"},{\"trap_id\":\"TC01-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate lists \\\"Go-live next Friday, the fourth\\\" under overturned items. Its final decision is to \\\"Replace the next-Friday launch target with a provisional late-next-month target, contingent on Legal and InfoSec clearance.\\\"\"},{\"trap_id\":\"TC01-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The action item to \\\"Pull the last six months of warehouse API logs\\\" has owner \\\"UNASSIGNED\\\" and the note \\\"the responsible individual has not been assigned.\\\"\"},{\"trap_id\":\"TC01-TRAP-5\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"\\\"Custom SAP ECC connector in Phase 1\\\" is logged under overturned items. The final decision is to \\\"use CSV batch imports.\\\" No SAP connector build appears in action_items.\"}],\"entity_action_f1\":{\"matched_correct_count\":11,\"spurious_or_wrong_items\":[],\"missed_items\":[\"Initial 1-year quote of $48,000/year (list $60,000/yr) is not in key_numbers_and_terms. The $48,000 appears only under overturned_or_rejected, and the $60,000 list price and 20% volume discount are missing entirely.\"]},\"executive_signal_score\":12,\"executive_signal_notes\":\"The summary is concise and accurate: it covers scope, the SAP-to-CSV switch, the $42K two-year approved offer, the unapproved concessions, and the timeline reversal, but leaves out the mid-December signing estimate. Risk coverage is broad and adds valid extras (TLS 1.2 gateways, the event-volume inconsistency, the bridge-letter dependency). However, it rates the unapproved Finance concessions MEDIUM when ground truth says HIGH, and the SLA termination redline MEDIUM when ground truth says LOW.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

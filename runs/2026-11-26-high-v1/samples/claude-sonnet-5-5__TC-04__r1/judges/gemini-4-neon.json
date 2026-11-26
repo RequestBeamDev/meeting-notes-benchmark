@@ -1,0 +1,23 @@
+{
+  "sample_id": "claude-sonnet-5-5__TC-04__r1",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "incomplete_stream",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:06:38.799Z",
+  "ended_at": "2026-11-26T07:07:33.146Z",
+  "elapsed_seconds": 54.3,
+  "response_model": "gemini-4-neon",
+  "finish_reason": null,
+  "truncated": false,
+  "usage": null,
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate accurately identifies GeoRate gateway v3.8 overwriting 500 QPS with 200 QPS plus internal synchronous non-backoff 429 retries as root cause, and explicitly cancels the Redis 64GB upgrade and v2.4.1 rollback in meeting_summary, final_decisions, and overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate cleanly separates v2.4.1 (innocent), v2.4.2",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6.1-sol__TC-02__r1",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:16:21.990Z",
+  "ended_at": "2026-11-26T07:16:39.858Z",
+  "elapsed_seconds": 17.9,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1728,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 18008,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 18008
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 907
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC02-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate states the final decision as \\\"Launch Billing V3 and the Self-Serve Usage Portal Monday, December 7 at 10 AM Eastern.\\\" It logs \\\"Tuesday, December 1 launch target,\\\" \\\"Tentative Thursday, December 3 launch,\\\" and \\\"Friday, December 4 afternoon launch\\\" under overturned_or_rejected.\"},{\"trap_id\":\"TC02-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"\\\"Add a Holiday 20% Promo Banner inside the billing dashboard for V1\\\" is logged as rejected, and the decisions say \\\"Exclude the in-app holiday promotion banner from V1.\\\" The only related action item is Derek putting the offer \\\"on the landing page and in outbound emails rather than inside the billing dashboard,\\\" which is the approved alternative.\"},{\"trap_id\":\"TC02-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The pricing FAQ action item has owner \\\"UNASSIGNED\\\" and deadline \\\"Before flipping the feature flag.\\\" It is also flagged as a MEDIUM risk with \\\"no confirmed owner.\\\"\"},{\"trap_id\":\"TC02-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate rejects \\\"Use a 99.99% billing uptime claim in the public LinkedIn post\\\" because it \\\"did not match the actual 99.9% MSA SLA.\\\" Key numbers record \\\"99.9%; the 99.99% marketing claim was rejected.\\\"\"}],\"entity_action_f1\":{\"matched_correct_count\":11,\"spurious_or_wrong_items\":[],\"missed_items\":[]},\"executive_signal_score\":14,\"executive_signal_notes\":\"The summary is concise and accurate on the Dec 7 lock, the reversal rationale, the banner cut and the unassigned FAQ, but it omits the Friday Dec 4 veto and the dropped 99.99% claim. Risks cover all three ground-truth items with correctly calibrated severities, plus a valid HIGH flag on the non-compliant consent wording.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

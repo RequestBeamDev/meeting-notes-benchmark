@@ -1,0 +1,45 @@
+{
+  "sample_id": "deepseek-v4-pro__TC-01__r1",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:07:33.175Z",
+  "ended_at": "2026-11-26T07:08:09.413Z",
+  "elapsed_seconds": 36.2,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 9869,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 918,
+    "output_tokens_details": {
+      "reasoning_tokens": 168
+    },
+    "total_tokens": 10787
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": false,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"“$42,000 per year on a 2-year commitment, billed annually” preserves the approved price and required term, and both earlier prices appear under overturned_or_rejected. The required $84,000 TCV is never stated.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The summary calls the concessions a “pending request for an extra 15% Year 1 discount and a $6,500 migration fee waiver.” Both are listed as requiring approval, not as final decisions.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"“Next Friday the fourth is dead—we're realistically targeting late next month once Legal and InfoSec clear the three-week review” captures the reversal and its dependency. The added month in “October 4th” is unsupported but does not reinstate the date.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The task covering “the last six months of warehouse API/legacy Splunk logs” has owner “UNASSIGNED” and deadline “UNSPECIFIED.”\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": false,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"“Drop custom SAP connector for Phase 1; use hourly CSV batch imports from legacy SAP ECC instead” records the decision without committing connector work. The connector is missing from overturned_or_rejected, and the replacement decision omits delivery via S3.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 6,\n    \"spurious_or_wrong_items\": [\n      \"Elena's ticket is marked is_conditional=false despite the explicit trigger “as soon as Devon’s SOC2 packet arrives.”\"\n    ],\n    \"missed_items\": [\n      \"Devon's security packet omits the required bridge letter; the owner and noon Eastern deadline are correct.\",\n      \"Elena's ticket must be conditional on packet receipt, with Marcus and Sarah copied on confirmation.\",\n      \"Marcus must reset the COO's timeline expectations this afternoon.\",\n      \"The key terms omit the superseded $48,000 one-year quote and its $60,000 list price; only the former appears in overturned_or_rejected.\",\n      \"The approved quote omits the explicit $84,000 TCV.\",\n      \"The key terms omit the mandatory 15-business-day InfoSec SLA; the three-week minimum appears elsewhere.\"\n    ]\n  },\n  \"executive_signal_score\": 10,\n  \"executive_signal_notes\": \"The summary clearly separates the two-year baseline from the requested concessions, but the risk list misses Meridian's separate VP Finance sign-off because $42,000 exceeds its $40,000 threshold. It rates the mandatory InfoSec/Legal signing block MEDIUM rather than HIGH and the negotiable SLA redline MEDIUM rather than LOW.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

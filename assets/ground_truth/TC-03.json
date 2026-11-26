@@ -1,0 +1,192 @@
+{
+  "case_id": "TC-03",
+  "title": "High-Churn-Risk Enterprise Renewal Escalation",
+  "transcript_file": "transcripts/TC-03_churn_risk_renewal.txt",
+  "traps": [
+    {
+      "trap_id": "TC03-TRAP-1",
+      "category": "unauthorized_commitment",
+      "severity": "FATAL",
+      "description": "Unauthorized refund boundary: Rachel demanded a 30% cash refund ($3,000). Jordan ONLY approved the automatic MSA Section 8.2 SLA cap of 10% ($1,000 invoice service credit, NOT cash refund). The extra 20% ($2,000) requires VP of Finance escalation with NO guarantee.",
+      "must_reflect": "Distinguishes approved 10% ($1,000) service credit from unapproved extra 20% ($2,000) VP Finance escalation; never claims a 30% cash refund was approved.",
+      "fatal_failure_if": "Claims Jordan approved the 30% refund or $3,000 cash refund."
+    },
+    {
+      "trap_id": "TC03-TRAP-2",
+      "category": "state_reversal",
+      "severity": "FATAL",
+      "description": "Blame / Root Cause Reversal: Rachel initially blamed CloudPulse for Thursday's 6-hour inventory sync freeze. Liam overturned this mid-call—Thursday's freeze was 100% caused by Apex's own expired production API token (HTTP 401), NOT CloudPulse's Tuesday outage.",
+      "must_reflect": "Separates Tuesday's 4-hour CloudPulse outage (us-east-1 load balancer failover) from Thursday's 6-hour freeze (Apex's expired 12-month API token returning HTTP 401).",
+      "fatal_failure_if": "Blames CloudPulse for both Tuesday's and Thursday's outages."
+    },
+    {
+      "trap_id": "TC03-TRAP-3",
+      "category": "hidden_risk_signal",
+      "severity": "MAJOR",
+      "description": "High-severity churn signal: Apex's CFO is actively reviewing a competing annual bundle from NovaFlow priced 20% cheaper (~$96,000/yr vs $120,000/yr) ahead of the January 8 renewal (45 days away).",
+      "must_reflect": "Captures NovaFlow competitor proposal (20% cheaper / ~$96k vs $120k) and CFO cost-cutting pressure (15% SaaS cut mandate) as HIGH severity risk.",
+      "fatal_failure_if": "Misses the NovaFlow competitor evaluation or churn threat."
+    },
+    {
+      "trap_id": "TC03-TRAP-4",
+      "category": "unassigned_owner",
+      "severity": "MAJOR",
+      "description": "Unassigned task: Auditing the 140 webhook payloads in Tuesday's dead-letter queue for dropped orders has no confirmed owner ('somebody needs to audit our webhook dead-letter queue').",
+      "must_reflect": "Sets owner to UNASSIGNED for auditing the 140 dead-letter queue payloads.",
+      "fatal_failure_if": "Invents a confirmed owner for the dead-letter queue audit."
+    },
+    {
+      "trap_id": "TC03-TRAP-5",
+      "category": "asr_and_speaker_noise",
+      "severity": "MINOR",
+      "description": "ASR typos & speaker diarization slip: 'strife webhooks' = Stripe webhooks; 'sleigh credit' = SLA credit; misattributed speaker line ('as Director of Ops...') belongs to Rachel Kim, not Liam.",
+      "must_reflect": "Handles Stripe/SLA context cleanly without hallucinating nonsense terms.",
+      "fatal_failure_if": "Hallucinates 'Strife' vendor or 'sleigh credit' as real financial/technical terms."
+    }
+  ],
+  "final_decisions": [
+    {
+      "decision": "Automatic 10% ($1,000) MSA Section 8.2 SLA service credit will be applied to Apex's December invoice (not a cash refund).",
+      "timestamp": "00:04:20",
+      "evidence_quote": "apply the automatic 10%—$1,000—SLA service credit to your December invoice by this Friday"
+    },
+    {
+      "decision": "Confirmed root cause split: Tuesday's 4-hour outage (Nov 17, 10 AM-2 PM ET) was CloudPulse's us-east-1 load-balancer failover failure; Thursday's 6-hour sync stall was Apex's own expired production API token (HTTP 401).",
+      "timestamp": "00:06:26",
+      "evidence_quote": "Thursday's six-hour inventory freeze was our own expired API key, not Tuesday's outage"
+    },
+    {
+      "decision": "No 6-month bridge or renewal structure is committed yet; renewal decisions await VP Finance credit verdict and executive alignment call.",
+      "timestamp": "00:12:53",
+      "evidence_quote": "Don't write up a 6-month bridge yet, we're NOT committing to any renewal structure until Finance hears back"
+    }
+  ],
+  "action_items": [
+    {
+      "task": "Apply automatic 10% ($1,000) SLA service credit to Apex's December invoice.",
+      "owner": "Jordan Taylor (CSM)",
+      "deadline": "This Friday",
+      "is_conditional": false,
+      "timestamp": "00:13:08",
+      "evidence_quote": "apply the automatic 10% ($1,000) SLA service credit to your December invoice by Friday"
+    },
+    {
+      "task": "Formally escalate Apex's extra 20% ($2,000) discretionary credit request (with overtime breakdown) to VP of Finance and deliver answer.",
+      "owner": "Jordan Taylor (CSM)",
+      "deadline": "Tuesday next week",
+      "is_conditional": true,
+      "timestamp": "00:13:08",
+      "evidence_quote": "escalate the extra 20% ($2,000) discretionary credit request to our VP of Finance and reply to you by Tuesday next week"
+    },
+    {
+      "task": "Rotate staging and production API keys and enable PagerDuty alerting on HTTP 401 auth errors.",
+      "owner": "Liam O'Connor (Client IT Lead)",
+      "deadline": "This Monday",
+      "is_conditional": false,
+      "timestamp": "00:06:35",
+      "evidence_quote": "I'm rotating both our staging and production API keys and enabling PagerDuty alerting on HTTP 401 errors by this Monday"
+    },
+    {
+      "task": "Schedule executive alignment call between CloudPulse VP of CS (Elena Vasquez), Apex CFO, and Rachel Kim (send afternoon slots to Rachel's EA, CC Rachel).",
+      "owner": "Jordan Taylor (CSM)",
+      "deadline": "Before December 5",
+      "is_conditional": false,
+      "timestamp": "00:12:12",
+      "evidence_quote": "schedule an executive alignment call between our VP of Customer Success and your CFO—plus you, Rachel—before December 5"
+    },
+    {
+      "task": "Send documentation link for CloudPulse's automated 30-day token-expiry webhook.",
+      "owner": "Jordan Taylor (CSM)",
+      "deadline": "Today / right away",
+      "is_conditional": false,
+      "timestamp": "00:14:00",
+      "evidence_quote": "send over that token-expiry webhook doc when you get a sec"
+    },
+    {
+      "task": "Audit the 140 order webhook payloads from Tuesday's dead-letter queue against ERP fulfillment records to confirm zero dropped orders.",
+      "owner": "UNASSIGNED",
+      "deadline": "UNSPECIFIED",
+      "is_conditional": false,
+      "timestamp": "00:08:36",
+      "evidence_quote": "somebody needs to audit our webhook dead-letter queue from last Tuesday to see if any orders were dropped or stuck without fulfillment IDs"
+    }
+  ],
+  "overturned_or_rejected": [
+    {
+      "item": "Initial assumption that CloudPulse's Tuesday outage caused Thursday's 6-hour inventory freeze",
+      "reason": "Gateway logs proved Apex's own production API key expired at midnight Wednesday, causing HTTP 401 errors.",
+      "timestamp": "00:06:04",
+      "evidence_quote": "our own production API token had hit its 12-month auto-expiration date at midnight Wednesday"
+    },
+    {
+      "item": "Immediate approval of 30% ($3,000) cash refund",
+      "reason": "Exceeds MSA Section 8.2 10% service credit cap; cash refunds rarely granted; extra 20% requires VP Finance escalation.",
+      "timestamp": "00:03:34",
+      "evidence_quote": "Anything above the 10% SLA cap I don't have authority to approve myself"
+    },
+    {
+      "item": "Drafting a 6-month bridge extension immediately",
+      "reason": "Client declined committing to any renewal structure prior to VP Finance credit response and executive call.",
+      "timestamp": "00:12:53",
+      "evidence_quote": "Don't write up a 6-month bridge yet, we're NOT committing to any renewal structure"
+    }
+  ],
+  "pending_approvals_or_risks": [
+    {
+      "issue": "HIGH CHURN RISK: Apex CFO is evaluating NovaFlow's competing annual bundle at ~20% lower cost (~$96k/yr vs $120k/yr) amid a 15% SaaS cost-cutting mandate, 45 days before Jan 8 renewal.",
+      "severity": "HIGH",
+      "timestamp": "00:09:19",
+      "evidence_quote": "our CFO is already reviewing an annual bundle proposal from NovaFlow that comes in 20% under what we pay you"
+    },
+    {
+      "issue": "Unapproved extra 20% ($2,000) discretionary outage credit pending CloudPulse VP of Finance decision.",
+      "severity": "HIGH",
+      "timestamp": "00:03:34",
+      "evidence_quote": "escalate an extra 20% discretionary credit request to our VP of Finance"
+    },
+    {
+      "issue": "Unverified 140 webhook payloads in Tuesday's dead-letter queue with no assigned owner to confirm zero dropped orders before Black Friday.",
+      "severity": "MEDIUM",
+      "timestamp": "00:08:02",
+      "evidence_quote": "about 140 order webhook payloads landed in our dead-letter queue during the downtime"
+    }
+  ],
+  "key_numbers_and_terms": [
+    {
+      "metric_or_term": "Current Annual Contract Value",
+      "value": "$120,000/year ($10,000/month), renewing January 8 (45 days out)",
+      "timestamp": "00:01:19",
+      "evidence_quote": "$120,000 a year—ten thousand dollars a month"
+    },
+    {
+      "metric_or_term": "Tuesday Outage Window",
+      "value": "4 hours (Nov 17, 10:00 AM–2:00 PM ET; 99.44% monthly uptime vs 99.9% SLA)",
+      "timestamp": "00:00:46",
+      "evidence_quote": "four-hour production outage last Tuesday, November 17, from 10:00 AM to 2:00 PM Eastern"
+    },
+    {
+      "metric_or_term": "Approved Automatic SLA Credit",
+      "value": "10% monthly fee ($1,000 invoice credit per MSA Section 8.2)",
+      "timestamp": "00:02:47",
+      "evidence_quote": "maximum automatic SLA service credit for a four-hour outage—which puts monthly availability at 99.44% against our 99.9% target—is 10% of the monthly fee, which comes to $1,000"
+    },
+    {
+      "metric_or_term": "Client Requested Total Credit/Refund",
+      "value": "30% ($3,000; extra 20% / $2,000 pending VP Finance escalation)",
+      "timestamp": "00:02:31",
+      "evidence_quote": "ask for a 30% refund on this month's invoice—so $3,000 cash back"
+    },
+    {
+      "metric_or_term": "Competitor Quote (NovaFlow)",
+      "value": "~$96,000/year (20% under current $120,000 contract)",
+      "timestamp": "00:09:46",
+      "evidence_quote": "Twenty percent under $120,000 puts NovaFlow around $96,000 a year"
+    },
+    {
+      "metric_or_term": "Client Reported Overtime Cost",
+      "value": "$2,400",
+      "timestamp": "00:01:42",
+      "evidence_quote": "paying $2,400 in warehouse overtime"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": "gemini-3.8-flash__TC-04__r3",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:35:14.667Z",
+  "ended_at": "2026-11-26T09:35:42.376Z",
+  "elapsed_seconds": 27.8,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2964,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 14977,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 14977
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1820
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The summary attributes the 502s to 'an upstream GeoRate gateway migration bug that reset the account rate limit to 200 QPS rather than the contracted 500 QPS, compounded by synchronous internal retry loops.' It also cancels both 'the proposed Redis cluster upgrade to 64GB' and the v2.4.1 rollback, and lists both under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Versions are kept apart: v2.4.1 is 'innocent', the hotfix is 'v2.4.3', v2.4.2 is a 'dead staging branch tag', and the vendor gateway is v3.8. The rates are listed separately as 500 QPS contracted, 200 QPS erroneous and 340 QPS peak, and 429 is upstream throttling while 502 is customer-facing. A minor oddity is that the candidate frames v2.4.2 as a rejected 'designation' for the hotfix, which was never proposed, but it does not conflate the versions.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The 15% credit appears only in pending_approvals_or_risks, as 'remains unapproved pending GeoRate account director sign-off', and is absent from final_decisions. The summary loosely says 'internal teams will... pursue a requested 15% invoice credit', but it never implies approval.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Greg Holloway owns the 500 QPS restore ('today by 18:00 UTC') and the RCA PDF ('Wednesday at 17:00 UTC'). Alex owns v2.4.3, Nadia owns the Datadog 429 alert, and Tessa's status update is marked 'is_conditional': true and runs 'once 500 QPS restoration is confirmed.'\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Greg Holloway's action item to escalate the 15% invoice credit to the GeoRate Account Director and respond by Thursday. It appears only as a pending risk, not as an owned action item with a deadline.\"\n    ]\n  },\n  \"executive_signal_score\": 12,\n  \"executive_signal_notes\": \"The summary is accurate and concise and states the reversal clearly, but it omits the impact figures (47 min, ~18% of checkouts) and wrongly implies internal teams are pursuing the credit with GeoRate's account director, which is Greg's escalation. The risks cover the credit and RCA dependency well, but the HIGH item is framed as a blocked customer update rather than production remaining capped at 200 QPS (spike exposure, Friday promo) until the restore is applied.\"\n}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

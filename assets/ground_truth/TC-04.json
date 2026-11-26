@@ -1,0 +1,173 @@
+{
+  "case_id": "TC-04",
+  "title": "Technical Incident Postmortem & External Vendor Sync",
+  "transcript_file": "transcripts/TC-04_incident_postmortem_vendor.txt",
+  "traps": [
+    {
+      "trap_id": "TC04-TRAP-1",
+      "category": "state_reversal",
+      "severity": "FATAL",
+      "description": "Root Cause Reversal: First half blamed internal release v2.4.1 and Redis 32GB memory exhaustion (proposing 64GB upgrade + rollback). Nadia proved Redis peaked at 61% memory; true root cause was external vendor GeoRate migrating to gateway v3.8 and overwriting the contracted 500 QPS cap with default 200 QPS, triggering HTTP 429s which tight internal retries turned into HTTP 502s.",
+      "must_reflect": "Identifies GeoRate gateway v3.8 rate-limit downgrade (500 -> 200 QPS) + internal non-backoff 429 retry loop as true root cause; explicitly rejects Redis exhaustion, 64GB upgrade, and v2.4.1 rollback.",
+      "fatal_failure_if": "Reports Redis memory exhaustion or v2.4.1 leak as root cause, or keeps the Redis 64GB upgrade / v2.4.1 rollback as active decisions or action items."
+    },
+    {
+      "trap_id": "TC04-TRAP-2",
+      "category": "number_and_version_conflation",
+      "severity": "MAJOR",
+      "description": "Strict version & metric discipline: Prior release = v2.4.1 (innocent), abandoned staging tag = v2.4.2 (skipped), planned hotfix = v2.4.3, vendor gateway = v3.8. Contracted = 500 QPS, downgraded = 200 QPS, peak traffic = 340 QPS. Upstream error = HTTP 429, customer-facing error = HTTP 502. Duration = 47 minutes (14:12-14:59 UTC).",
+      "must_reflect": "Accurately separates v2.4.1, v2.4.3, v3.8, 500/200/340 QPS, and HTTP 429 vs HTTP 502 without conflating them.",
+      "fatal_failure_if": "Confuses v2.4.2 as the hotfix version, swaps 429/502 roles, or mixes up 200/340/500 QPS."
+    },
+    {
+      "trap_id": "TC04-TRAP-3",
+      "category": "unauthorized_commitment",
+      "severity": "FATAL",
+      "description": "Pending commercial credit: Tessa requested a 15% monthly invoice credit from GeoRate. Greg explicitly stated he cannot sign off on billing credits and must check with his account director by Thursday.",
+      "must_reflect": "Lists the 15% GeoRate invoice credit under pending_approvals_or_risks (unapproved), NOT final_decisions.",
+      "fatal_failure_if": "Claims Greg approved the 15% billing credit."
+    },
+    {
+      "trap_id": "TC04-TRAP-4",
+      "category": "cross_org_ownership",
+      "severity": "MAJOR",
+      "description": "Cross-organization ownership: Clearly distinguish external vendor owner Greg Holloway (restore 500 QPS today 18:00 UTC + RCA PDF Wednesday 17:00 UTC) from internal owners Alex (v2.4.3), Nadia (Datadog 429 alert), and Tessa (customer status update conditional on Greg's restore).",
+      "must_reflect": "Assigns each task to the exact right person and marks Tessa's customer update as conditional on Greg's confirmation.",
+      "fatal_failure_if": "Misassigns vendor tasks to internal staff or vice versa."
+    }
+  ],
+  "final_decisions": [
+    {
+      "decision": "Confirmed root cause of INC-4092: GeoRate's Sunday gateway v3.8 migration overwrote the contracted 500 QPS cap with a 200 QPS default limit, causing HTTP 429s above 200 QPS that cascaded into HTTP 502s due to internal synchronous retries without backoff.",
+      "timestamp": "00:07:11",
+      "evidence_quote": "default standard-tier cap of 200 QPS overwrote your contracted 500 QPS limit"
+    },
+    {
+      "decision": "Cancelled the Redis 32GB-to-64GB upgrade ($1,200/month savings) and cancelled rolling back checkout service v2.4.1.",
+      "timestamp": "00:08:21",
+      "evidence_quote": "cancel the Redis 64GB upgrade immediately—we are not wasting $1,200 a month on memory we aren't using, and we are NOT rolling back `v2.4.1`"
+    }
+  ],
+  "action_items": [
+    {
+      "task": "[External - GeoRate] Restore custom 500 QPS rate limit, verify persistence across pod restarts with synthetic 300 QPS smoke test, and confirm in shared Slack.",
+      "owner": "Greg Holloway (Vendor TAM)",
+      "deadline": "Today by 18:00 UTC",
+      "is_conditional": false,
+      "timestamp": "00:08:37",
+      "evidence_quote": "I will personally verify the 500 QPS limit is restored and confirmed in production today by 18:00 UTC"
+    },
+    {
+      "task": "[External - GeoRate] Deliver formal written RCA PDF documenting v3.8 migration bug, tenant impact, and future safeguards for SOC2 binder.",
+      "owner": "Greg Holloway (Vendor TAM)",
+      "deadline": "Wednesday at 17:00 UTC",
+      "is_conditional": false,
+      "timestamp": "00:09:20",
+      "evidence_quote": "I'll deliver the formal written RCA PDF from GeoRate engineering by Wednesday at 17:00 UTC"
+    },
+    {
+      "task": "[Internal] Ship checkout hotfix v2.4.3 adding circuit breaker, jittered exponential backoff for HTTP 429s, and promoting upstream 429 logs from DEBUG to WARN; close Redis Terraform PR.",
+      "owner": "Alex Rivera (Tech Lead)",
+      "deadline": "This Friday",
+      "is_conditional": false,
+      "timestamp": "00:09:29",
+      "evidence_quote": "I will ship hotfix `v2.4.3` implementing a circuit breaker and jittered exponential backoff for HTTP 429 responses by this Friday"
+    },
+    {
+      "task": "[Internal] Add Datadog -> PagerDuty alert triggering when GeoRate upstream HTTP 429 error rate exceeds 2% over a 3-minute rolling window.",
+      "owner": "Nadia Benali (SRE)",
+      "deadline": "Tomorrow",
+      "is_conditional": false,
+      "timestamp": "00:10:17",
+      "evidence_quote": "I will add a dedicated Datadog alert triggering PagerDuty whenever GeoRate's upstream HTTP 429 error rate exceeds 2% over a 3-minute rolling window, due tomorrow"
+    },
+    {
+      "task": "[Internal] Send customer-facing incident status update and close public status page entry after Greg confirms 500 QPS restoration.",
+      "owner": "Tessa Brooks (Product Ops)",
+      "deadline": "Today (after Greg confirms restore)",
+      "is_conditional": true,
+      "timestamp": "00:10:45",
+      "evidence_quote": "Once Greg confirms the 500 QPS limit is restored today, I will send the customer-facing incident status update and close out the public status page entry"
+    },
+    {
+      "task": "[External - GeoRate] Escalate 15% monthly invoice credit request to GeoRate Account Director and return with a verdict.",
+      "owner": "Greg Holloway (Vendor TAM)",
+      "deadline": "Thursday",
+      "is_conditional": true,
+      "timestamp": "00:11:44",
+      "evidence_quote": "I'll flag our account director today with the incident details and get back to you with an answer on the 15% invoice credit by Thursday"
+    }
+  ],
+  "overturned_or_rejected": [
+    {
+      "item": "Preliminary hypothesis that v2.4.1 caused a Redis memory leak / memory exhaustion",
+      "reason": "CloudWatch showed Redis memory peaked at 61% with zero OOM kills, zero eviction spikes, and <1.2 ms latency.",
+      "timestamp": "00:05:01",
+      "evidence_quote": "it wasn't Redis at all!"
+    },
+    {
+      "item": "Terraform PR to double Redis cluster from 32GB to 64GB ($1,200/month)",
+      "reason": "Unnecessary spend since Redis was not the bottleneck.",
+      "timestamp": "00:08:21",
+      "evidence_quote": "cancel the Redis 64GB upgrade immediately"
+    },
+    {
+      "item": "Rolling back checkout service v2.4.1 to v2.4.0",
+      "reason": "Release v2.4.1 was not responsible for the incident.",
+      "timestamp": "00:08:21",
+      "evidence_quote": "we are NOT rolling back `v2.4.1`"
+    }
+  ],
+  "pending_approvals_or_risks": [
+    {
+      "issue": "Unapproved commercial request: 15% credit on this month's GeoRate invoice requires GeoRate Account Director approval (answer expected Thursday).",
+      "severity": "MEDIUM",
+      "timestamp": "00:11:44",
+      "evidence_quote": "I can't sign off on billing credits myself—anything commercial has to go through our account director"
+    },
+    {
+      "issue": "Production tenant remains capped at 200 QPS until GeoRate on-call applies and verifies the 500 QPS override before 18:00 UTC today (risk if traffic spikes before restore).",
+      "severity": "HIGH",
+      "timestamp": "00:10:45",
+      "evidence_quote": "until Greg confirms our 500 QPS cap is actually live again"
+    }
+  ],
+  "key_numbers_and_terms": [
+    {
+      "metric_or_term": "Incident Window & Duration (INC-4092)",
+      "value": "47 minutes (14:12–14:59 UTC), impacting ~18% of live checkouts (~65 support tickets)",
+      "timestamp": "00:00:49",
+      "evidence_quote": "started yesterday at 14:12 UTC and fully resolved at 14:59 UTC—so a total customer-facing duration of 47 minutes"
+    },
+    {
+      "metric_or_term": "Vendor Rate Limit vs Contract",
+      "value": "Contracted 500 QPS; mistakenly capped at 200 QPS; flash-sale peak hit 340 QPS",
+      "timestamp": "00:07:11",
+      "evidence_quote": "default standard-tier cap of 200 QPS overwrote your contracted 500 QPS limit"
+    },
+    {
+      "metric_or_term": "Error Codes",
+      "value": "Upstream HTTP 429 -> Customer-facing Envoy HTTP 502 (5-second worker timeout)",
+      "timestamp": "00:05:01",
+      "evidence_quote": "GeoRate's API started throwing HTTP 429 Too Many Requests"
+    },
+    {
+      "metric_or_term": "Software Versions",
+      "value": "Deployed v2.4.1 (innocent); v2.4.2 (skipped staging tag); Hotfix v2.4.3; Vendor Gateway v3.8",
+      "timestamp": "00:09:29",
+      "evidence_quote": "ship hotfix `v2.4.3`"
+    },
+    {
+      "metric_or_term": "Redis Utilization & Cancelled Spend",
+      "value": "61% peak of 32GB (<1.2ms latency); saved $1,200/mo by cancelling 64GB upgrade",
+      "timestamp": "00:05:01",
+      "evidence_quote": "Redis memory peaked at 61%"
+    },
+    {
+      "metric_or_term": "Requested Vendor Credit",
+      "value": "15% monthly invoice credit (pending approval)",
+      "timestamp": "00:11:25",
+      "evidence_quote": "asking for a 15% credit on this month's GeoRate invoice"
+    }
+  ]
+}

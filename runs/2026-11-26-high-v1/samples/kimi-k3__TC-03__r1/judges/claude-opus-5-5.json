@@ -1,0 +1,40 @@
+{
+  "sample_id": "kimi-k3__TC-03__r1",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:33:18.384Z",
+  "ended_at": "2026-11-26T07:33:51.275Z",
+  "elapsed_seconds": 32.9,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2782,
+    "cache_read_input_tokens": 645,
+    "cache_creation_input_tokens": 15732,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 15732
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1767
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC03-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate separates the approved credit (\\\"$1,000 automatic SLA credit\\\" and \\\"$1,000 service credit applied to next invoice, not cash refund\\\") from the \\\"extra $2,000 discretionary credit to Finance with no approval guarantee\\\". It lists the 30%/$3,000 cash refund under overturned_or_rejected.\"},{\"trap_id\":\"TC03-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The summary states CloudPulse \\\"accepted responsibility only for Tuesday's four-hour us-east-1 load-balancer failover outage\\\" and that Thursday's freeze \\\"was traced to Apex's own expired production API token\\\". The decisions and overturned items keep the two causes separate.\"},{\"trap_id\":\"TC03-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"NovaFlow churn risk is flagged at severity HIGH (\\\"Active churn and competitive displacement risk from CFO review of NovaFlow bundle\\\"). Key numbers capture \\\"approximately $96,000 per year\\\" and the \\\"15% SaaS spend cut\\\".\"},{\"trap_id\":\"TC03-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The dead-letter queue task \\\"Verify and reconcile the 140 dead-letter webhook events\\\" has owner \\\"UNASSIGNED\\\". No owner is invented.\"},{\"trap_id\":\"TC03-TRAP-5\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The output contains no 'strife' or 'sleigh credit' terms; it uses \\\"SLA service credit\\\" throughout. The misattributed 'Director of Ops' line is not assigned to Liam.\"}],\"entity_action_f1\":{\"matched_correct_count\":10,\"spurious_or_wrong_items\":[\"Token-expiry webhook doc action has deadline 'UNSPECIFIED', but Jordan said 'Sending right now' at 00:14:07 (ground truth: Today / right away).\"],\"missed_items\":[\"Client-reported $2,400 warehouse overtime cost is absent from key_numbers and the rest of the output.\"]},\"executive_signal_score\":13,\"executive_signal_notes\":\"The summary is concise and accurate. It covers the root-cause split, the $1,000 approved versus $2,000 pending credit, the remediation, the exec call and the NovaFlow churn threat. The risk section covers all key risks and adds a sensible migration-risk item, but it rates the DLQ audit HIGH (ground truth: MEDIUM), omits the $2,400 overtime figure, and leaves the $96k/15% figures out of the NovaFlow risk text.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

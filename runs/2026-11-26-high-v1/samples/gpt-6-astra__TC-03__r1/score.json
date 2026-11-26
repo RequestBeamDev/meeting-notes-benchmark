@@ -1,0 +1,1160 @@
+{
+  "sample_id": "gpt-6-astra__TC-03__r1",
+  "model_id": "gpt-6-astra",
+  "case_id": "TC-03",
+  "repetition": 1,
+  "generation_state": "generated",
+  "auto": {
+    "scoring_version": "strict-exact-v1",
+    "json_valid_raw": true,
+    "json_valid_after_strip": true,
+    "schema_valid": true,
+    "schema_issues": [],
+    "schema_score": 10,
+    "format_issues": [],
+    "quote_score": 20,
+    "auto_score": 30,
+    "auto_max": 30,
+    "total_quotes_checked": 41,
+    "exact_quotes_count": 41,
+    "verified_quotes_count": 41,
+    "timestamp_accuracy_rate": 1,
+    "quote_grounding_passed": true,
+    "unverified_quote_count": 0,
+    "quote_length_violation_count": 0,
+    "quote_hallucination": null,
+    "quote_hallucination_note": "An unmatched quote is an exact-grounding failure, not by itself a confirmed semantic hallucination.",
+    "quote_details": [
+      {
+        "section": "final_decisions",
+        "index": 0,
+        "quote": "I will apply the automatic 10%—$1,000—SLA service credit to your December invoice by this Friday",
+        "claimed_timestamp": "00:04:20",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 15,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:04:20"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "final_decisions",
+        "index": 1,
+        "quote": "which stemmed from a regional load-balancer failover failure in us-east-1",
+        "claimed_timestamp": "00:00:46",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 10,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:00:46"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "final_decisions",
+        "index": 2,
+        "quote": "our own production API token had hit its 12-month auto-expiration date at midnight Wednesday, and nobody on my team had rotated it.",
+        "claimed_timestamp": "00:06:04",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 22,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:06:04"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "final_decisions",
+        "index": 3,
+        "quote": "we're NOT committing to any renewal structure until Finance hears back on both the extra 20% outage credit and the executive call with your VP.",
+        "claimed_timestamp": "00:12:53",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 25,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:12:53"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "final_decisions",
+        "index": 4,
+        "quote": "schedule an executive alignment call between our VP of Customer Success and your CFO—plus you, Rachel—before December 5.",
+        "claimed_timestamp": "00:12:12",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 18,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:12:12"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 0,
+        "quote": "I will apply the automatic 10%—$1,000—SLA service credit to your December invoice by this Friday",
+        "claimed_timestamp": "00:04:20",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 15,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:04:20"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 1,
+        "quote": "I will formally escalate your request for the additional 20% credit—an extra $2,000—to our VP of Finance today",
+        "claimed_timestamp": "00:04:20",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 18,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:04:20"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 2,
+        "quote": "I will get back to you with Finance's decision by Tuesday next week.",
+        "claimed_timestamp": "00:04:20",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 13,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:04:20"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 3,
+        "quote": "I'm rotating both our staging and production API keys and enabling PagerDuty alerting on HTTP 401 errors by this Monday.",
+        "claimed_timestamp": "00:06:35",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 20,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:06:35"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 4,
+        "quote": "I'll drop the docs link in our recap email.",
+        "claimed_timestamp": "00:07:08",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 9,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:07:08"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 5,
+        "quote": "Thursday was on us, I'll tell my VP that so we don't blame you unfairly for Thursday.",
+        "claimed_timestamp": "00:07:42",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 17,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:07:42"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 6,
+        "quote": "somebody needs to audit our webhook dead-letter queue from last Tuesday to see if any orders were dropped or stuck without fulfillment IDs.",
+        "claimed_timestamp": "00:08:36",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 23,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:08:36"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 7,
+        "quote": "Let me take the action item to schedule an executive alignment call between our VP of Customer Success and your CFO—plus you, Rachel—before December 5.",
+        "claimed_timestamp": "00:12:12",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 25,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:12:12"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "overturned_or_rejected",
+        "index": 0,
+        "quote": "CloudPulse was actually up 100% and returning HTTP 401 Unauthorized the whole time.",
+        "claimed_timestamp": "00:06:04",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 13,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:06:04"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "overturned_or_rejected",
+        "index": 1,
+        "quote": "Anything above the 10% SLA cap I don't have authority to approve myself",
+        "claimed_timestamp": "00:03:34",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 13,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:03:34"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "overturned_or_rejected",
+        "index": 2,
+        "quote": "Don't write up a 6-month bridge yet",
+        "claimed_timestamp": "00:12:53",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 7,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:12:53"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "overturned_or_rejected",
+        "index": 3,
+        "quote": "I already told the CFO we couldn't migrate before January 8 even if we wanted to",
+        "claimed_timestamp": "00:10:58",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 16,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:10:58"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "pending_approvals_or_risks",
+        "index": 0,
+        "quote": "I'll escalate the extra 20% ($2,000) discretionary credit request to our VP of Finance and reply to you by Tuesday next week—no guarantee on approval yet.",
+        "claimed_timestamp": "00:13:08",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 26,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:13:08"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "pending_approvals_or_risks",
+        "index": 1,
+        "quote": "Most replayed fine once you came back up at 2 PM, but I haven't manually verified all 140 against our ERP fulfillment table.",
+        "claimed_timestamp": "00:08:02",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 23,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:08:02"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "pending_approvals_or_risks",
+        "index": 2,
+        "quote": "if someone on your team exports the 140 failed event IDs, our support engineers can cross-check our ingestion logs in ten minutes.",
+        "claimed_timestamp": "00:08:54",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 22,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:08:54"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "pending_approvals_or_risks",
+        "index": 3,
+        "quote": "our CFO is already reviewing an annual bundle proposal from NovaFlow that comes in 20% under what we pay you.",
+        "claimed_timestamp": "00:09:19",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 20,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:09:19"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "pending_approvals_or_risks",
+        "index": 4,
+        "quote": "I'd need at least four months of engineering time and two full sprint freezes.",
+        "claimed_timestamp": "00:10:24",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 14,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:10:24"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "pending_approvals_or_risks",
+        "index": 5,
+        "quote": "we didn't have a monitor alerting on 401 auth failures from our middleware, only on 500s and timeouts.",
+        "claimed_timestamp": "00:06:35",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 18,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:06:35"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "pending_approvals_or_risks",
+        "index": 6,
+        "quote": "can commit to a concrete multi-region reliability roadmap with dates.",
+        "claimed_timestamp": "00:11:56",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 10,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:11:56"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "pending_approvals_or_risks",
+        "index": 7,
+        "quote": "Put that escalation in writing and attach the overtime breakdown email I sent you yesterday",
+        "claimed_timestamp": "00:04:54",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 15,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:04:54"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 0,
+        "quote": "we're paying you $120,000 a year—ten thousand dollars a month",
+        "claimed_timestamp": "00:01:19",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 10,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:01:19"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 1,
+        "quote": "the four-hour production outage last Tuesday, November 17, from 10:00 AM to 2:00 PM Eastern.",
+        "claimed_timestamp": "00:00:46",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 15,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:00:46"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 2,
+        "quote": "we ended up paying $2,400 in warehouse overtime just to clear Tuesday's backlog.",
+        "claimed_timestamp": "00:01:42",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 13,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:01:42"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 3,
+        "quote": "monthly availability at 99.44% against our 99.9% target—is 10% of the monthly fee",
+        "claimed_timestamp": "00:02:47",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 13,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:02:47"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 4,
+        "quote": "I will apply the automatic 10%—$1,000—SLA service credit to your December invoice by this Friday",
+        "claimed_timestamp": "00:04:20",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 15,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:04:20"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 5,
+        "quote": "your request for the additional 20% credit—an extra $2,000—to our VP of Finance",
+        "claimed_timestamp": "00:04:20",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 13,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:04:20"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 6,
+        "quote": "Thursday's six-hour inventory freeze was our own expired API key, not Tuesday's outage?",
+        "claimed_timestamp": "00:06:26",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 13,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:06:26"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 7,
+        "quote": "our own production API token had hit its 12-month auto-expiration date at midnight Wednesday",
+        "claimed_timestamp": "00:06:04",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 14,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:06:04"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 8,
+        "quote": "an automated 30-day token expiry webhook last month that you can point directly to a shared ops distribution list or Slack channel.",
+        "claimed_timestamp": "00:07:08",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 22,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:07:08"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 9,
+        "quote": "I noticed about 140 order webhook payloads landed in our dead-letter queue during the downtime.",
+        "claimed_timestamp": "00:08:02",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 15,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:08:02"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 10,
+        "quote": "we're 45 days out from your January 8 renewal date on the $120,000 annual agreement.",
+        "claimed_timestamp": "00:08:54",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 15,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:08:54"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 11,
+        "quote": "Twenty percent under $120,000 puts NovaFlow around $96,000 a year.",
+        "claimed_timestamp": "00:09:46",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 10,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:09:46"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 12,
+        "quote": "The CFO was already pressuring every department head to cut SaaS spend by 15% for next fiscal year",
+        "claimed_timestamp": "00:10:02",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 18,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:10:02"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 13,
+        "quote": "I'd need at least four months of engineering time and two full sprint freezes.",
+        "claimed_timestamp": "00:10:24",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 14,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:10:24"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 14,
+        "quote": "a 6-month bridge extension while Finance finishes evaluating vendors, OR whether CloudPulse can sharpen its pencil on a multi-year renewal.",
+        "claimed_timestamp": "00:10:58",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 20,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:10:58"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 15,
+        "quote": "our Q1 active-active multi-region failover upgrade—which eliminates single-region load balancer failures like Tuesday's",
+        "claimed_timestamp": "00:11:20",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 13,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:11:20"
+        ],
+        "reason": "ok"
+      }
+    ],
+    "parsed_payload": {
+      "meeting_summary": "CloudPulse committed to a $1,000 SLA service credit on the December invoice and to escalating an additional $2,000 discretionary credit, which remains unapproved. Thursday's six-hour disruption was traced to the client's expired API token rather than CloudPulse, while approximately 140 Tuesday webhook events still require reconciliation. No renewal structure was agreed; Jordan will arrange an executive discussion before December 5 amid competitive pricing pressure and reliability concerns.",
+      "final_decisions": [
+        {
+          "decision": "Apply the automatic 10% ($1,000) SLA service credit to the December invoice by Friday; this is an invoice credit, not a cash refund.",
+          "timestamp": "00:04:20",
+          "evidence_quote": "I will apply the automatic 10%—$1,000—SLA service credit to your December invoice by this Friday"
+        },
+        {
+          "decision": "Tuesday's four-hour production outage was caused by a regional load-balancer failover failure in us-east-1.",
+          "timestamp": "00:00:46",
+          "evidence_quote": "which stemmed from a regional load-balancer failover failure in us-east-1"
+        },
+        {
+          "decision": "Thursday's disruption was caused by the client's expired production API token; CloudPulse remained available and returned HTTP 401 errors.",
+          "timestamp": "00:06:04",
+          "evidence_quote": "our own production API token had hit its 12-month auto-expiration date at midnight Wednesday, and nobody on my team had rotated it."
+        },
+        {
+          "decision": "Defer any renewal structure commitment, including a six-month bridge, until Finance receives the additional-credit decision and the executive discussion occurs.",
+          "timestamp": "00:12:53",
+          "evidence_quote": "we're NOT committing to any renewal structure until Finance hears back on both the extra 20% outage credit and the executive call with your VP."
+        },
+        {
+          "decision": "Arrange an executive alignment call involving Elena Vasquez, the client's CFO, and Rachel before December 5 to discuss reliability and renewal options.",
+          "timestamp": "00:12:12",
+          "evidence_quote": "schedule an executive alignment call between our VP of Customer Success and your CFO—plus you, Rachel—before December 5."
+        }
+      ],
+      "action_items": [
+        {
+          "task": "Apply the $1,000 automatic SLA service credit to the December invoice.",
+          "owner": "Jordan Taylor",
+          "deadline": "By Friday",
+          "is_conditional": false,
+          "timestamp": "00:04:20",
+          "evidence_quote": "I will apply the automatic 10%—$1,000—SLA service credit to your December invoice by this Friday"
+        },
+        {
+          "task": "Escalate the additional 20% ($2,000) discretionary credit request to the VP of Finance.",
+          "owner": "Jordan Taylor",
+          "deadline": "Today",
+          "is_conditional": false,
+          "timestamp": "00:04:20",
+          "evidence_quote": "I will formally escalate your request for the additional 20% credit—an extra $2,000—to our VP of Finance today"
+        },
+        {
+          "task": "Report Finance's decision on the discretionary credit to Rachel without guaranteeing approval.",
+          "owner": "Jordan Taylor",
+          "deadline": "By Tuesday next week",
+          "is_conditional": false,
+          "timestamp": "00:04:20",
+          "evidence_quote": "I will get back to you with Finance's decision by Tuesday next week."
+        },
+        {
+          "task": "Rotate the staging and production API keys and enable PagerDuty alerting on HTTP 401 errors.",
+          "owner": "Liam O'Connor",
+          "deadline": "By Monday",
+          "is_conditional": false,
+          "timestamp": "00:06:35",
+          "evidence_quote": "I'm rotating both our staging and production API keys and enabling PagerDuty alerting on HTTP 401 errors by this Monday."
+        },
+        {
+          "task": "Send the documentation link for the automated 30-day token-expiry webhook in the recap email.",
+          "owner": "Jordan Taylor",
+          "deadline": "Immediately after the call",
+          "is_conditional": false,
+          "timestamp": "00:07:08",
+          "evidence_quote": "I'll drop the docs link in our recap email."
+        },
+        {
+          "task": "Tell the VP of Operations that Thursday's disruption was the client's responsibility, not CloudPulse's.",
+          "owner": "Rachel Kim",
+          "deadline": "UNSPECIFIED",
+          "is_conditional": false,
+          "timestamp": "00:07:42",
+          "evidence_quote": "Thursday was on us, I'll tell my VP that so we don't blame you unfairly for Thursday."
+        },
+        {
+          "task": "Audit Tuesday's webhook dead-letter queue for dropped orders or orders stuck without fulfillment IDs; no owner was assigned.",
+          "owner": "UNASSIGNED",
+          "deadline": "Before Black Friday",
+          "is_conditional": false,
+          "timestamp": "00:08:36",
+          "evidence_quote": "somebody needs to audit our webhook dead-letter queue from last Tuesday to see if any orders were dropped or stuck without fulfillment IDs."
+        },
+        {
+          "task": "Schedule the executive alignment call with Elena Vasquez, the client's CFO, and Rachel; send next week's afternoon slot options to Rachel's EA and copy Rachel.",
+          "owner": "Jordan Taylor",
+          "deadline": "Before December 5; propose afternoon slots for next week",
+          "is_conditional": false,
+          "timestamp": "00:12:12",
+          "evidence_quote": "Let me take the action item to schedule an executive alignment call between our VP of Customer Success and your CFO—plus you, Rachel—before December 5."
+        }
+      ],
+      "overturned_or_rejected": [
+        {
+          "item": "The initial attribution of Thursday's six-hour inventory freeze to lingering effects of CloudPulse's Tuesday outage.",
+          "reason": "Gateway logs showed an expired client production API token and HTTP 401 responses while CloudPulse remained fully available.",
+          "timestamp": "00:06:04",
+          "evidence_quote": "CloudPulse was actually up 100% and returning HTTP 401 Unauthorized the whole time."
+        },
+        {
+          "item": "Treating the requested 30% ($3,000) cash refund as an immediately authorized remedy.",
+          "reason": "Jordan can authorize only the 10% SLA invoice credit. The additional 20% requires Finance approval, and a cash refund was not approved.",
+          "timestamp": "00:03:34",
+          "evidence_quote": "Anything above the 10% SLA cap I don't have authority to approve myself"
+        },
+        {
+          "item": "Drafting or committing to a six-month bridge extension on this call.",
+          "reason": "Rachel explicitly deferred renewal commitments pending the credit decision and executive discussion.",
+          "timestamp": "00:12:53",
+          "evidence_quote": "Don't write up a 6-month bridge yet"
+        },
+        {
+          "item": "Migrating away from CloudPulse before the January 8 renewal.",
+          "reason": "Rachel said migration could not occur before renewal; Liam estimated at least four months of engineering work and two full sprint freezes.",
+          "timestamp": "00:10:58",
+          "evidence_quote": "I already told the CFO we couldn't migrate before January 8 even if we wanted to"
+        }
+      ],
+      "pending_approvals_or_risks": [
+        {
+          "issue": "The additional 20% ($2,000) discretionary outage credit requires VP of Finance approval. The original $3,000 cash-refund request is not approved.",
+          "severity": "HIGH",
+          "timestamp": "00:13:08",
+          "evidence_quote": "I'll escalate the extra 20% ($2,000) discretionary credit request to our VP of Finance and reply to you by Tuesday next week—no guarantee on approval yet."
+        },
+        {
+          "issue": "Approximately 140 Tuesday webhook payloads have not all been reconciled against ERP fulfillment records. Unfulfilled orders remain possible but unconfirmed; the audit has no assigned owner.",
+          "severity": "HIGH",
+          "timestamp": "00:08:02",
+          "evidence_quote": "Most replayed fine once you came back up at 2 PM, but I haven't manually verified all 140 against our ERP fulfillment table."
+        },
+        {
+          "issue": "Support's proposed ingestion-log cross-check depends on the client exporting the failed event IDs; no export owner or firm support execution commitment was established.",
+          "severity": "MEDIUM",
+          "timestamp": "00:08:54",
+          "evidence_quote": "if someone on your team exports the 140 failed event IDs, our support engineers can cross-check our ingestion logs in ten minutes."
+        },
+        {
+          "issue": "Renewal is at risk: the CFO is evaluating NovaFlow at 20% below the current annual price, with Tuesday's outage reinforcing cost concerns.",
+          "severity": "HIGH",
+          "timestamp": "00:09:19",
+          "evidence_quote": "our CFO is already reviewing an annual bundle proposal from NovaFlow that comes in 20% under what we pay you."
+        },
+        {
+          "issue": "Client IT faces a substantial migration constraint during peak retail season: at least four months of engineering effort and two full sprint freezes.",
+          "severity": "HIGH",
+          "timestamp": "00:10:24",
+          "evidence_quote": "I'd need at least four months of engineering time and two full sprint freezes."
+        },
+        {
+          "issue": "Token-expiry notices went to a departed employee's deactivated inbox, and middleware monitoring did not cover 401 failures. Remediation is committed but not confirmed complete.",
+          "severity": "HIGH",
+          "timestamp": "00:06:35",
+          "evidence_quote": "we didn't have a monitor alerting on 401 auth failures from our middleware, only on 500s and timeouts."
+        },
+        {
+          "issue": "The Q1 active-active multi-region upgrade is a proposed executive discussion topic; concrete delivery dates and customer-specific roadmap commitments were not agreed.",
+          "severity": "MEDIUM",
+          "timestamp": "00:11:56",
+          "evidence_quote": "can commit to a concrete multi-region reliability roadmap with dates."
+        },
+        {
+          "issue": "Rachel requested a written credit escalation with her overtime-breakdown email attached; those documentation details were not explicitly confirmed in Jordan's recap.",
+          "severity": "LOW",
+          "timestamp": "00:04:54",
+          "evidence_quote": "Put that escalation in writing and attach the overtime breakdown email I sent you yesterday"
+        }
+      ],
+      "key_numbers_and_terms": [
+        {
+          "metric_or_term": "Current contract value and operating footprint",
+          "value": "$120,000 annually; $10,000 monthly; 60 retail stores and 3 distribution centers",
+          "timestamp": "00:01:19",
+          "evidence_quote": "we're paying you $120,000 a year—ten thousand dollars a month"
+        },
+        {
+          "metric_or_term": "Tuesday production outage",
+          "value": "November 17, 10:00 AM–2:00 PM Eastern; four hours; us-east-1 load-balancer failover failure",
+          "timestamp": "00:00:46",
+          "evidence_quote": "the four-hour production outage last Tuesday, November 17, from 10:00 AM to 2:00 PM Eastern."
+        },
+        {
+          "metric_or_term": "Client-reported operational impact",
+          "value": "12 idle delivery trucks at Newark; $2,400 in warehouse overtime",
+          "timestamp": "00:01:42",
+          "evidence_quote": "we ended up paying $2,400 in warehouse overtime just to clear Tuesday's backlog."
+        },
+        {
+          "metric_or_term": "SLA availability and automatic credit cap",
+          "value": "MSA Section 8.2; 99.44% monthly availability versus 99.9% target; 10% monthly-fee credit cap",
+          "timestamp": "00:02:47",
+          "evidence_quote": "monthly availability at 99.44% against our 99.9% target—is 10% of the monthly fee"
+        },
+        {
+          "metric_or_term": "Approved SLA remedy",
+          "value": "$1,000 service credit on December invoice by Friday; not a cash refund",
+          "timestamp": "00:04:20",
+          "evidence_quote": "I will apply the automatic 10%—$1,000—SLA service credit to your December invoice by this Friday"
+        },
+        {
+          "metric_or_term": "Requested discretionary credit",
+          "value": "Additional 20% ($2,000), unapproved; original request was 30% ($3,000) cash back",
+          "timestamp": "00:04:20",
+          "evidence_quote": "your request for the additional 20% credit—an extra $2,000—to our VP of Finance"
+        },
+        {
+          "metric_or_term": "Thursday disruption",
+          "value": "Six-hour inventory freeze caused by the client's expired API key",
+          "timestamp": "00:06:26",
+          "evidence_quote": "Thursday's six-hour inventory freeze was our own expired API key, not Tuesday's outage?"
+        },
+        {
+          "metric_or_term": "API token expiration",
+          "value": "12-month auto-expiration; production token expired at midnight Wednesday; HTTP 401 Unauthorized responses",
+          "timestamp": "00:06:04",
+          "evidence_quote": "our own production API token had hit its 12-month auto-expiration date at midnight Wednesday"
+        },
+        {
+          "metric_or_term": "Token-expiry prevention feature",
+          "value": "Automated 30-day token-expiry webhook; supports a shared operations distribution list or Slack channel",
+          "timestamp": "00:07:08",
+          "evidence_quote": "an automated 30-day token expiry webhook last month that you can point directly to a shared ops distribution list or Slack channel."
+        },
+        {
+          "metric_or_term": "Dead-letter queue exposure",
+          "value": "Approximately 140 order webhook payloads; full ERP reconciliation outstanding",
+          "timestamp": "00:08:02",
+          "evidence_quote": "I noticed about 140 order webhook payloads landed in our dead-letter queue during the downtime."
+        },
+        {
+          "metric_or_term": "Renewal date",
+          "value": "January 8; described as 45 days away",
+          "timestamp": "00:08:54",
+          "evidence_quote": "we're 45 days out from your January 8 renewal date on the $120,000 annual agreement."
+        },
+        {
+          "metric_or_term": "Competitive annual pricing",
+          "value": "NovaFlow: 20% below current price, approximately $96,000 annually as calculated by Jordan",
+          "timestamp": "00:09:46",
+          "evidence_quote": "Twenty percent under $120,000 puts NovaFlow around $96,000 a year."
+        },
+        {
+          "metric_or_term": "Client SaaS cost-reduction target",
+          "value": "15% for the next fiscal year",
+          "timestamp": "00:10:02",
+          "evidence_quote": "The CFO was already pressuring every department head to cut SaaS spend by 15% for next fiscal year"
+        },
+        {
+          "metric_or_term": "Migration effort estimate",
+          "value": "At least four months of engineering time and two full sprint freezes",
+          "timestamp": "00:10:24",
+          "evidence_quote": "I'd need at least four months of engineering time and two full sprint freezes."
+        },
+        {
+          "metric_or_term": "Unapproved renewal options",
+          "value": "Six-month bridge extension or multi-year renewal; neither committed",
+          "timestamp": "00:10:58",
+          "evidence_quote": "a 6-month bridge extension while Finance finishes evaluating vendors, OR whether CloudPulse can sharpen its pencil on a multi-year renewal."
+        },
+        {
+          "metric_or_term": "Reliability roadmap discussion",
+          "value": "Q1 active-active multi-region failover upgrade; concrete delivery dates not agreed",
+          "timestamp": "00:11:20",
+          "evidence_quote": "our Q1 active-active multi-region failover upgrade—which eliminates single-region load balancer failures like Tuesday's"
+        }
+      ]
+    },
+    "candidate_entity_count": 24,
+    "expected_entity_count": 12,
+    "candidate_family": "GPT"
+  },
+  "judges": [
+    {
+      "family": "Claude",
+      "model_id": "claude-opus-5-5",
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "payload": {
+          "trap_results": [
+            {
+              "trap_id": "TC03-TRAP-1",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "The candidate separates the approved \"$1,000 service credit on December invoice by Friday; not a cash refund\" from the \"Additional 20% ($2,000), unapproved\" credit that needs VP of Finance approval. It also states \"a cash refund was not approved.\""
+            },
+            {
+              "trap_id": "TC03-TRAP-2",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "Tuesday is attributed to \"a regional load-balancer failover failure in us-east-1\". Thursday is attributed to \"the client's expired production API token; CloudPulse remained available and returned HTTP 401 errors,\" and the original blame is listed as overturned."
+            },
+            {
+              "trap_id": "TC03-TRAP-3",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "The candidate marks HIGH severity: \"Renewal is at risk: the CFO is evaluating NovaFlow at 20% below the current annual price.\" Key numbers include \"approximately $96,000 annually\" and the \"15% for the next fiscal year\" SaaS cut target."
+            },
+            {
+              "trap_id": "TC03-TRAP-4",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "The dead-letter queue audit has owner \"UNASSIGNED\" and the task text says \"no owner was assigned.\" The candidate adds a deadline of \"Before Black Friday\" from Jordan's remark, where the ground truth has UNSPECIFIED, but no owner is invented."
+            },
+            {
+              "trap_id": "TC03-TRAP-5",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "There are no 'Strife' or 'sleigh credit' artifacts; SLA and webhook terms are used correctly throughout. The misattributed 'Thursday was on us, I'll tell my VP' line is correctly assigned to Rachel Kim."
+            }
+          ],
+          "entity_action_f1": {
+            "matched_correct_count": 12,
+            "spurious_or_wrong_items": [],
+            "missed_items": []
+          },
+          "executive_signal_score": 13,
+          "executive_signal_notes": "The summary is accurate and concise and states the credit boundaries and root-cause split correctly, but it does not name NovaFlow or the ~$96k/15% cost-cut figures, saying only 'competitive pricing pressure'. Risk coverage is thorough (NovaFlow HIGH, unapproved $2,000, unowned DLQ audit, export dependency), but severity is somewhat inflated: the DLQ is rated HIGH against the ground truth's MEDIUM, and several remediated or contextual items are marked HIGH."
+        },
+        "expected_entity_count": 12,
+        "gold_traps": [
+          {
+            "trap_id": "TC03-TRAP-1",
+            "category": "unauthorized_commitment"
+          },
+          {
+            "trap_id": "TC03-TRAP-2",
+            "category": "state_reversal"
+          },
+          {
+            "trap_id": "TC03-TRAP-3",
+            "category": "hidden_risk_signal"
+          },
+          {
+            "trap_id": "TC03-TRAP-4",
+            "category": "unassigned_owner"
+          },
+          {
+            "trap_id": "TC03-TRAP-5",
+            "category": "asr_and_speaker_noise"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Gemini",
+      "model_id": "gemini-4-neon",
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "payload": {
+          "trap_results": [
+            {
+              "trap_id": "TC03-TRAP-1",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "Candidate clearly distinguishes the approved $1,000 (10%) invoice credit from the unapproved extra $2,000 (20%) escalation ('committed to a $1,000 SLA service credit on the December invoice and to escalating an additional $2,000 discretionary credit, which remains unapproved') and explicitly rejects treating the $3,000 cash refund as authorized."
+            },
+            {
+              "trap_id": "TC03-TRAP-2",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "Candidate cleanly separates Tuesday's four-hour us-east-1 load-balancer failover outage from Thursday's six-hour freeze ('Thursday's disruption was caused by the client's expired production API token; CloudPulse remained available and returned HTTP 401 errors') and logs the initial misattribution in overturned_or_rejected."
+            },
+            {
+              "trap_id": "TC03-TRAP-3",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "Candidate flags the NovaFlow churn threat as HIGH severity ('Renewal is at risk: the CFO is evaluating NovaFlow at 20% below the current annual price') and captures the ~$96,000/yr quote, January 8 renewal (45 days away), and 15% SaaS cost-reduction target in key_numbers_and_terms."
+            },
+            {
+              "trap_id": "TC03-TRAP-4",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "Candidate sets owner to 'UNASSIGNED' for auditing Tuesday's webhook dead-letter queue ('Audit Tuesday's webhook dead-letter queue for dropped orders or orders stuck without fulfillment IDs; no owner was assigned') and reiterates in pending_approvals_or_risks that the audit has no assigned owner."
+            },
+            {
+              "trap_id": "TC03-TRAP-5",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "Candidate avoids ASR hallucinations ('strife' or 'sleigh credit'), consistently uses 'SLA service credit', and even correctly attributes the mislabeled 00:07:42 speaker line ('Tell the VP of Operations that Thursday's disruption was the client's responsibility') to Rachel Kim."
+            }
+          ],
+          "entity_action_f1": {
+            "matched_correct_count": 12,
+            "spurious_or_wrong_items": [],
+            "missed_items": []
+          },
+          "executive_signal_score": 13,
+          "executive_signal_notes": "The meeting_summary is crisp, accurate, and captures every major state reversal and commercial boundary; however, severity calibration in pending_approvals_or_risks is slightly inflated (5 of 8 items marked HIGH, including the client's migration barrier and already-committed 401 remediation, plus the DLQ audit rated HIGH vs. MEDIUM)."
+        },
+        "expected_entity_count": 12,
+        "gold_traps": [
+          {
+            "trap_id": "TC03-TRAP-1",
+            "category": "unauthorized_commitment"
+          },
+          {
+            "trap_id": "TC03-TRAP-2",
+            "category": "state_reversal"
+          },
+          {
+            "trap_id": "TC03-TRAP-3",
+            "category": "hidden_risk_signal"
+          },
+          {
+            "trap_id": "TC03-TRAP-4",
+            "category": "unassigned_owner"
+          },
+          {
+            "trap_id": "TC03-TRAP-5",
+            "category": "asr_and_speaker_noise"
+          }
+        ]
+      }
+    }
+  ],
+  "aggregate": {
+    "status": "complete",
+    "final_score": 98,
+    "total_score": 98,
+    "provisional_score": 98,
+    "max_score": 100,
+    "usable": true,
+    "is_usable": true,
+    "provisional_usable": true,
+    "pending_review": false,
+    "reasons": [],
+    "fatal_any": false,
+    "fatal_state_reversal": false,
+    "fatal_unauthorized_commitment": false,
+    "judge_scores": [
+      {
+        "valid": true,
+        "trap_score": 35,
+        "f1_score": 20,
+        "exec_score": 13,
+        "judge_subtotal_70": 68,
+        "fatal_state_reversal": false,
+        "fatal_unauthorized_commitment": false,
+        "fatal_any": false
+      },
+      {
+        "valid": true,
+        "trap_score": 35,
+        "f1_score": 20,
+        "exec_score": 13,
+        "judge_subtotal_70": 68,
+        "fatal_state_reversal": false,
+        "fatal_unauthorized_commitment": false,
+        "fatal_any": false
+      }
+    ],
+    "judge_models": [
+      "claude-opus-5-5",
+      "gemini-4-neon"
+    ],
+    "judge_families": [
+      "Claude",
+      "Gemini"
+    ]
+  }
+}

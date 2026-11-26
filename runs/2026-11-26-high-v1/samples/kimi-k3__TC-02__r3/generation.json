@@ -1,0 +1,25 @@
+{
+  "sample_id": "kimi-k3__TC-02__r3",
+  "model_id": "kimi-k3",
+  "case_id": "TC-02",
+  "repetition": 3,
+  "family": "Kimi",
+  "phase": "generation",
+  "state": "http_error",
+  "high_requested": true,
+  "http_status": 402,
+  "started_at": "2026-11-26T06:04:21.599Z",
+  "ended_at": "2026-11-26T06:04:22.516Z",
+  "elapsed_seconds": 0.9,
+  "response_model": null,
+  "finish_reason": null,
+  "truncated": false,
+  "usage": null,
+  "response_reasoning": null,
+  "output_text": "",
+  "request_params": {
+    "model": "kimi-k3",
+    "reasoning_effort": "high",
+    "max_tokens": 16384
+  }
+}

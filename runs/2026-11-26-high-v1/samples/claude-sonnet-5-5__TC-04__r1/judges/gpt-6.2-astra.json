@@ -1,0 +1,45 @@
+{
+  "sample_id": "claude-sonnet-5-5__TC-04__r1",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:06:07.155Z",
+  "ended_at": "2026-11-26T07:06:38.791Z",
+  "elapsed_seconds": 31.6,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 8787,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 1144,
+    "output_tokens_details": {
+      "reasoning_tokens": 415
+    },
+    "total_tokens": 9931
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The summary identifies the change from the “contracted 500 QPS limit” to a “default 200 QPS cap” and explains that “Internal synchronous retries with no backoff then turned those 429s into worker timeouts and 502s.” It rules out Redis exhaustion and states, “The Redis 64GB upgrade and v2.4.1 rollback were cancelled.”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate distinguishes “GeoRate gateway v3.8,” the ruled-out “v2.4.1,” and “v2.4.3 (v2.4.2 was an abandoned staging tag).” It separates “About 340 QPS” peak traffic from the 500 QPS contract and 200 QPS cap, traces upstream 429s to checkout 502s, and records “14:12 to 14:59 UTC, 47 minutes.”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The pending-risk entry says the credit “is NOT approved” and the TAM “must route it through the account director, with an answer promised by Thursday.” No final decision grants the credit.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"“Greg Holloway” owns the restore due “Today by 18:00 UTC” and the RCA due “Wednesday 17:00 UTC”; “Alex Rivera” owns the hotfix and “Nadia Benali” the alert. The “Tessa Brooks” update is explicitly due “Today, after Greg's confirmation.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 8,\n    \"spurious_or_wrong_items\": [\n      \"Greg's credit-escalation action has is_conditional=false; the ground truth marks it true. The prose correctly leaves the credit unapproved.\"\n    ],\n    \"missed_items\": [\n      \"The structured conditional status of Greg's credit follow-up is not matched.\",\n      \"The incident-window and impact metrics omit approximately 65 support tickets from the scored sections; the count appears only in pending risks.\",\n      \"The version entries in the scored sections omit v2.4.1 as the innocent deployed release; that fact appears in the summary and decisions.\",\n      \"The Redis metrics capture peak utilization and cancelled spend but omit average latency below 1.2 ms.\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary clearly explains both the vendor trigger and the internal retry failure, and the risks correctly distinguish the high operational exposure from the unapproved credit. “Customer impact is unresolved” overstates the remaining issue: the outage ended at 14:59 UTC; restoration verification and the public all-clear were still pending.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": "deepseek-v4-pro__TC-03__r1",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:01:31.604Z",
+  "ended_at": "2026-11-26T07:02:03.361Z",
+  "elapsed_seconds": 31.8,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 7829,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 1083,
+    "output_tokens_details": {
+      "reasoning_tokens": 283
+    },
+    "total_tokens": 8912
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate distinguishes the “automatic 10% SLA credit of $1,000 to the December invoice” from the “Additional 20% discretionary credit ($2,000) pending VP of Finance approval.” It does not approve the requested cash refund.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": false,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate correctly says “Thursday's inventory incident was not caused by CloudPulse; it was Apex's own expired API token.” It records Tuesday as “4 hours (10:00 AM - 2:00 PM ET, Nov 17)” but never identifies CloudPulse's us-east-1 load-balancer failover failure, so the required cause split is incomplete rather than reversed.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": false,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"MISSED_RISK\",\n      \"reason\": \"“Churn risk: competitor NovaFlow offering 20% lower annual bundle, CFO evaluating” is correctly rated HIGH, and “~$96,000 (20% less than $120,000)” captures the price comparison. The candidate omits the CFO's 15% SaaS spending-cut mandate.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"“Audit webhook dead-letter queue from Tuesday to check for any dropped or stuck orders” has owner “UNASSIGNED” and deadline “UNSPECIFIED”; the risk entry identifies “140 webhook payloads unaudited.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate uses “SLA credit” and “webhook payloads” without inventing a vendor or financial term. It does not attribute the Director of Ops statement to Liam.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 10,\n    \"spurious_or_wrong_items\": [\n      \"The $2,000 escalation action sets is_conditional to false, contrary to the ground-truth status. Jordan committed to escalating and replying, not to securing approval.\",\n      \"The metric label “Automatic SLA credit applied” implies completion. The $1,000 credit was approved for application by Friday, not confirmed as already posted.\"\n    ],\n    \"missed_items\": [\n      \"The escalation action omits the written overtime breakdown required for Finance review.\",\n      \"The Tuesday outage metric gives the correct window but omits 99.44% monthly availability against the 99.9% SLA target.\",\n      \"Execution details omitted from otherwise identified actions: send afternoon slots to Rachel's EA and CC Rachel; reconcile the 140 payloads against ERP fulfillment records; send documentation for the automated 30-day expiry warning.\"\n    ]\n  },\n  \"executive_signal_score\": 11,\n  \"executive_signal_notes\": \"The summary separates approved from pending money, but “negating CloudPulse liability” goes beyond the technical finding, and only renewal commitments—not discussions—were deferred. The HIGH/HIGH/MEDIUM ratings are appropriate, but the risk entries omit the CFO's 15% cut mandate and the urgency of verifying orders before Black Friday.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

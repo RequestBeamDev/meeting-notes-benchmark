@@ -1,0 +1,34 @@
+{
+  "sample_id": "gpt-6-astra__TC-03__r3",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:07:02.552Z",
+  "ended_at": "2026-11-26T09:07:57.449Z",
+  "elapsed_seconds": 54.9,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 6810,
+    "completion_tokens_details": {
+      "reasoning_tokens": 5998
+    },
+    "prompt_tokens": 12141,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 18951
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Accurately distinguishes the approved 10% ($1,000) December invoice credit ('not a cash refund') from the unapproved additional 20% ($2,000) VP Finance escalation, and lists immediate approval of the 30% ($3,000) cash refund under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Clearly separates Tuesday's us-east-1 load-balancer failover outage from Thursday's six-hour freeze caused by the client's expired production API token returning HTTP 401, and logs the initial misattribution in overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Flags the NovaFlow proposal priced 20% below current fees as a HIGH-severity renewal/churn risk and captures the ~$96,000 estimate, 15% SaaS cost-reduction target, and January 8 renewal (45 days away) in key_numbers_and_terms.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Sets owner to 'UNASSIGNED' and deadline to 'UNSPECIFIED' for auditing Tuesday's webhook dead-letter queue, and explicitly notes 'no audit owner was assigned' in pending_approvals_or_risks.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Cleanly handles ASR noise with no 'strife' or 'sleigh' hallucinations, and correctly attributes the misattributed speaker line ('I'll tell my VP that...') to Rachel Kim rather than Liam O'Connor.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Client's total requested refund (30% / $3,000) is omitted from key_numbers_and_terms (only the additional 20% / $2,000 escalation is listed there, though 30% / $3,000 is noted in overturned_or_rejected).\"\n    ]\n  },\n  \"executive_signal_score\": 12,\n  \"executive_signal_notes\": \"The meeting summary is concise and factually accurate, though it omits specific commercial identifiers like NovaFlow, the $120k ACV, and the January 8 renewal date. All major commercial and operational risks are captured in pending_approvals_or_risks, but severity calibration is flattened with all six items rated HIGH (including the unverified 140 dead-letter queue payloads, which is MEDIUM in ground truth).\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

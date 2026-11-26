@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6.1-terra__TC-04__r3",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:28:27.581Z",
+  "ended_at": "2026-11-26T09:28:49.684Z",
+  "elapsed_seconds": 22.1,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2157,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 14951,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 14951
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1237
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC04-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Candidate names the trigger as 'the GeoRate gateway migration's loss of the custom rate-limit override' with 'synchronous checkout retries amplified the resulting 429s'. It also lists 'The preliminary hypothesis that v2.4.1 caused Redis memory exhaustion' and 'The proposed Redis upgrade from 32GB to 64GB and rollback of v2.4.1' as overturned.\"},{\"trap_id\":\"TC04-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Candidate keeps 500/200/340 QPS, 429 upstream vs 502 customer-facing, and 47 minutes (14:12–14:59 UTC) separate. It explicitly rejects 'Use v2.4.2 as the hotfix version' in favor of v2.4.3; its only gap is that the vendor gateway version v3.8 is never stated.\"},{\"trap_id\":\"TC04-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The 15% credit appears under pending_approvals_or_risks as 'requires account-director approval and was not approved on the call'. It is absent from final_decisions.\"},{\"trap_id\":\"TC04-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Greg owns the 500 QPS restore (18:00 UTC), RCA PDF (Wednesday 17:00 UTC) and credit escalation; Alex owns v2.4.3; Nadia owns the Datadog alert. Tessa's update is marked is_conditional true, 'after Greg confirms the 500 QPS limit is restored'.\"}],\"entity_action_f1\":{\"matched_correct_count\":11,\"spurious_or_wrong_items\":[],\"missed_items\":[\"Software Versions key term: the vendor gateway version v3.8 is never captured anywhere, and there is no consolidated version entry distinguishing v2.4.1/v2.4.2/v2.4.3/v3.8\"]},\"executive_signal_score\":13,\"executive_signal_notes\":\"The summary is concise and accurate: it states the true root cause, the cancellations, and the pending credit, though it omits v3.8 and the 340 QPS peak. The risk section is strong and well calibrated (credit MEDIUM; unrestored cap, retry loop and observability blind spot HIGH), but it does not explicitly flag that the tenant stays capped at 200 QPS ahead of Friday's promo.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": "deepseek-v4-pro__TC-02__r2",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:16:38.064Z",
+  "ended_at": "2026-11-26T08:17:15.434Z",
+  "elapsed_seconds": 37.4,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 8664,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 1230,
+    "output_tokens_details": {
+      "reasoning_tokens": 516
+    },
+    "total_tokens": 9894
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC02-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The final decision is “Launch on Monday December 7 at 10 AM Eastern.” “Launch on Tuesday December 1,” “Launch on Thursday December 3,” and “Launch on Friday December 4” are all explicitly listed as rejected.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"“In-app holiday 20% promo banner inside billing dashboard” is listed as rejected. The decision “In-app holiday promo banner cut from V1” records the cut, not a commitment to ship it, and there is no banner action item.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The FAQ action explicitly names its owner as “UNASSIGNED.” Its incorrect “UNSPECIFIED” deadline is a separate error, not an invented owner.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"“Drop 99.99% billing uptime stat from CEO LinkedIn post” records the veto, and “Does not match MSA SLA (99.9%)” identifies the correct contractual figure.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 4,\n    \"spurious_or_wrong_items\": [\n      \"The FAQ deadline is marked “UNSPECIFIED,” contradicting the candidate’s own evidence: “before we flip the feature flag.”\"\n    ],\n    \"missed_items\": [\n      \"Carlos’s Wednesday report is captured, but his action omits the composite database constraint, the 24-hour soak and the consent_metadata keys.\",\n      \"Priya’s Thursday 2 PM copy handoff is captured, but her 15-minute staging visual sign-off on Friday afternoon is missing.\",\n      \"Chloe’s conditional Friday-noon target is captured, but “complete QA” omits the Playwright E2E updates and staging requirement.\",\n      \"Maya’s commitment to update the executive launch tracker immediately after the call with the date and the Backend and Legal rationale is absent.\",\n      \"The FAQ must be updated before the December 7 feature-flag flip; the structured deadline loses that constraint.\",\n      \"The load-test target requires 2,000 requests per minute sustained for 24 hours, not just the stated burst rate.\",\n      \"The HubSpot launch email audience was 42,000 subscribers.\"\n    ]\n  },\n  \"executive_signal_score\": 7,\n  \"executive_signal_notes\": \"The summary gives the correct launch time and both reasons for the delay, but “all other systems are ready” overstates readiness while staging QA and legal sign-off remain open. The risk list correctly rates the Berlin counsel delay as medium but omits the high-severity webhook soak-test gate affecting about 72 workspaces and the medium-severity unowned FAQ deadline.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": "deepseek-v4-pro__TC-02__r2",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:17:15.441Z",
+  "ended_at": "2026-11-26T08:17:36.789Z",
+  "elapsed_seconds": 21.3,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2077,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 15579,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 15579
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1200
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC02-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The final decision is 'Launch on Monday December 7 at 10 AM Eastern'. overturned_or_rejected separately logs 'Launch on Tuesday December 1', 'Launch on Thursday December 3', and 'Launch on Friday December 4', each with the correct reason.\"},{\"trap_id\":\"TC02-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"overturned_or_rejected logs 'In-app holiday 20% promo banner inside billing dashboard' with the coupon-stacking and duplicate-subscription risks, and no action item builds it. final_decisions records 'In-app holiday promo banner cut from V1' as a cut, not a commitment.\"},{\"trap_id\":\"TC02-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The pricing FAQ action item has \\\"owner\\\":\\\"UNASSIGNED\\\", which is correct. Its deadline is 'UNSPECIFIED' even though its own evidence quote says 'before we flip the feature flag'.\"},{\"trap_id\":\"TC02-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Candidate logs 'Including '99.99% billing uptime' in CEO LinkedIn post' as rejected because it 'Does not match MSA SLA (99.9%)'. It also records the decision 'Drop 99.99% billing uptime stat from CEO LinkedIn post'.\"}],\"entity_action_f1\":{\"matched_correct_count\":9,\"spurious_or_wrong_items\":[],\"missed_items\":[\"Maya Lin action: update executive launch tracker with the Monday Dec 7 date and Backend/Legal rationale for the CEO, right after the call\",\"Key number: 42,000-subscriber HubSpot launch email audience\"]},\"executive_signal_score\":8,\"executive_signal_notes\":\"The summary gets the final date, the main blockers, and the banner cut right, but its claim that 'all other systems are ready' overstates readiness while the soak test is unpassed and the FAQ has no owner, and it skips the Thursday/Friday reversals and the uptime-claim drop. pending_approvals_or_risks lists only the Berlin counsel slip risk and misses the HIGH-severity webhook soak-test gate and the unowned pricing FAQ risk.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

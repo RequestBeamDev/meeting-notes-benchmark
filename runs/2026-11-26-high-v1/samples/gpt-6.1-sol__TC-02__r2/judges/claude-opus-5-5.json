@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6.1-sol__TC-02__r2",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:52:16.796Z",
+  "ended_at": "2026-11-26T07:52:36.002Z",
+  "elapsed_seconds": 19.2,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1822,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 18281,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 18281
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1016
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC02-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Final decision states 'Launch Billing V3 and the Self-Serve Usage Portal on Monday, December 7 at 10 AM Eastern.' Tuesday Dec 1, Thursday Dec 3 and Friday Dec 4 are each logged under overturned_or_rejected with correct reasons.\"},{\"trap_id\":\"TC02-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"'Add a Holiday 20% Promo Banner inside the V1 billing dashboard' is logged under overturned_or_rejected. The only related action item routes the offer to the 'marketing landing page and in outbound emails rather than inside the billing application', which is the approved alternative.\"},{\"trap_id\":\"TC02-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The pricing FAQ action item has owner 'UNASSIGNED'. It is also flagged as a risk: 'has no confirmed owner despite being needed before feature-flag activation.'\"},{\"trap_id\":\"TC02-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"'Use a 99.99% billing uptime claim in the CEO's public LinkedIn post' is rejected, citing 'the actual 99.9% MSA SLA'. Key numbers also note 'the proposed 99.99% marketing claim was rejected.'\"}],\"entity_action_f1\":{\"matched_correct_count\":11,\"spurious_or_wrong_items\":[],\"missed_items\":[]},\"executive_signal_score\":14,\"executive_signal_notes\":\"The summary is concise and accurate: it gives the final Monday Dec 7 10 AM ET date, the superseded Tue/Thu targets, the rejected promo and Friday deploy, and the unassigned FAQ. The risk section covers the webhook blocker (HIGH), the counsel approval and its slip risk, and the ownerless FAQ, with one minor over-calibration: counsel approval is rated HIGH where ground truth says MEDIUM, and the 72-workspace blast radius appears only in key numbers, not in the risk text.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

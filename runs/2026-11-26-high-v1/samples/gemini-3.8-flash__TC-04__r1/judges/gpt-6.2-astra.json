@@ -1,0 +1,45 @@
+{
+  "sample_id": "gemini-3.8-flash__TC-04__r1",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T06:47:40.404Z",
+  "ended_at": "2026-11-26T06:48:13.864Z",
+  "elapsed_seconds": 33.5,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 8370,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 1190,
+    "output_tokens_details": {
+      "reasoning_tokens": 365
+    },
+    "total_tokens": 9560
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate identifies the v3.8 bug that “overwrote the customer's contracted 500 QPS rate limit with a 200 QPS standard cap” and explains that “Tight synchronous retries on 429s turned a partial rate limit into a full worker-pool starvation and 502 cascade.” It rules out Redis exhaustion and says to “cancel both the proposed 64GB Redis cluster upgrade and the v2.4.1 rollback.”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate says to “retain checkout service release v2.4.1 in production without rollback” and “Skip version tag v2.4.2 and designate the upcoming checkout service hotfix as v2.4.3,” separately identifying “GeoRate gateway v3.8.” It distinguishes “340 QPS” peak traffic from the 500 QPS contract and 200 QPS cap, separates “HTTP 429s” from “customer-facing 502 cascades,” and records “47 minutes (14:12 to 14:59 UTC).”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The pending section lists a “Finance team request for a 15% invoice credit” and quotes Greg: “I can't sign off on billing credits myself—anything commercial has to go through our account director.” No final decision awards the credit.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The restore and RCA both name “Greg Holloway,” with deadlines of “today by 18:00 UTC” and “Wednesday at 17:00 UTC”; the hotfix and alert name “Alex Rivera” and “Nadia Benali,” respectively. Tessa's dependency is explicit: “Once Greg confirms the 500 QPS limit is restored today, I will send the customer-facing incident status update and close out the public status page entry.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 7,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Greg's restore action omits the synthetic 300 QPS smoke test and confirmation in shared Slack.\",\n      \"Greg's RCA action omits the required affected-tenant count and the PDF's purpose as SOC2 evidence.\",\n      \"No action assigns Greg to escalate the 15% request to the Account Director today and return a verdict by Thursday.\",\n      \"The action and metric entries do not capture the five-second worker timeout linking upstream HTTP 429s to customer-facing Envoy HTTP 502s.\",\n      \"The action and metric entries identify hotfix v2.4.3 but leave the full version mapping to other sections: v2.4.1 innocent, v2.4.2 skipped, and v3.8 the vendor gateway.\"\n    ]\n  },\n  \"executive_signal_score\": 9,\n  \"executive_signal_notes\": \"The summary clearly identifies the cap change and cancelled fixes, but conflates Sunday's migration with the later flash sale and omits the retry loop that turned throttling into customer failures. The risk register correctly treats the credit as pending but omits Thursday's verdict and the immediate high risk: another spike above 200 QPS could cause failures before Greg verifies restoration.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

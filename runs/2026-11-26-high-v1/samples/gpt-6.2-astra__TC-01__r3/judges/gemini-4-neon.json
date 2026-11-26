@@ -1,0 +1,34 @@
+{
+  "sample_id": "gpt-6.2-astra__TC-01__r3",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:50:39.621Z",
+  "ended_at": "2026-11-26T08:51:38.672Z",
+  "elapsed_seconds": 59,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 5250,
+    "completion_tokens_details": {
+      "reasoning_tokens": 4523
+    },
+    "prompt_tokens": 15643,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 20893
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Accurately records '$42,000 per year for a two-year minimum, billed annually with no year-two increase' ($84,000 TCV) as the seller-approved baseline and logs both the $35,000 annual deal and $48,000 one-year quote under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Explicitly places the unapproved concessions under pending_approvals_or_risks ('Neither the extra 15% year-one discount nor the full $6,500 migration fee waiver is approved') and notes in final_decisions that the draft order form separates the approved baseline from unapproved concessions.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Logs 'Signing Monday and going live next Friday, the fourth' under overturned_or_rejected due to the 15-business-day InfoSec review and DPA redlines, and sets the revised target in final_decisions to 'late next month, subject to Legal and InfoSec clearance'.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Correctly sets owner to 'UNASSIGNED' for the action item 'Pull the last six months of warehouse API logs for migration sizing; the person doing the extraction has not been named.'\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Logs 'Building a direct custom SAP ECC connector in Phase 1' under overturned_or_rejected, records hourly SAP CSV batch imports under final_decisions, and omits any custom SAP connector task from action_items.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 12,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": []\n  },\n  \"executive_signal_score\": 15,\n  \"executive_signal_notes\": \"The meeting summary is concise, accurate, and clearly distinguishes seller-approved baseline terms from unapproved concessions and buyer sign-off. Pending risks cover all ground-truth commercial, procurement, InfoSec, and SLA legal items plus additional transcript-grounded operational risks (bridge letter dependency, unscoped migration, Windows Server 2016 TLS 1.2) with strong severity calibration.\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6.1-terra__TC-04__r2",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:47:02.543Z",
+  "ended_at": "2026-11-26T07:47:24.087Z",
+  "elapsed_seconds": 21.5,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2060,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 14580,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 14580
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1091
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC04-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate names the root cause as 'a GeoRate gateway v3.8 migration that overwrote the tenant's contracted 500 QPS rate limit with a 200 QPS default' and says 'Internal synchronous retries amplified upstream 429s'. It also lists the Redis exhaustion hypothesis, the 32GB-to-64GB upgrade and the v2.4.1 rollback under overturned_or_rejected, and its summary says the team 'canceled the proposed upgrade and rollback'.\"},{\"trap_id\":\"TC04-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Versions are kept separate: it retains 'checkout release v2.4.1', uses 'hotfix v2.4.3 ... rather than the abandoned v2.4.2 staging tag', and names 'gateway v3.8'. QPS figures are correct (500 contracted, 200 default, '340 QPS peak'), and error roles are correct ('upstream 429s into worker timeouts and customer-facing 502s').\"},{\"trap_id\":\"TC04-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The 15% credit appears only under pending_approvals_or_risks: 'requires account-director approval and has not been approved'. The key number reads '15% of this month's GeoRate invoice; not approved.' It is not listed in final_decisions.\"},{\"trap_id\":\"TC04-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Owners are correct: Greg Holloway has the 500 QPS restore (today 18:00 UTC), the RCA PDF (Wednesday 17:00 UTC), the Slack confirmation and the credit escalation; Alex Rivera has v2.4.3 and the Terraform PR closure; Nadia Benali has the Datadog alert. Tessa's update is marked is_conditional true, 'after Greg confirms the 500 QPS limit is restored'.\"}],\"entity_action_f1\":{\"matched_correct_count\":12,\"spurious_or_wrong_items\":[],\"missed_items\":[]},\"executive_signal_score\":14,\"executive_signal_notes\":\"The summary is concise and accurate: it gives the true root cause, the retry amplification, the cancelled upgrade and rollback, and the pending credit. The risks cover the still-capped 500 QPS restore (HIGH), the unapproved credit (MEDIUM), the monitoring blind spot and the dependent customer communication. One small gap: the restore risk does not say the exposure is to a traffic spike before restoration, such as Friday's promo.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

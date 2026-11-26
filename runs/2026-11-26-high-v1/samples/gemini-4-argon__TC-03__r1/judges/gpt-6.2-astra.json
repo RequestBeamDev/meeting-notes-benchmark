@@ -1,0 +1,45 @@
+{
+  "sample_id": "gemini-4-argon__TC-03__r1",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T06:56:34.800Z",
+  "ended_at": "2026-11-26T06:56:58.395Z",
+  "elapsed_seconds": 23.6,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 9385,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 839,
+    "output_tokens_details": {
+      "reasoning_tokens": 141
+    },
+    "total_tokens": 10224
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate distinguishes the approved “10% ($1,000) automatic SLA service credit” from the “additional 20% ($2,000) discretionary credit request” and explicitly says “no guarantee on approval yet.” It records the $3,000 cash refund as a request, not an approval.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate separates the “four-hour November 17 us-east-1 load-balancer outage” from Thursday’s six-hour freeze, attributing the latter to the client token’s “12-month auto-expiration at midnight Wednesday (returning HTTP 401 Unauthorized).”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate rates churn risk “HIGH” and ties the “upcoming $120,000 January 8 renewal” to the CFO’s NovaFlow evaluation: “20% lower (~$96,000/year) under a company-wide mandate to cut SaaS spend by 15%.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The audit of “approximately 140 order webhook payloads” against the ERP fulfillment table has owner “UNASSIGNED” and deadline “UNSPECIFIED.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate uses “Stripe webhook” and “SLA service credit” correctly and assigns “Inform the client VP of Operations” to “Rachel Kim,” resolving the speaker slip.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [\n      \"Jordan’s $2,000 escalation action sets is_conditional to false; ground truth requires true. The owner, amount, Tuesday response deadline, and description of pending approval are correct.\",\n      \"“Remaining Notice Window” implies a notice period that was not established. January 8 and 45 days are correct, but the 45 days measure time to renewal.\"\n    ],\n    \"missed_items\": [\n      \"The required conditional status on the discretionary-credit action is missing from its structured field; the action itself is present.\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary clearly separates outage responsibility, credit authority, and the unresolved renewal decision. The risk list correctly rates churn and the pending credit HIGH and the unaudited orders MEDIUM, but it asserts board dissatisfaction when Rachel reported only that she had to explain the outage to the board.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

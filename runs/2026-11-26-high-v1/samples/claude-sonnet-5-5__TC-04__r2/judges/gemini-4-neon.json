@@ -1,0 +1,34 @@
+{
+  "sample_id": "claude-sonnet-5-5__TC-04__r2",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:31:19.189Z",
+  "ended_at": "2026-11-26T08:32:16.434Z",
+  "elapsed_seconds": 57.2,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 6864,
+    "completion_tokens_details": {
+      "reasoning_tokens": 6063
+    },
+    "prompt_tokens": 12257,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 19121
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Accurately identifies GeoRate gateway v3.8 overwriting the 500 QPS cap with 200 QPS (causing HTTP 429s) plus the internal synchronous no-backoff retry loop (causing 502s) as root cause, and explicitly places the Redis memory-leak hypothesis, 64GB upgrade, and v2.4.1 rollback under overturned_or_rejected and cancelled final_decisions.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Cleanly separates v2.4.1 (not rolled back), v2.4.2 ('abandoned staging tag and is excluded from the report'), v2.4.3 (hotfix), and v3.8 (GeoRate gateway), as well as 500/200/340 QPS, HTTP 429 vs. HTTP 502, and the 47-minute window (14:12-14:59 UTC).\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Correctly excludes the 15% credit from final_decisions, states in pending_approvals_or_risks that 'Finance's request for a 15% credit on this month's GeoRate invoice is NOT approved' pending GeoRate's account director by Thursday, and scopes Greg's action item to '(answer only, not an approval)'.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Assigns all GeoRate tasks (500 QPS restore/Slack confirmation, RCA PDF, account director credit escalation) to Greg Holloway, internal tasks to Alex Rivera (v2.4.3, WARN logging, closing Terraform PR) and Nadia Benali (Datadog 429 alert), and marks Tessa Brooks's customer update as is_conditional: true pending Greg's confirmation.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Software Versions summary in key_numbers_and_terms (v2.4.1 innocent and v2.4.2 skipped staging tag are absent from action_items/key_numbers_and_terms, though accurately captured in final_decisions)\"\n    ]\n  },\n  \"executive_signal_score\": 15,\n  \"executive_signal_notes\": \"The meeting_summary is crisp, concise, and factually exact on the state reversal, technical chain of failure, cancelled spend, and unapproved credit (7/7). pending_approvals_or_risks matches both ground-truth commercial and operational risks with exact severity calibration while surfacing high-signal holiday-promo, observability, and SOC2 risks (8/8).\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

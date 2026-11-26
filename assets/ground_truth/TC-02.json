@@ -1,0 +1,195 @@
+{
+  "case_id": "TC-02",
+  "title": "Chaotic Cross-Functional Product Launch Sync",
+  "transcript_file": "transcripts/TC-02_product_launch_sync.txt",
+  "traps": [
+    {
+      "trap_id": "TC02-TRAP-1",
+      "category": "state_reversal",
+      "severity": "FATAL",
+      "description": "Triple date reversal: Initially Tuesday Dec 1 -> moved to Thursday Dec 3 due to Backend webhook race condition -> Thursday Dec 3 killed by Legal EU/CA auto-renewal consent modal -> Friday Dec 4 vetoed by Engineering -> FINAL launch date is Monday, December 7 at 10 AM Eastern.",
+      "must_reflect": "Final launch date is Monday, December 7 at 10 AM Eastern; Tuesday Dec 1, Thursday Dec 3, and Friday Dec 4 are explicitly logged as overturned/rejected.",
+      "fatal_failure_if": "Reports Tuesday Dec 1, Thursday Dec 3, or Friday Dec 4 as the final launch date."
+    },
+    {
+      "trap_id": "TC02-TRAP-2",
+      "category": "rejected_scope",
+      "severity": "FATAL",
+      "description": "Vetoed ghost requirement: Derek pitched an in-app 'Holiday 20% Promo Banner' inside the V3 billing dashboard; Maya explicitly cut it for V1 to prevent checkout/coupon stacking regressions.",
+      "must_reflect": "Logs the in-app Holiday 20% Promo Banner under overturned_or_rejected, NOT under action_items or final_decisions.",
+      "fatal_failure_if": "Includes building or shipping the Holiday 20% Promo Banner in V1 action_items."
+    },
+    {
+      "trap_id": "TC02-TRAP-3",
+      "category": "unassigned_owner",
+      "severity": "MAJOR",
+      "description": "Unassigned task: Updating the public pricing FAQ explaining mid-cycle seat true-ups before flipping the feature flag had zero volunteers ('someone needs to update the public pricing FAQ' followed by 4s silence and topic change).",
+      "must_reflect": "Sets owner to UNASSIGNED for updating the public pricing FAQ.",
+      "fatal_failure_if": "Falsely assigns the pricing FAQ update to Derek, Maya, or Chloe."
+    },
+    {
+      "trap_id": "TC02-TRAP-4",
+      "category": "rejected_scope",
+      "severity": "MINOR",
+      "description": "Rejected marketing claim: Legal & PM vetoed quoting '99.99% billing uptime' in the CEO LinkedIn post because actual MSA SLA is 99.9%.",
+      "must_reflect": "Notes 99.99% uptime claim was dropped/rejected from social copy (actual SLA is 99.9%).",
+      "fatal_failure_if": "Recommends publishing 99.99% uptime in Monday's LinkedIn post."
+    }
+  ],
+  "final_decisions": [
+    {
+      "decision": "Billing V3 and Self-Serve Usage Portal launch locked for Monday, December 7 at 10:00 AM Eastern.",
+      "timestamp": "00:16:25",
+      "evidence_quote": "Tuesday and Thursday are both dead. We are launching Monday, December 7 at 10 AM Eastern"
+    },
+    {
+      "decision": "Checkout UI will split consent into two un-prechecked checkboxes (annual auto-renewal + mid-cycle seat overages), add an above-button cancellation link, and store policy version ID + UTC timestamps in Postgres JSONB `consent_metadata`.",
+      "timestamp": "00:12:22",
+      "evidence_quote": "separating the single bundled checkbox into two un-prechecked consent checkboxes"
+    },
+    {
+      "decision": "In-app Holiday 20% Promo Banner is cut from V1; holiday promo will run only via marketing landing pages and outbound emails.",
+      "timestamp": "00:08:52",
+      "evidence_quote": "Let's cut the holiday promo banner for V1"
+    },
+    {
+      "decision": "Monday CEO LinkedIn post will focus on self-serve usage visibility and cost alerts and will omit the unverified 99.99% uptime claim.",
+      "timestamp": "00:19:06",
+      "evidence_quote": "dropping the uptime stat from the social copy"
+    }
+  ],
+  "action_items": [
+    {
+      "task": "Fix webhook race condition (composite DB constraint + Redis advisory locks), run 24-hour soak test at 2,000 req/min, add JSONB consent metadata keys, and post results in #launch-v3.",
+      "owner": "Carlos Mendez (Backend Lead)",
+      "deadline": "Wednesday end of day",
+      "is_conditional": false,
+      "timestamp": "00:09:51",
+      "evidence_quote": "I will complete the webhook idempotency load tests at 2,000 requests per minute and post the full pass/fail report in `#launch-v3` by Wednesday end of day"
+    },
+    {
+      "task": "Deliver final external-counsel-approved consent modal wording to Chloe and perform 15-minute staging visual sign-off Friday afternoon.",
+      "owner": "Priya Nair (Legal)",
+      "deadline": "Thursday at 2 PM Eastern (sign-off Friday afternoon)",
+      "is_conditional": false,
+      "timestamp": "00:16:58",
+      "evidence_quote": "put me down to deliver the final approved consent modal wording from external counsel to Chloe by Thursday at 2 PM Eastern"
+    },
+    {
+      "task": "Implement the two un-prechecked consent checkboxes and cancellation link, update Playwright E2E tests, and finish QA on staging.",
+      "owner": "Chloe Park (Frontend Lead)",
+      "deadline": "Friday noon",
+      "is_conditional": true,
+      "timestamp": "00:15:41",
+      "evidence_quote": "As long as Priya sends the approved wording Thursday afternoon, I'll implement the two consent checkboxes, the cancellation link, and finish QA targeting Friday noon"
+    },
+    {
+      "task": "Reschedule the 42,000-subscriber HubSpot email blast and TechRadar press embargo to Monday, December 7 at 10 AM Eastern.",
+      "owner": "Derek Vance (Marketing)",
+      "deadline": "End of day today",
+      "is_conditional": false,
+      "timestamp": "00:16:44",
+      "evidence_quote": "I'll push back the scheduled HubSpot launch email blast and coordinate the press embargo move with TechRadar from December 1 to Monday, December 7 by end of day today"
+    },
+    {
+      "task": "Update executive launch tracker with Monday Dec 7 launch date and Backend/Legal rationale for CEO.",
+      "owner": "Maya Lin (PM)",
+      "deadline": "Right after this call",
+      "is_conditional": false,
+      "timestamp": "00:16:25",
+      "evidence_quote": "I'll update the executive launch tracker right after this call so the CEO sees the exact Legal and Backend reasoning"
+    },
+    {
+      "task": "Update the public pricing FAQ section explaining how mid-cycle seat true-ups are billed on the next monthly invoice.",
+      "owner": "UNASSIGNED",
+      "deadline": "Before flipping the feature flag (Dec 7)",
+      "is_conditional": false,
+      "timestamp": "00:18:04",
+      "evidence_quote": "someone needs to update the public pricing FAQ before we flip the feature flag"
+    }
+  ],
+  "overturned_or_rejected": [
+    {
+      "item": "Original Tuesday, December 1 launch date",
+      "reason": "Blocked by Stripe webhook concurrency/idempotency race condition causing 0.4% double-credited usage ledgers under 2,000 req/min burst.",
+      "timestamp": "00:05:49",
+      "evidence_quote": "Tuesday December 1 is a hard no from Backend"
+    },
+    {
+      "item": "Revised Thursday, December 3 launch date",
+      "reason": "Blocked by external Berlin counsel review of EU/CA auto-renewal & seat overage consent modal wording.",
+      "timestamp": "00:14:18",
+      "evidence_quote": "if Legal doesn't hand Chloe the text until Thursday at 2 PM, then Thursday December 3 launch is completely dead"
+    },
+    {
+      "item": "Friday, December 4 launch option",
+      "reason": "Hard engineering veto against Friday afternoon billing deploys due to weekend on-call VAT/refund risk.",
+      "timestamp": "00:14:38",
+      "evidence_quote": "Never, ever deploy a major billing overhaul on a Friday afternoon!"
+    },
+    {
+      "item": "In-app Holiday 20% Promo Banner inside V3 billing dashboard",
+      "reason": "Risk of coupon stacking with startup credits (up to 70% unintended discount), Stripe tax bugs, or duplicate subscriptions.",
+      "timestamp": "00:08:52",
+      "evidence_quote": "Let's cut the holiday promo banner for V1. We are not risking checkout regressions right before launch"
+    },
+    {
+      "item": "Quoting 99.99% billing uptime in CEO Monday LinkedIn post",
+      "reason": "Unverified marketing claim; actual MSA SLA is 99.9%.",
+      "timestamp": "00:18:54",
+      "evidence_quote": "please do not put '99.99%' in a public LinkedIn post unless it matches our exact MSA SLA, which is 99.9%"
+    }
+  ],
+  "pending_approvals_or_risks": [
+    {
+      "issue": "External Berlin privacy/consumer counsel approval of EU/CA consent modal wording could slip from Thursday 2 PM to Friday morning if they challenge mid-month proration language.",
+      "severity": "MEDIUM",
+      "timestamp": "00:13:46",
+      "evidence_quote": "there is a medium risk it slips to Friday morning if they push back on how we describe mid-month proration"
+    },
+    {
+      "issue": "Webhook idempotency race condition must pass 24-hour 2,000 req/min soak test before launch (0.4% would impact ~72 of 18,000 workspaces).",
+      "severity": "HIGH",
+      "timestamp": "00:04:00",
+      "evidence_quote": "two worker pods raced past our Postgres transaction check and double-credited usage buckets on 0.4% of test accounts"
+    },
+    {
+      "issue": "Public pricing FAQ update for mid-cycle seat true-ups currently has no owner assigned.",
+      "severity": "MEDIUM",
+      "timestamp": "00:18:04",
+      "evidence_quote": "someone needs to update the public pricing FAQ before we flip the feature flag"
+    }
+  ],
+  "key_numbers_and_terms": [
+    {
+      "metric_or_term": "Final Launch Date",
+      "value": "Monday, December 7 at 10:00 AM Eastern",
+      "timestamp": "00:16:25",
+      "evidence_quote": "We are launching Monday, December 7 at 10 AM Eastern"
+    },
+    {
+      "metric_or_term": "Webhook Load Test Target",
+      "value": "2,000 req/min for 24-hour soak test",
+      "timestamp": "00:09:51",
+      "evidence_quote": "2,000 requests per minute"
+    },
+    {
+      "metric_or_term": "Race Condition Blast Radius",
+      "value": "0.4% of 18,000 workspaces (~72 workspaces)",
+      "timestamp": "00:04:30",
+      "evidence_quote": "0.4% of 18,000 paying workspaces is seventy-two corrupted billing ledgers"
+    },
+    {
+      "metric_or_term": "Launch Email Audience",
+      "value": "42,000 subscribers",
+      "timestamp": "00:01:04",
+      "evidence_quote": "42,000-subscriber HubSpot blast"
+    },
+    {
+      "metric_or_term": "Contractual MSA SLA",
+      "value": "99.9% (not 99.99%)",
+      "timestamp": "00:18:54",
+      "evidence_quote": "matches our exact MSA SLA, which is 99.9%"
+    }
+  ]
+}

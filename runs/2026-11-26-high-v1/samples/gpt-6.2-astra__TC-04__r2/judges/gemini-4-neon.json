@@ -1,0 +1,34 @@
+{
+  "sample_id": "gpt-6.2-astra__TC-04__r2",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:33:52.868Z",
+  "ended_at": "2026-11-26T08:34:49.367Z",
+  "elapsed_seconds": 56.5,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 5746,
+    "completion_tokens_details": {
+      "reasoning_tokens": 5075
+    },
+    "prompt_tokens": 12544,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 18290
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate accurately identifies GeoRate's v3.8 migration resetting the 500 QPS limit to 200 QPS plus synchronous retries on 429s as the root cause, and explicitly rejects Redis exhaustion, the 64GB upgrade, and the v2.4.1 rollback across summary, final_decisions, and overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate cleanly separates all versions (v2.4.1 retained, v2.4.2 rejected as dead staging tag, v2.4.3 hotfix, GeoRate v3.8), QPS figures (500 contracted, 200 effective, 340 peak), error codes (upstream HTTP 429 vs customer-facing HTTP 502), and the 47-minute window (14:12–14:59 UTC).\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate keeps the 15% invoice credit out of final_decisions, explicitly noting in meeting_summary ('remains unapproved'), pending_approvals_or_risks ('awaits the vendor account director's decision'), and action_items ('no credit was promised').\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate assigns every vendor task to Greg Holloway (500 QPS restore/smoke test, RCA PDF, credit escalation) and internal tasks to Alex Rivera (v2.4.3, log-level change, Terraform PR), Nadia Benali (Datadog alert), and Tessa Brooks (customer update marked is_conditional: true pending Greg's confirmation).\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 12,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": []\n  },\n  \"executive_signal_score\": 15,\n  \"executive_signal_notes\": \"The meeting summary is crisp, complete, and factually precise across impact, root cause reversal, canceled spend, and pending commercial status. Pending risks capture both ground-truth items with exact severity calibration alongside well-scoped operational and SOC2 compliance risks.\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

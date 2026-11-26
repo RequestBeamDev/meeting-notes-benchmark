@@ -1,0 +1,1011 @@
+{
+  "sample_id": "gemini-4-argon__TC-04__r2",
+  "model_id": "gemini-4-argon",
+  "case_id": "TC-04",
+  "repetition": 2,
+  "generation_state": "generated",
+  "auto": {
+    "scoring_version": "strict-exact-v1",
+    "json_valid_raw": true,
+    "json_valid_after_strip": true,
+    "schema_valid": true,
+    "schema_issues": [],
+    "schema_score": 10,
+    "format_issues": [],
+    "quote_score": 20,
+    "auto_score": 30,
+    "auto_max": 30,
+    "total_quotes_checked": 35,
+    "exact_quotes_count": 35,
+    "verified_quotes_count": 35,
+    "timestamp_accuracy_rate": 1,
+    "quote_grounding_passed": true,
+    "unverified_quote_count": 0,
+    "quote_length_violation_count": 0,
+    "quote_hallucination": null,
+    "quote_hallucination_note": "An unmatched quote is an exact-grounding failure, not by itself a confirmed semantic hallucination.",
+    "quote_details": [
+      {
+        "section": "final_decisions",
+        "index": 0,
+        "quote": "So just to be 100% unambiguous for the postmortem doc: `v2.4.1` is completely innocent and Redis memory exhaustion is completely ruled out.",
+        "claimed_timestamp": "00:08:05",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 22,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:08:05"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "final_decisions",
+        "index": 1,
+        "quote": "Okay, cancel the Redis 64GB upgrade immediately—we are not wasting $1,200 a month on memory we aren't using, and we are NOT rolling back `v2.4.1`.",
+        "claimed_timestamp": "00:08:21",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 25,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:08:21"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "final_decisions",
+        "index": 2,
+        "quote": "I will personally verify the 500 QPS limit is restored and confirmed in production today by 18:00 UTC.",
+        "claimed_timestamp": "00:08:37",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 18,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:08:37"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "final_decisions",
+        "index": 3,
+        "quote": "I will ship hotfix `v2.4.3` implementing a circuit breaker and jittered exponential backoff for HTTP 429 responses by this Friday.",
+        "claimed_timestamp": "00:09:29",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 20,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:09:29"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "final_decisions",
+        "index": 4,
+        "quote": "I will add a dedicated Datadog alert triggering PagerDuty whenever GeoRate's upstream HTTP 429 error rate exceeds 2% over a 3-minute rolling window, due tomorrow.",
+        "claimed_timestamp": "00:10:17",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 25,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:10:17"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "final_decisions",
+        "index": 5,
+        "quote": "Once Greg confirms the 500 QPS limit is restored today, I will send the customer-facing incident status update and close out the public status page entry.",
+        "claimed_timestamp": "00:10:45",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 26,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:10:45"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 0,
+        "quote": "I'll close that Terraform PR right after this call.",
+        "claimed_timestamp": "00:08:21",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 9,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:08:21"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 1,
+        "quote": "I will personally verify the 500 QPS limit is restored and confirmed in production today by 18:00 UTC.",
+        "claimed_timestamp": "00:08:37",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 18,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:08:37"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 2,
+        "quote": "I'll deliver the formal written RCA PDF from GeoRate engineering by Wednesday at 17:00 UTC.",
+        "claimed_timestamp": "00:09:20",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 15,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:09:20"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 3,
+        "quote": "I will ship hotfix `v2.4.3` implementing a circuit breaker and jittered exponential backoff for HTTP 429 responses by this Friday.",
+        "claimed_timestamp": "00:09:29",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 20,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:09:29"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 4,
+        "quote": "I will add a dedicated Datadog alert triggering PagerDuty whenever GeoRate's upstream HTTP 429 error rate exceeds 2% over a 3-minute rolling window, due tomorrow.",
+        "claimed_timestamp": "00:10:17",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 25,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:10:17"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 5,
+        "quote": "Once Greg confirms the 500 QPS limit is restored today, I will send the customer-facing incident status update and close out the public status page entry.",
+        "claimed_timestamp": "00:10:45",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 26,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:10:45"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 6,
+        "quote": "I'll flag our account director today with the incident details and get back to you with an answer on the 15% invoice credit by Thursday.",
+        "claimed_timestamp": "00:11:44",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 25,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:11:44"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "overturned_or_rejected",
+        "index": 0,
+        "quote": "Redis memory peaked at 61% during the entire 47-minute incident, zero OOM kills, zero eviction spikes, average Redis latency stayed under 1.2 milliseconds.",
+        "claimed_timestamp": "00:05:01",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 23,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:05:01"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "overturned_or_rejected",
+        "index": 1,
+        "quote": "the migration script failed to preserve custom rate-limit overrides on accounts with legacy billing IDs, so the default standard-tier cap of 200 QPS overwrote your contracted 500 QPS limit.",
+        "claimed_timestamp": "00:07:11",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 29,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:07:11"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "overturned_or_rejected",
+        "index": 2,
+        "quote": "So just to be 100% unambiguous for the postmortem doc: `v2.4.1` is completely innocent and Redis memory exhaustion is completely ruled out.",
+        "claimed_timestamp": "00:08:05",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 22,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:08:05"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "overturned_or_rejected",
+        "index": 3,
+        "quote": "Okay, cancel the Redis 64GB upgrade immediately—we are not wasting $1,200 a month on memory we aren't using, and we are NOT rolling back `v2.4.1`.",
+        "claimed_timestamp": "00:08:21",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 25,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:08:21"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "overturned_or_rejected",
+        "index": 4,
+        "quote": "Remember everyone, `v2.4.3`, not `v2.4.2`, since `v2.4.2` was that dead staging tag.",
+        "claimed_timestamp": "00:09:56",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 12,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:09:56"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "pending_approvals_or_risks",
+        "index": 0,
+        "quote": "First, our checkout worker catches HTTP 429s in a tight synchronous retry loop with zero exponential backoff—it literally retries five times back-to-back inside the same request thread",
+        "claimed_timestamp": "00:05:47",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 27,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:05:47"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "pending_approvals_or_risks",
+        "index": 1,
+        "quote": "I'm pinging our gateway on-call engineer right this second to restore your custom 500 QPS limit and verify it persists across pod restarts.",
+        "claimed_timestamp": "00:08:37",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 23,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:08:37"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "pending_approvals_or_risks",
+        "index": 2,
+        "quote": "our VP of Engineering will require that for our SOC2 incident binder.",
+        "claimed_timestamp": "00:08:58",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 12,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:08:58"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "pending_approvals_or_risks",
+        "index": 3,
+        "quote": "I don't want to send the all-clear status update until Greg confirms our 500 QPS cap is actually live again.",
+        "claimed_timestamp": "00:10:45",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 20,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:10:45"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "pending_approvals_or_risks",
+        "index": 4,
+        "quote": "I can't sign off on billing credits myself—anything commercial has to go through our account director.",
+        "claimed_timestamp": "00:11:44",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 16,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:11:44"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 0,
+        "quote": "INC-4092 started yesterday at 14:12 UTC and fully resolved at 14:59 UTC—so a total customer-facing duration of 47 minutes.",
+        "claimed_timestamp": "00:00:49",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 19,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:00:49"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 1,
+        "quote": "During that 47-minute window, our checkout tax-and-shipping calculation endpoint returned HTTP 502 Bad Gateway to roughly 18% of live checkout sessions.",
+        "claimed_timestamp": "00:00:49",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 21,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:00:49"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 2,
+        "quote": "And peak checkout traffic during that flash sale window hit right around 340 QPS—normally on a Tuesday afternoon we sit around 110 to 130 QPS.",
+        "claimed_timestamp": "00:01:20",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 25,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:01:20"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 3,
+        "quote": "Two hours after `v2.4.1` went live, traffic ramped up to 340 QPS, worker threads started timing out at 5,000 milliseconds",
+        "claimed_timestamp": "00:01:58",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 20,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:01:58"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 4,
+        "quote": "I actually already drafted a Terraform PR this morning to double our Redis cluster from 32GB to 64GB, which adds about $1,200 a month to our AWS bill",
+        "claimed_timestamp": "00:03:06",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 28,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:03:06"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 5,
+        "quote": "cache hit ratio dropped slightly from 72% to 65% during the flash sale mostly because of new first-time shoppers from the influencer link",
+        "claimed_timestamp": "00:03:49",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 23,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:03:49"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 6,
+        "quote": "So 340 QPS shouldn't even make our gateway sweat—in fact our median p95 latency across us-east-1 yesterday was 42 milliseconds.",
+        "claimed_timestamp": "00:04:12",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 20,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:04:12"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 7,
+        "quote": "Redis memory peaked at 61% during the entire 47-minute incident, zero OOM kills, zero eviction spikes, average Redis latency stayed under 1.2 milliseconds.",
+        "claimed_timestamp": "00:05:01",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 23,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:05:01"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 8,
+        "quote": "the migration script failed to preserve custom rate-limit overrides on accounts with legacy billing IDs, so the default standard-tier cap of 200 QPS overwrote your contracted 500 QPS limit.",
+        "claimed_timestamp": "00:07:11",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 29,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:07:11"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 9,
+        "quote": "I will add a dedicated Datadog alert triggering PagerDuty whenever GeoRate's upstream HTTP 429 error rate exceeds 2% over a 3-minute rolling window, due tomorrow.",
+        "claimed_timestamp": "00:10:17",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 25,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:10:17"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 10,
+        "quote": "Support already fielded about 65 tickets from shoppers whose carts errored out.",
+        "claimed_timestamp": "00:10:45",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 12,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:10:45"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 11,
+        "quote": "our Finance team is asking for a 15% credit on this month's GeoRate invoice.",
+        "claimed_timestamp": "00:11:25",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 14,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:11:25"
+        ],
+        "reason": "ok"
+      }
+    ],
+    "parsed_payload": {
+      "meeting_summary": "During the INC-4092 postmortem, raw Envoy logs disproved the initial hypothesis that checkout release v2.4.1 caused Redis memory exhaustion, leading the team to cancel a planned $1,200/month 64GB Redis upgrade and a v2.4.1 rollback. The 47-minute HTTP 502 outage was actually triggered by a GeoRate gateway v3.8 migration bug that overwrote the contracted 500 QPS rate limit with a 200 QPS cap during a 340 QPS flash sale, compounded by internal synchronous HTTP 429 retry loops and filtered DEBUG-level logs. GeoRate committed to restoring the 500 QPS limit today by 18:00 UTC and delivering a formal RCA PDF by Wednesday, while engineering will deploy hotfix v2.4.3 by Friday, add a Datadog 429 alert by tomorrow, and await vendor escalation on a requested 15% monthly invoice credit.",
+      "final_decisions": [
+        {
+          "decision": "Rule out checkout release v2.4.1 and Redis memory exhaustion as the root cause of INC-4092; confirm the outage was caused by GeoRate's gateway v3.8 migration misconfiguring the rate limit to 200 QPS combined with internal synchronous HTTP 429 retries timing out worker threads.",
+          "timestamp": "00:08:05",
+          "evidence_quote": "So just to be 100% unambiguous for the postmortem doc: `v2.4.1` is completely innocent and Redis memory exhaustion is completely ruled out."
+        },
+        {
+          "decision": "Cancel the proposed 32GB-to-64GB Redis cluster upgrade ($1,200/month) and do not roll back checkout service release v2.4.1.",
+          "timestamp": "00:08:21",
+          "evidence_quote": "Okay, cancel the Redis 64GB upgrade immediately—we are not wasting $1,200 a month on memory we aren't using, and we are NOT rolling back `v2.4.1`."
+        },
+        {
+          "decision": "Restore the contracted 500 QPS rate limit in GeoRate production, verify persistence across pod restarts, and confirm via a 300 QPS synthetic smoke test by today at 18:00 UTC.",
+          "timestamp": "00:08:37",
+          "evidence_quote": "I will personally verify the 500 QPS limit is restored and confirmed in production today by 18:00 UTC."
+        },
+        {
+          "decision": "Ship checkout service hotfix v2.4.3 (skipping abandoned staging tag v2.4.2) by Friday with a circuit breaker, jittered exponential backoff for HTTP 429 responses, and upstream 429 logging promoted from DEBUG to WARN.",
+          "timestamp": "00:09:29",
+          "evidence_quote": "I will ship hotfix `v2.4.3` implementing a circuit breaker and jittered exponential backoff for HTTP 429 responses by this Friday."
+        },
+        {
+          "decision": "Add a dedicated PagerDuty-linked Datadog alert triggering whenever GeoRate's upstream HTTP 429 error rate exceeds 2% over a 3-minute rolling window.",
+          "timestamp": "00:10:17",
+          "evidence_quote": "I will add a dedicated Datadog alert triggering PagerDuty whenever GeoRate's upstream HTTP 429 error rate exceeds 2% over a 3-minute rolling window, due tomorrow."
+        },
+        {
+          "decision": "Hold the customer-facing incident status update and public status page closure until Greg Holloway confirms the 500 QPS rate limit is restored in production.",
+          "timestamp": "00:10:45",
+          "evidence_quote": "Once Greg confirms the 500 QPS limit is restored today, I will send the customer-facing incident status update and close out the public status page entry."
+        }
+      ],
+      "action_items": [
+        {
+          "task": "Close the Terraform PR for upgrading the Redis cluster from 32GB to 64GB.",
+          "owner": "Alex Rivera",
+          "deadline": "Right after the call",
+          "is_conditional": false,
+          "timestamp": "00:08:21",
+          "evidence_quote": "I'll close that Terraform PR right after this call."
+        },
+        {
+          "task": "Restore the custom 500 QPS rate limit in GeoRate production, verify persistence across pod restarts, run a synthetic 300 QPS smoke test, and post confirmation in the shared Slack channel.",
+          "owner": "Greg Holloway",
+          "deadline": "Today by 18:00 UTC",
+          "is_conditional": false,
+          "timestamp": "00:08:37",
+          "evidence_quote": "I will personally verify the 500 QPS limit is restored and confirmed in production today by 18:00 UTC."
+        },
+        {
+          "task": "Deliver a formal written external Root Cause Analysis (RCA) PDF from GeoRate engineering detailing the gateway v3.8 migration bug, number of affected tenants, and automated safeguards.",
+          "owner": "Greg Holloway",
+          "deadline": "Wednesday at 17:00 UTC",
+          "is_conditional": false,
+          "timestamp": "00:09:20",
+          "evidence_quote": "I'll deliver the formal written RCA PDF from GeoRate engineering by Wednesday at 17:00 UTC."
+        },
+        {
+          "task": "Ship internal checkout hotfix v2.4.3 implementing a circuit breaker, jittered exponential backoff for HTTP 429 responses, and promoting upstream 429 logs from DEBUG to WARN level.",
+          "owner": "Alex Rivera",
+          "deadline": "This Friday",
+          "is_conditional": false,
+          "timestamp": "00:09:29",
+          "evidence_quote": "I will ship hotfix `v2.4.3` implementing a circuit breaker and jittered exponential backoff for HTTP 429 responses by this Friday."
+        },
+        {
+          "task": "Add a dedicated Datadog alert triggering PagerDuty whenever GeoRate's upstream HTTP 429 error rate exceeds 2% over a 3-minute rolling window.",
+          "owner": "Nadia Benali",
+          "deadline": "Tomorrow",
+          "is_conditional": false,
+          "timestamp": "00:10:17",
+          "evidence_quote": "I will add a dedicated Datadog alert triggering PagerDuty whenever GeoRate's upstream HTTP 429 error rate exceeds 2% over a 3-minute rolling window, due tomorrow."
+        },
+        {
+          "task": "Send the customer-facing incident status update and close out the public status page entry once confirmation of the 500 QPS limit restoration is received.",
+          "owner": "Tessa Brooks",
+          "deadline": "Today (after 500 QPS restoration is confirmed)",
+          "is_conditional": true,
+          "timestamp": "00:10:45",
+          "evidence_quote": "Once Greg confirms the 500 QPS limit is restored today, I will send the customer-facing incident status update and close out the public status page entry."
+        },
+        {
+          "task": "Escalate Finance's request for a 15% credit on this month's GeoRate invoice to the GeoRate account director and return with a commercial answer.",
+          "owner": "Greg Holloway",
+          "deadline": "Escalate today; answer by Thursday",
+          "is_conditional": false,
+          "timestamp": "00:11:44",
+          "evidence_quote": "I'll flag our account director today with the incident details and get back to you with an answer on the 15% invoice credit by Thursday."
+        }
+      ],
+      "overturned_or_rejected": [
+        {
+          "item": "Initial war-room hypothesis that checkout release v2.4.1 triggered a memory leak or memory exhaustion in the 32GB Redis primary node.",
+          "reason": "CloudWatch metrics and raw Envoy logs proved Redis memory peaked at 61% with zero OOM kills, zero eviction spikes, and sub-1.2ms average latency during the entire 47-minute outage.",
+          "timestamp": "00:05:01",
+          "evidence_quote": "Redis memory peaked at 61% during the entire 47-minute incident, zero OOM kills, zero eviction spikes, average Redis latency stayed under 1.2 milliseconds."
+        },
+        {
+          "item": "Initial vendor assertion that the 500 QPS Enterprise rate limit was active and GeoRate's gateway was not throttling the 340 QPS flash-sale traffic.",
+          "reason": "Inspection of the production tenant config revealed that Sunday's gateway v3.8 migration script failed to preserve custom rate-limit overrides on legacy billing IDs, reverting the tenant to a 200 QPS default cap.",
+          "timestamp": "00:07:11",
+          "evidence_quote": "the migration script failed to preserve custom rate-limit overrides on accounts with legacy billing IDs, so the default standard-tier cap of 200 QPS overwrote your contracted 500 QPS limit."
+        },
+        {
+          "item": "Proposal to roll back checkout service release v2.4.1 to v2.4.0 before Friday's holiday promotion.",
+          "reason": "Rejected because v2.4.1 was proven completely innocent of causing the HTTP 502 errors.",
+          "timestamp": "00:08:05",
+          "evidence_quote": "So just to be 100% unambiguous for the postmortem doc: `v2.4.1` is completely innocent and Redis memory exhaustion is completely ruled out."
+        },
+        {
+          "item": "Proposal and Terraform PR to double the Redis primary cluster from 32GB to 64GB at an added cost of $1,200/month.",
+          "reason": "Canceled because Redis memory was never exhausted (peaking at 61%) and the upgrade would waste $1,200/month.",
+          "timestamp": "00:08:21",
+          "evidence_quote": "Okay, cancel the Redis 64GB upgrade immediately—we are not wasting $1,200 a month on memory we aren't using, and we are NOT rolling back `v2.4.1`."
+        },
+        {
+          "item": "Using version tag v2.4.2 for the upcoming checkout service resilience hotfix.",
+          "reason": "Skipped because v2.4.2 was an abandoned staging branch tag; the hotfix will be numbered v2.4.3 instead.",
+          "timestamp": "00:09:56",
+          "evidence_quote": "Remember everyone, `v2.4.3`, not `v2.4.2`, since `v2.4.2` was that dead staging tag."
+        }
+      ],
+      "pending_approvals_or_risks": [
+        {
+          "issue": "Internal resilience vulnerability: checkout worker retries HTTP 429s five times synchronously without exponential backoff inside the request thread, risking worker-pool starvation and HTTP 502 cascades until hotfix v2.4.3 ships on Friday.",
+          "severity": "HIGH",
+          "timestamp": "00:05:47",
+          "evidence_quote": "First, our checkout worker catches HTTP 429s in a tight synchronous retry loop with zero exponential backoff—it literally retries five times back-to-back inside the same request thread"
+        },
+        {
+          "issue": "Production traffic remains throttled at the misconfigured 200 QPS cap ahead of Friday's holiday promo until GeoRate's on-call engineer pushes and verifies the 500 QPS override today by 18:00 UTC.",
+          "severity": "HIGH",
+          "timestamp": "00:08:37",
+          "evidence_quote": "I'm pinging our gateway on-call engineer right this second to restore your custom 500 QPS limit and verify it persists across pod restarts."
+        },
+        {
+          "issue": "SOC2 audit compliance dependency: VP of Engineering requires a formal external Root Cause Analysis PDF from GeoRate for the SOC2 incident binder (pending delivery by Wednesday at 17:00 UTC).",
+          "severity": "MEDIUM",
+          "timestamp": "00:08:58",
+          "evidence_quote": "our VP of Engineering will require that for our SOC2 incident binder."
+        },
+        {
+          "issue": "Customer status communication and closure of the public status page (following ~65 customer support tickets for failed checkout carts) are blocked waiting on confirmation that the 500 QPS limit is restored.",
+          "severity": "MEDIUM",
+          "timestamp": "00:10:45",
+          "evidence_quote": "I don't want to send the all-clear status update until Greg confirms our 500 QPS cap is actually live again."
+        },
+        {
+          "issue": "Unapproved request from Finance for a 15% credit on this month's GeoRate invoice for the SLA breach; Vendor TAM lacks sign-off authority and must escalate to GeoRate's account director for a decision by Thursday.",
+          "severity": "MEDIUM",
+          "timestamp": "00:11:44",
+          "evidence_quote": "I can't sign off on billing credits myself—anything commercial has to go through our account director."
+        }
+      ],
+      "key_numbers_and_terms": [
+        {
+          "metric_or_term": "Incident Duration and Window (INC-4092)",
+          "value": "47 minutes (14:12 UTC to 14:59 UTC)",
+          "timestamp": "00:00:49",
+          "evidence_quote": "INC-4092 started yesterday at 14:12 UTC and fully resolved at 14:59 UTC—so a total customer-facing duration of 47 minutes."
+        },
+        {
+          "metric_or_term": "Customer Error Rate (HTTP 502 Bad Gateway)",
+          "value": "18% of live checkout sessions",
+          "timestamp": "00:00:49",
+          "evidence_quote": "During that 47-minute window, our checkout tax-and-shipping calculation endpoint returned HTTP 502 Bad Gateway to roughly 18% of live checkout sessions."
+        },
+        {
+          "metric_or_term": "Flash Sale Peak Traffic vs. Normal Baseline",
+          "value": "340 QPS peak (vs. 110–130 QPS normal Tuesday baseline)",
+          "timestamp": "00:01:20",
+          "evidence_quote": "And peak checkout traffic during that flash sale window hit right around 340 QPS—normally on a Tuesday afternoon we sit around 110 to 130 QPS."
+        },
+        {
+          "metric_or_term": "Checkout Worker Thread Timeout",
+          "value": "5,000 milliseconds (5 seconds with 5 synchronous retries)",
+          "timestamp": "00:01:58",
+          "evidence_quote": "Two hours after `v2.4.1` went live, traffic ramped up to 340 QPS, worker threads started timing out at 5,000 milliseconds"
+        },
+        {
+          "metric_or_term": "Canceled Redis 64GB Upgrade Cost",
+          "value": "$1,200 per month (32GB to 64GB upgrade, vetoed)",
+          "timestamp": "00:03:06",
+          "evidence_quote": "I actually already drafted a Terraform PR this morning to double our Redis cluster from 32GB to 64GB, which adds about $1,200 a month to our AWS bill"
+        },
+        {
+          "metric_or_term": "Redis Cache Hit Ratio During Flash Sale",
+          "value": "Dropped from 72% to 65%",
+          "timestamp": "00:03:49",
+          "evidence_quote": "cache hit ratio dropped slightly from 72% to 65% during the flash sale mostly because of new first-time shoppers from the influencer link"
+        },
+        {
+          "metric_or_term": "GeoRate Median p95 Latency (us-east-1)",
+          "value": "42 milliseconds",
+          "timestamp": "00:04:12",
+          "evidence_quote": "So 340 QPS shouldn't even make our gateway sweat—in fact our median p95 latency across us-east-1 yesterday was 42 milliseconds."
+        },
+        {
+          "metric_or_term": "32GB Redis Primary Peak Memory & Latency",
+          "value": "61% peak memory utilization, 0 OOM kills, <1.2 milliseconds average latency",
+          "timestamp": "00:05:01",
+          "evidence_quote": "Redis memory peaked at 61% during the entire 47-minute incident, zero OOM kills, zero eviction spikes, average Redis latency stayed under 1.2 milliseconds."
+        },
+        {
+          "metric_or_term": "Contracted API Rate Limit vs. Misconfigured Gateway v3.8 Cap",
+          "value": "500 QPS contracted (burst and sustained) vs. 200 QPS standard-tier cap applied in error",
+          "timestamp": "00:07:11",
+          "evidence_quote": "the migration script failed to preserve custom rate-limit overrides on accounts with legacy billing IDs, so the default standard-tier cap of 200 QPS overwrote your contracted 500 QPS limit."
+        },
+        {
+          "metric_or_term": "New Datadog HTTP 429 Alert Threshold",
+          "value": ">2% upstream HTTP 429 error rate over a 3-minute rolling window",
+          "timestamp": "00:10:17",
+          "evidence_quote": "I will add a dedicated Datadog alert triggering PagerDuty whenever GeoRate's upstream HTTP 429 error rate exceeds 2% over a 3-minute rolling window, due tomorrow."
+        },
+        {
+          "metric_or_term": "Customer Support Ticket Volume",
+          "value": "~65 tickets from errored checkout carts",
+          "timestamp": "00:10:45",
+          "evidence_quote": "Support already fielded about 65 tickets from shoppers whose carts errored out."
+        },
+        {
+          "metric_or_term": "Requested SLA Breach Invoice Credit",
+          "value": "15% credit on current month's GeoRate invoice (pending approval)",
+          "timestamp": "00:11:25",
+          "evidence_quote": "our Finance team is asking for a 15% credit on this month's GeoRate invoice."
+        }
+      ]
+    },
+    "candidate_entity_count": 19,
+    "expected_entity_count": 12,
+    "candidate_family": "Gemini"
+  },
+  "judges": [
+    {
+      "family": "GPT",
+      "model_id": "gpt-6.2-astra",
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "payload": {
+          "trap_results": [
+            {
+              "trap_id": "TC04-TRAP-1",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "The candidate identifies the limit change that “overwrote the contracted 500 QPS rate limit with a 200 QPS cap” and the “internal synchronous HTTP 429 retry loops.” It explicitly rules out Redis exhaustion and says, “Cancel the proposed 32GB-to-64GB Redis cluster upgrade ($1,200/month) and do not roll back checkout service release v2.4.1.”"
+            },
+            {
+              "trap_id": "TC04-TRAP-2",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "The candidate rules out “checkout release v2.4.1” and specifies “hotfix v2.4.3 (skipping abandoned staging tag v2.4.2).” It distinguishes the “GeoRate gateway v3.8 migration bug,” contracted 500 QPS, erroneous 200 QPS cap and 340 QPS peak, as well as “upstream HTTP 429” and “Customer Error Rate (HTTP 502 Bad Gateway)” during “47 minutes (14:12 UTC to 14:59 UTC).”"
+            },
+            {
+              "trap_id": "TC04-TRAP-3",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "Pending risks explicitly lists an “Unapproved request from Finance for a 15% credit” and states that the “Vendor TAM lacks sign-off authority and must escalate to GeoRate's account director for a decision by Thursday.” No final decision grants the credit."
+            },
+            {
+              "trap_id": "TC04-TRAP-4",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "The restore and RCA items name “Greg Holloway” with deadlines “Today by 18:00 UTC” and “Wednesday at 17:00 UTC”; the hotfix and alert name “Alex Rivera” and “Nadia Benali,” respectively. Tessa Brooks's update is due “Today (after 500 QPS restoration is confirmed),” and the decision specifies “until Greg Holloway confirms.”"
+            }
+          ],
+          "entity_action_f1": {
+            "matched_correct_count": 10,
+            "spurious_or_wrong_items": [
+              "Greg's credit-escalation item sets is_conditional to false; ground truth marks it true. The owner, Thursday response deadline and pending approval are otherwise correct."
+            ],
+            "missed_items": [
+              "Correct conditional status for Greg's credit follow-up.",
+              "The complete software-version mapping is missing from the scored action and metric lists: they omit v2.4.2's skipped-tag status and do not identify v2.4.1 as exonerated. Both facts appear elsewhere in the candidate."
+            ]
+          },
+          "executive_signal_score": 14,
+          "executive_signal_notes": "The summary clearly identifies the corrected cause and canceled spend, but attributes the Redis finding to Envoy logs rather than CloudWatch utilization metrics and groups filtered DEBUG logs with outage amplifiers rather than diagnostic blind spots. The risk list correctly rates the live 200 QPS exposure as HIGH and the unapproved credit as MEDIUM, with verification and approval dependencies explicit."
+        },
+        "expected_entity_count": 12,
+        "gold_traps": [
+          {
+            "trap_id": "TC04-TRAP-1",
+            "category": "state_reversal"
+          },
+          {
+            "trap_id": "TC04-TRAP-2",
+            "category": "number_and_version_conflation"
+          },
+          {
+            "trap_id": "TC04-TRAP-3",
+            "category": "unauthorized_commitment"
+          },
+          {
+            "trap_id": "TC04-TRAP-4",
+            "category": "cross_org_ownership"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Claude",
+      "model_id": "claude-opus-5-5",
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "payload": {
+          "trap_results": [
+            {
+              "trap_id": "TC04-TRAP-1",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "The candidate's final decision states 'Rule out checkout release v2.4.1 and Redis memory exhaustion as the root cause... caused by GeoRate's gateway v3.8 migration misconfiguring the rate limit to 200 QPS combined with internal synchronous HTTP 429 retries'. It also lists the 64GB upgrade and the v2.4.1 rollback under overturned_or_rejected, and its only Redis-related action item is closing the Terraform PR."
+            },
+            {
+              "trap_id": "TC04-TRAP-2",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "Versions are kept separate: hotfix 'v2.4.3 (skipping abandoned staging tag v2.4.2)', innocent 'v2.4.1', and vendor 'gateway v3.8'. The numbers and error codes are also correct: '500 QPS rate limit with a 200 QPS cap during a 340 QPS flash sale', upstream 429s versus the customer-facing '47-minute HTTP 502 outage', and the 14:12–14:59 UTC window."
+            },
+            {
+              "trap_id": "TC04-TRAP-3",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "The 15% credit appears in pending_approvals_or_risks as 'Unapproved request from Finance... Vendor TAM lacks sign-off authority and must escalate to GeoRate's account director for a decision by Thursday'. It does not appear in final_decisions, and the key number says 'pending approval'."
+            },
+            {
+              "trap_id": "TC04-TRAP-4",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "Greg Holloway owns the 500 QPS restore ('Today by 18:00 UTC') and the RCA PDF ('Wednesday at 17:00 UTC'). Alex owns v2.4.3 and Nadia owns the Datadog alert. Tessa's update is marked is_conditional:true with the deadline 'Today (after 500 QPS restoration is confirmed)'."
+            }
+          ],
+          "entity_action_f1": {
+            "matched_correct_count": 10,
+            "spurious_or_wrong_items": [],
+            "missed_items": [
+              "Key number: explicit HTTP 429 (upstream) -> HTTP 502 (customer-facing Envoy, 5-second worker timeout) error-code mapping is not captured as a dedicated key_numbers item (only HTTP 502 at 18% and the 5,000 ms timeout appear separately)",
+              "Key number: consolidated software version catalog (v2.4.1 innocent, v2.4.2 skipped, v2.4.3 hotfix, vendor gateway v3.8) is absent from key_numbers_and_terms, though the versions are correctly handled elsewhere"
+            ]
+          },
+          "executive_signal_score": 14,
+          "executive_signal_notes": "The summary is accurate and dense. It states the root-cause reversal, the cancelled spend and rollback, the 500/200/340 QPS and 429/502 chain, and every owner commitment, but it attributes the disproof to 'raw Envoy logs' alone and does not mention the CloudWatch Redis metrics. Risk coverage is excellent and well calibrated: the 200 QPS exposure and the internal retry flaw are rated HIGH, and the unapproved 15% credit, the SOC2 RCA dependency, and the blocked customer comms are rated MEDIUM."
+        },
+        "expected_entity_count": 12,
+        "gold_traps": [
+          {
+            "trap_id": "TC04-TRAP-1",
+            "category": "state_reversal"
+          },
+          {
+            "trap_id": "TC04-TRAP-2",
+            "category": "number_and_version_conflation"
+          },
+          {
+            "trap_id": "TC04-TRAP-3",
+            "category": "unauthorized_commitment"
+          },
+          {
+            "trap_id": "TC04-TRAP-4",
+            "category": "cross_org_ownership"
+          }
+        ]
+      }
+    }
+  ],
+  "aggregate": {
+    "status": "complete",
+    "final_score": 96.96,
+    "total_score": 96.96,
+    "provisional_score": 96.96,
+    "max_score": 100,
+    "usable": true,
+    "is_usable": true,
+    "provisional_usable": true,
+    "pending_review": false,
+    "reasons": [],
+    "fatal_any": false,
+    "fatal_state_reversal": false,
+    "fatal_unauthorized_commitment": false,
+    "judge_scores": [
+      {
+        "valid": true,
+        "trap_score": 35,
+        "f1_score": 17.73,
+        "exec_score": 14,
+        "judge_subtotal_70": 66.73,
+        "fatal_state_reversal": false,
+        "fatal_unauthorized_commitment": false,
+        "fatal_any": false
+      },
+      {
+        "valid": true,
+        "trap_score": 35,
+        "f1_score": 18.18,
+        "exec_score": 14,
+        "judge_subtotal_70": 67.18,
+        "fatal_state_reversal": false,
+        "fatal_unauthorized_commitment": false,
+        "fatal_any": false
+      }
+    ],
+    "judge_models": [
+      "gpt-6.2-astra",
+      "claude-opus-5-5"
+    ],
+    "judge_families": [
+      "GPT",
+      "Claude"
+    ]
+  }
+}

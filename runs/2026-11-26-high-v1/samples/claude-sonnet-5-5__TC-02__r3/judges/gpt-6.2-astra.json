@@ -1,0 +1,45 @@
+{
+  "sample_id": "claude-sonnet-5-5__TC-02__r3",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:25:54.259Z",
+  "ended_at": "2026-11-26T09:26:16.228Z",
+  "elapsed_seconds": 22,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 10575,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 736,
+    "output_tokens_details": {
+      "reasoning_tokens": 81
+    },
+    "total_tokens": 11311
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC02-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate says the launch is “locked for Monday, December 7 at 10 AM Eastern” and explicitly lists “Launch on Tuesday, December 1 at 10 AM Eastern,” “Tentative launch on Thursday, December 3,” and “Launch on Friday, December 4 (afternoon)” as rejected.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The banner is listed under overturned_or_rejected, and the final decision says “The in-app Holiday 20% promo banner is cut from V1.” The marketing action is limited to “the marketing landing page and outbound emails instead of in the billing app.”\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The pricing FAQ action has owner “UNASSIGNED” and states, “Nobody accepted this and the discussion moved on after a silence.”\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate records “Drop the 99.99% uptime stat from the social/LinkedIn copy” and explains that “the MSA SLA is 99.9%.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 9,\n    \"spurious_or_wrong_items\": [\n      \"The webhook fix and 24-hour soak are marked UNASSIGNED rather than owned by Carlos Mendez.\",\n      \"Priya Nair’s Friday afternoon staging sign-off is marked conditional; the ground truth records it as part of her committed Legal action.\",\n      \"The JSONB consent_metadata update is marked UNASSIGNED with no deadline rather than included in Carlos Mendez’s Wednesday EOD work.\"\n    ],\n    \"missed_items\": [\n      \"Carlos’s full backend commitment: he owns the fix, soak test and consent metadata changes, not just the load-test report.\",\n      \"Priya’s full Legal commitment: both the Thursday 2 PM wording delivery and the Friday afternoon visual sign-off are assigned to her without conditional status.\"\n    ]\n  },\n  \"executive_signal_score\": 12,\n  \"executive_signal_notes\": \"The summary clearly explains the date changes but makes Thursday 2 PM sound like a hard cutoff for Monday and treats posting test results, rather than passing the soak, as the backend gate. The risk list captures the medium counsel-slip risk and high ledger risk, but adds a duplicative HIGH Legal entry and says the FAQ has “no deadline” despite its pre-feature-flag deadline.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

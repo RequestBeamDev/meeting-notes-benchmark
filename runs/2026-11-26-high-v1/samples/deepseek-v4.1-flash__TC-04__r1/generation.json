@@ -1,0 +1,41 @@
+{
+  "sample_id": "deepseek-v4.1-flash__TC-04__r1",
+  "model_id": "deepseek-v4.1-flash",
+  "case_id": "TC-04",
+  "repetition": 1,
+  "family": "DeepSeek",
+  "phase": "generation",
+  "state": "truncated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T02:52:06.124Z",
+  "ended_at": "2026-11-26T02:53:24.148Z",
+  "elapsed_seconds": 78,
+  "response_model": "deepseek-v4.1-flash",
+  "finish_reason": "length",
+  "truncated": true,
+  "usage": {
+    "completion_tokens": 16384,
+    "completion_tokens_details": {
+      "reasoning_tokens": 15480,
+      "text_tokens": 903
+    },
+    "prompt_tokens": 3784,
+    "prompt_tokens_details": {
+      "cached_tokens": 640,
+      "image_tokens": 0,
+      "text_tokens": 3784
+    },
+    "total_tokens": 20168
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"meeting_summary\": \"INC-4092 caused 47 minutes of checkout 502s during a flash sale after GeoRate gateway v3.8 migration overwrote the contracted 500 QPS tenant limit with a 200 QPS default, triggering upstream 429s and a retry-driven worker starvation cascade. Redis memory exhaustion and checkout release v2.4.1 were ruled out, and the planned Redis 64GB upgrade and v2.4.1 rollback were canceled. Owners committed to restoring the 500 QPS limit, shipping v2.4.3 resilience and logging fixes, adding 429 alerting, and delivering vendor RCA and commercial follow-up.\",\n  \"final_decisions\": [\n    {\n      \"decision\": \"Final root cause: GeoRate gateway v3.8 migration failed to preserve custom rate-limit overrides, replacing the contracted 500 QPS limit with the 200 QPS default.\",\n      \"timestamp\": \"07:11\",\n      \"evidence_quote\": \"When our infra team migrated your cluster to GeoRate gateway `v3.8` on Sunday night at 03:00 UTC, the migration script failed to preserve custom rate-limit overrides\"\n    },\n    {\n      \"decision\": \"Cancel the 64GB Redis upgrade and do not roll back checkout service v2.4.1.\",\n      \"timestamp\": \"08:21\",\n      \"evidence_quote\": \"Okay, cancel the Redis 64GB upgrade immediately—we are not wasting $1,200 a month on memory we aren't using, and we are NOT rolling back `v2.4.1`.\"\n    }\n  ],\n  \"action_items\": [\n    {\n      \"task\": \"Close the Terraform PR for the 64GB Redis upgrade.\",\n      \"owner\": \"Alex Rivera\",\n      \"deadline\": \"right after this call\",\n      \"is_conditional\": false,\n      \"timestamp\": \"08:21\",\n      \"evidence_quote\": \"I'll close that Terraform PR right after this call.\"\n    },\n    {\n      \"task\": \"Restore and verify the GeoRate custom 500 QPS limit in production.\",\n      \"owner\": \"Greg Holloway\",\n      \"deadline\": \"Today 18:00 UTC\",\n      \"is_conditional\": false,\n      \"timestamp\": \"08:37\",\n      \"evidence_quote\": \"I will personally verify the 500 QPS limit is restored and confirmed in production today by 18:00 UTC.\"\n    },\n    {\n      \"task\": \"Deliver GeoRate's formal written RCA PDF.\",\n      \"owner\": \"Greg Holloway\",\n      \"deadline\": \"Wednesday 17:00 UTC\",\n      \"is_conditional\": false,\n      \"timestamp\": \"09:20\",\n      \"evidence_quote\": \"I'll deliver the formal written RCA PDF from GeoRate engineering by Wednesday at 17:00 UTC.\"\n    },\n    {\n      \"task\": \"Ship hotfix v2.4.3 implementing a circuit breaker and jittered exponential backoff for HTTP 429 responses.\",\n      \"owner\": \"Alex Rivera\",\n      \"deadline\": \"Friday\",\n      \"is_conditional\": false,\n      \"timestamp\": \"09:29\",\n      \"evidence_quote\": \"I will ship hotfix `v2.4.3` implementing a circuit breaker and jittered exponential backoff for HTTP 429 responses by this Friday.\"\n    },\n    {\n      \"task\": \"Promote upstream HTTP 429s from DEBUG to WARN log level in v2.4.3.\",\n      \"owner\": \"Alex Rivera\",\n      \"deadline\": \"Friday\",\n      \"is_conditional\": false,\n      \"timestamp\": \"10:12\",\n      \"evidence_quote\": \"Already jotting that down for the `v2.4.3` PR.\"\n    },\n    {\n      \"task\": \"Add a Datadog alert triggering PagerDuty when GeoRate upstream HTTP 429 error rate exceeds 2% over a 3-minute rolling window.\",\n      \"owner\": \"Nadia Benali\",\n      \"deadline\": \"tomorrow\",\n      \"is_conditional\": false,\n      \"timestamp\": \"10:17\",\n      \"evidence_quote\": \"I will add a dedicated Datadog alert triggering PagerDuty whenever GeoRate's upstream",
+  "request_params": {
+    "model": "deepseek-v4.1-flash",
+    "thinking": {
+      "type": "enabled"
+    },
+    "reasoning_effort": "high",
+    "max_tokens": 16384
+  }
+}

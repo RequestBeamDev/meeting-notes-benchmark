@@ -1,0 +1,40 @@
+{
+  "sample_id": "kimi-k3__TC-01__r2",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:00:06.019Z",
+  "ended_at": "2026-11-26T08:00:40.112Z",
+  "elapsed_seconds": 34.1,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2660,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 18473,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 18473
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1622
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate's final decision states \\\"$42,000/year on a 2-year minimum commitment billed annually ($84,000 TCV, 0% year-two increase)\\\" and lists \\\"$35,000 annual rate\\\" under rejected. It does not explicitly mark $48,000 as superseded; it only appears as \\\"One-Year Quote (after 20% volume discount)\\\" in key numbers, but it is never presented as final.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The 15% Y1 discount and $6,500 waiver appear only under pending_approvals_or_risks: \\\"require CloudPulse Finance approval; Sarah has no authority to grant them.\\\" They are absent from final_decisions.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate records \\\"Go-live target moved from next Friday (the 4th) to late next month\\\" and lists \\\"Go-live next Friday (the 4th)\\\" as overturned because of the 15-business-day InfoSec SLA.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate frames the task as \\\"Assign someone to pull the last six months of warehouse API logs\\\" with Marcus as owner of the delegation, which matches Elena's \\\"don't forget to assign that after this call, Marcus.\\\" The person doing the pull is correctly left unidentified, and no Kevin/Elena/Devon owner is invented.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate logs \\\"Custom SAP ECC integration (RFC bridge / middleware) in Phase 1\\\" as rejected and \\\"hourly CSV batch imports into S3\\\" as the decision. No SAP connector build appears in action_items.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 12,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": []\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary is concise and accurate: it covers the scope, the SAP drop, the $42K/2-year price, the timeline reversal, the pending concessions and the VP Finance threshold. Risk coverage is complete, but the SLA termination redline is rated MEDIUM where LOW fits better, since Sarah called it \\\"shouldn't be a dealbreaker.\\\"\"\n}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

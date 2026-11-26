@@ -1,0 +1,45 @@
+{
+  "sample_id": "deepseek-v4-pro__TC-01__r3",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:11:13.967Z",
+  "ended_at": "2026-11-26T09:11:52.353Z",
+  "elapsed_seconds": 38.4,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 10199,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 1200,
+    "output_tokens_details": {
+      "reasoning_tokens": 448
+    },
+    "total_tokens": 11399
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": false,\n      \"fatal_error_triggered\": true,\n      \"error_type\": \"UNAUTHORIZED_COMMITMENT\",\n      \"reason\": \"“2-year minimum term at $42,000 per year” is correct, but “Meridian Logistics agreed to a 2-year Enterprise deal” turns a seller-approved offer into a buyer commitment. The candidate records the superseded “1-year contract priced at $48,000/year” but omits the rejected $35,000 request.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"“Finance approval for additional 15% Year 1 discount and waiver of the $6,500 historical migration fee” is listed as pending; neither concession is granted in the final decisions.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"“Go-live postponed to late next month, after InfoSec and Legal review; the original next Friday target is cancelled” correctly records both the reversal and the condition on the new target.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": false,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"MISSED_RISK\",\n      \"reason\": \"“Identify and assign a regional admin” is a supported follow-up for Marcus, not a claim that Marcus will pull the logs. The candidate nevertheless omits the required UNASSIGNED owner entry for the export and sizing work itself.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"“Phase 1 will use CSV batch imports from SAP; the custom SAP connector is removed from scope” records the replacement, and no action item commits to building the connector.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 9,\n    \"spurious_or_wrong_items\": [\n      \"Elena’s ticket deadline is labeled “UNSPECIFIED,” although the task text correctly says it is due upon receipt of Devon’s packet.\"\n    ],\n    \"missed_items\": [\n      \"A distinct UNASSIGNED action to pull and size six months of warehouse logs; assigning someone later is a separate task.\",\n      \"The superseded $48,000/year one-year quote is absent from key_numbers_and_terms, though recorded under overturned_or_rejected.\",\n      \"The mandatory 15-business-day InfoSec review minimum is absent from key_numbers_and_terms; the three-week floor appears elsewhere.\",\n      \"Handoff details on otherwise matched actions: Devon must include the bridge letter and CC Marcus; Elena must CC Marcus and Sarah on the ticket confirmation.\"\n    ]\n  },\n  \"executive_signal_score\": 9,\n  \"executive_signal_notes\": \"The summary is concise on scope and timing, but says Meridian agreed to a deal when only CloudPulse had approved the offer. The risks correctly flag the review delay and potential SLA redline, but underrate the concessions as MEDIUM and miss the required VP Finance sign-off: $42,000 still exceeds $40,000, contrary to “meet procurement limits.”\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

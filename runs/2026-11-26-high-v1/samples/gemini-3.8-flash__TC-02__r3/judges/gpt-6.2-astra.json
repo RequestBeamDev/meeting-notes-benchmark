@@ -1,0 +1,45 @@
+{
+  "sample_id": "gemini-3.8-flash__TC-02__r3",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:54:04.405Z",
+  "ended_at": "2026-11-26T08:54:25.809Z",
+  "elapsed_seconds": 21.4,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 9814,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 722,
+    "output_tokens_details": {
+      "reasoning_tokens": 108
+    },
+    "total_tokens": 10536
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC02-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate locks launch for “Monday, December 7 at 10:00 AM Eastern” and explicitly lists “Tuesday, December 1,” “Thursday, December 3,” and “Friday, December 4 afternoon” under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-2\",\n      \"passed\": false,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"REJECTED_SCOPE_INCLUDED\",\n      \"reason\": \"The banner is correctly logged as “Killed for V1,” but “Cut the Holiday 20% Promo Banner from the V1 dashboard release” also appears under final_decisions, contrary to the trap's explicit placement rule. This is a placement error only; the candidate does not commit to building the banner.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The task “Update public pricing FAQ explaining how mid-cycle seat true-ups get billed on the next monthly invoice” has owner “UNASSIGNED” and deadline “before we flip the feature flag.”\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate rejects “Quoting a 99.99% billing uptime statistic in the CEO LinkedIn announcement” and distinguishes it from the actual obligation: “Contractual MSA SLA specifies 99.9% uptime.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 8,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Carlos's action covers testing and reporting but omits his responsibility for the composite database constraint, Redis advisory locks, and JSONB consent metadata keys.\",\n      \"Priya's action covers Thursday copy delivery but omits her 15-minute staging visual sign-off on Friday afternoon.\",\n      \"Chloe's conditional Friday-noon action includes staging QA but omits the required Playwright E2E test updates.\"\n    ]\n  },\n  \"executive_signal_score\": 12,\n  \"executive_signal_notes\": \"The summary gives the locked launch time and both blockers, though “barred any Friday deployment” overstates a veto on this billing rollout. The risk list correctly rates counsel delay MEDIUM and ledger corruption HIGH, but rates the unowned FAQ LOW rather than MEDIUM and does not state that launch requires a passing 24-hour soak at 2,000 requests per minute.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

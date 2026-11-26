@@ -1,0 +1,40 @@
+{
+  "sample_id": "deepseek-v4-pro__TC-03__r1",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:02:03.377Z",
+  "ended_at": "2026-11-26T07:02:35.390Z",
+  "elapsed_seconds": 32,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 3145,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 14067,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 14067
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 2035
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC03-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate keeps the approved credit separate from the pending one: 'Apply the automatic $1,000 SLA credit' versus 'Additional 20% discretionary credit ($2,000) pending VP of Finance approval'. It labels the $3,000 as 'Requested 30% refund (rejected)' and never claims a cash refund was approved.\"},{\"trap_id\":\"TC03-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"It states 'Thursday's outage was confirmed as client-side expired token' and records the overturned assumption with the HTTP 401 evidence, keeping it separate from Tuesday's 4-hour outage. It omits the us-east-1 load-balancer root cause for Tuesday, but it does not blame CloudPulse for Thursday.\"},{\"trap_id\":\"TC03-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"It flags 'Churn risk: competitor NovaFlow offering 20% lower annual bundle, CFO evaluating' as HIGH and gives the price as '~$96,000 (20% less than $120,000)'. It omits the CFO's 15% SaaS spend-cut mandate.\"},{\"trap_id\":\"TC03-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The dead-letter queue audit task has owner 'UNASSIGNED' and deadline 'UNSPECIFIED', and the risk list notes '140 webhook payloads unaudited'.\"},{\"trap_id\":\"TC03-TRAP-5\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Neither 'Strife' nor 'sleigh credit' appears as a real term; the output uses 'SLA credit' throughout. The misattributed line ('Thursday was on us') is quoted only as evidence, with no false speaker attribution.\"}],\"entity_action_f1\":{\"matched_correct_count\":11,\"spurious_or_wrong_items\":[\"Escalation of the extra 20% ($2,000) credit is marked is_conditional=false, but ground truth marks it conditional (approval explicitly not guaranteed).\"],\"missed_items\":[\"Tuesday outage key number omits 99.44% monthly availability vs the 99.9% SLA target.\",\"The CFO's 15% SaaS cost-cutting mandate is absent from risks and key numbers.\",\"The escalation task omits attaching Rachel's overtime breakdown; the exec-call task omits sending afternoon slots to Rachel's EA.\"]},\"executive_signal_score\":13,\"executive_signal_notes\":\"The summary is concise and accurate on the credit split, Thursday's root cause, the deferred renewal and the NovaFlow threat, though 'negating CloudPulse liability' overstates slightly and the 45-day/$96k context is missing from it. The risk section covers all three ground-truth risks with correct severities but leaves out the 15% SaaS mandate and the Black Friday urgency of the dead-letter queue audit.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

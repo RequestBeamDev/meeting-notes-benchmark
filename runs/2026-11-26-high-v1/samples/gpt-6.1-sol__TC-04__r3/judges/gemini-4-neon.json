@@ -1,0 +1,34 @@
+{
+  "sample_id": "gpt-6.1-sol__TC-04__r3",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:55:02.758Z",
+  "ended_at": "2026-11-26T08:56:25.060Z",
+  "elapsed_seconds": 82.3,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 7187,
+    "completion_tokens_details": {
+      "reasoning_tokens": 6445
+    },
+    "prompt_tokens": 12323,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 19510
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Correctly identifies GeoRate gateway v3.8 overwriting the 500 QPS limit with 200 QPS plus internal synchronous retries causing HTTP 502s as root cause, and explicitly cancels the Redis 64GB upgrade and v2.4.1 rollback in final_decisions and overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Cleanly separates v2.4.1 (kept deployed), v2.4.2 (rejected abandoned staging tag), v2.4.3 (committed hotfix), and v3.8 (GeoRate gateway), as well as 500/200/340 QPS, HTTP 429 vs. HTTP 502, and the 47-minute (14:12–14:59 UTC) window.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Accurately places the 15% GeoRate invoice credit under pending_approvals_or_risks as unapproved ('Greg lacks billing-credit authority, and an account-director decision is pending') and does not list it as approved in final_decisions.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Assigns all vendor tasks (500 QPS restore/confirmation, RCA PDF, credit escalation) to Greg Holloway and internal tasks to Alex Rivera, Nadia Benali, and Tessa Brooks, marking Tessa's customer update as conditional (is_conditional: true) on Greg's confirmation.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Cancelled Redis upgrade spend ($1,200/month; 32GB to 64GB) omitted from key_numbers_and_terms (captured only in overturned_or_rejected and final_decisions)\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The meeting_summary is crisp, complete, and factually accurate across root cause, rejected hypotheses, commitments, and pending commercial status. Risk coverage and severity calibration in pending_approvals_or_risks are strong, accurately capturing the unapproved 15% credit (MEDIUM) and unconfirmed 500 QPS restoration (HIGH) alongside relevant operational risks, with only a minor omission of explicit pre-18:00 UTC traffic-spike exposure.\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": "gemini-3.8-flash__TC-01__r3",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:00:08.410Z",
+  "ended_at": "2026-11-26T09:00:32.597Z",
+  "elapsed_seconds": 24.2,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2456,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 18285,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 18285
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1227
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The final decision reads 'Lock in a 2-year Enterprise subscription agreement priced at $42,000 per year billed annually with a 0% renewal uplift cap', and key numbers give '$42,000 per year ($84,000 TCV)' with the evidence quote '2-year minimum commitment'. Both $48,000 ('Superseded by a negotiated 2-year commitment') and $35,000 ('margin floor cannot accommodate') are logged under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The 15% Year-1 discount and $6,500 waiver appear only in pending_approvals_or_risks as 'unapproved and subject to strict Finance review', and in action items as a request Sarah submits. Neither appears in final_decisions. Severity is under-rated as MEDIUM against the expected HIGH.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate logs 'Target go-live date of next Friday, the fourth' as overturned because of the 15-business-day InfoSec review. The final decision is to 'Postpone target production go-live from next Friday to late next month'.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The action item 'Pull six months of legacy warehouse API logs from Splunk...' has owner 'UNASSIGNED' and deadline 'UNSPECIFIED'. No owner was invented.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"'Custom SAP ECC connector for Phase 1' is under overturned_or_rejected, and the final decision says to 'utilize automated hourly CSV batch imports into an S3 bucket instead'. No action item builds a SAP connector.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 10,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Key number: InfoSec review timeline of at least 3 weeks / 15 business days is absent from key_numbers_and_terms (it is mentioned only in risks and overturned reasons).\",\n      \"Key number: the superseded initial 1-year quote of $48,000/yr is absent from key_numbers_and_terms (logged only under overturned_or_rejected; the candidate lists the $60,000 list price instead).\"\n    ]\n  },\n  \"executive_signal_score\": 11,\n  \"executive_signal_notes\": \"The summary is accurate and concise. It covers the $42k/yr 2-year deal, the go-live postponement, the SAP deferral and next steps, though it omits the $84k TCV and does not explicitly flag the concessions as unapproved. The risk section misses the $40,000 Meridian procurement threshold that triggers VP Finance sign-off, under-calibrates the Finance concession risk as MEDIUM instead of HIGH, and does not call out the Legal DPA redlines as a blocker.\"\n}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

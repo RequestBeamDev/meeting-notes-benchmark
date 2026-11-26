@@ -1,0 +1,22 @@
+{
+  "sample_id": "deepseek-v4-flash__TC-03__r1",
+  "model_id": "deepseek-v4-flash",
+  "case_id": "TC-03",
+  "repetition": 1,
+  "family": "DeepSeek",
+  "phase": "generation",
+  "state": "transport_error",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T02:38:12.575Z",
+  "ended_at": "2026-11-26T02:43:12.660Z",
+  "elapsed_seconds": 300.1,
+  "request_params": {
+    "model": "deepseek-v4-flash",
+    "thinking": {
+      "type": "enabled"
+    },
+    "reasoning_effort": "high",
+    "max_tokens": 16384
+  }
+}

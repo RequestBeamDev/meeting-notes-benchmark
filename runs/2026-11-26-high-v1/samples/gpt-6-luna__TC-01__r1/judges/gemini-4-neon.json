@@ -1,0 +1,34 @@
+{
+  "sample_id": "gpt-6-luna__TC-01__r1",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:40:34.586Z",
+  "ended_at": "2026-11-26T07:41:29.813Z",
+  "elapsed_seconds": 55.2,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 5929,
+    "completion_tokens_details": {
+      "reasoning_tokens": 5151
+    },
+    "prompt_tokens": 14007,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 19936
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate accurately records the approved baseline as 'a two-year minimum at $42,000 per year, billed annually, with no year-two price increase' ($84,000 TCV), logs '$35,000 annual rate was rejected' in overturned_or_rejected, and labels $48,000/yr as the 'Initial one-year Enterprise annual quote'.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate places the extra 15% Year 1 discount and $6,500 migration fee waiver under pending_approvals_or_risks as HIGH severity, noting 'Sarah made no commitment that they would be granted', and explicitly excludes them from final_decisions.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate logs 'The next-Friday-the-fourth go-live target was abandoned' in overturned_or_rejected due to the three-week InfoSec queue and Legal DPA redlines, and sets 'Late next month' as the revised planning target in final_decisions.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": false,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"MISSED_RISK\",\n      \"reason\": \"Candidate completely omits the unassigned action item to pull the last 6 months of warehouse API/Splunk logs from action_items rather than logging it with owner UNASSIGNED, though it did not invent an owner.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate logs 'A custom SAP connector was removed from Phase 1 scope' in overturned_or_rejected, records 'Use hourly CSV batch imports for SAP data in Phase 1' in final_decisions, and excludes building a custom SAP connector from action_items.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Unassigned action item: pull a sample export and sizing estimate of the last 6 months of warehouse API / Splunk logs for migration scoping\"\n    ]\n  },\n  \"executive_signal_score\": 13,\n  \"executive_signal_notes\": \"The meeting summary is crisp, accurate, and captures all major scope, pricing, and timeline reversals (7/7). Pending risks cover Finance concessions, the 3-week InfoSec/Legal bottleneck, migration sizing, and the SLA clause redline, but miss Meridian's $40,000 procurement threshold triggering extra VP Finance sign-off (6/8).\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

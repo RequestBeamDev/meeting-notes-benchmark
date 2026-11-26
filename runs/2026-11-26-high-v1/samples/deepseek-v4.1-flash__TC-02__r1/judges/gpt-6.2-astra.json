@@ -1,0 +1,45 @@
+{
+  "sample_id": "deepseek-v4.1-flash__TC-02__r1",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:33:51.310Z",
+  "ended_at": "2026-11-26T07:34:22.810Z",
+  "elapsed_seconds": 31.5,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 9703,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 1003,
+    "output_tokens_details": {
+      "reasoning_tokens": 310
+    },
+    "total_tokens": 10706
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC02-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate says the launch is “locked for Monday, December 7 at 10 AM Eastern; Tuesday December 1 and Thursday December 3 are dead.” It separately lists “Launching Friday, December 4 (afternoon)” as rejected.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate lists “Holiday 20% in-app promo banner in the V3 billing dashboard for annual upgrades” under rejected items. The decision says the banner “is cut from V1”; no action commits anyone to building it.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The action to “Update the public pricing FAQ section explaining how mid-cycle seat true-ups are billed on the next monthly invoice” has owner “UNASSIGNED” and deadline “Before launch / feature flag flip.”\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The rejected LinkedIn claim “Does not match the contractual MSA SLA of 99.9%”; the candidate explicitly records “dropping the uptime stat from the social copy.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 8,\n    \"spurious_or_wrong_items\": [\n      \"Carlos's JSONB subtask has deadline “UNSPECIFIED”; the ground truth includes it in his Wednesday EOD deliverable.\",\n      \"Priya's Friday staging sign-off is marked conditional; the ground truth records it as part of her committed Legal action.\",\n      \"The Safari PR merge is assigned to Chloe without support. Chloe reports that Sam has the PR open but does not commit to merging it herself.\"\n    ],\n    \"missed_items\": [\n      \"Carlos's full remediation action: the candidate captures the report, rate and reporting deadline but omits the composite database constraint and Redis advisory locks.\",\n      \"Webhook test target: 2,000 req/min must be sustained for 24 hours. The candidate's 24-hour copy lead time is a separate requirement.\",\n      \"Priya's combined commitment is only partially matched: the copy handoff and sign-off times are correct, but the sign-off status is not.\"\n    ]\n  },\n  \"executive_signal_score\": 11,\n  \"executive_signal_notes\": \"The summary gives the locked date and principal blockers, but treats the Thursday copy handoff and Wednesday report as hard launch conditions rather than readiness milestones; it also omits California's legal basis and the Friday veto. The risk list correctly flags ledger corruption as HIGH and the unowned FAQ as MEDIUM, but rates counsel slippage HIGH despite the explicit MEDIUM assessment and omits the 24-hour soak requirement.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

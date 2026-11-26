@@ -1,0 +1,45 @@
+{
+  "sample_id": "claude-fable-5-1__TC-01__r2",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:12:31.103Z",
+  "ended_at": "2026-11-26T08:13:00.853Z",
+  "elapsed_seconds": 29.7,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 12145,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 830,
+    "output_tokens_details": {
+      "reasoning_tokens": 105
+    },
+    "total_tokens": 12975
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The approved baseline is “$42,000 per year on a 2-year minimum commitment ($84,000 total contract value), billed annually, with zero price increase in year two.” The $48,000 quote is labeled “Superseded,” and “Elena's proposed $35,000 annual rate” is listed as rejected.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Both concessions appear under pending risks, and the summary states that “the requested extra 15% Year 1 discount and $6,500 migration fee waiver are unapproved and pending CloudPulse Finance.”\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The summary says “the original go-live target of next Friday the 4th was killed” in substance, explicitly stating “go-live is now realistically late next month pending Legal and InfoSec clearance.” The review term specifies “Mandatory 15 business days; queue at least three weeks.”\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The task to “Pull the last six months of warehouse API / Splunk incident logs” has owner “UNASSIGNED”; Devon is identified as using the export, not pulling it.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The final decision says “Custom SAP ECC connector is dropped from Phase 1; order status will come via hourly CSV batch export from SAP into S3 ingested natively.” The connector is also listed under rejected items, with no build task.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 10,\n    \"spurious_or_wrong_items\": [\n      \"Sarah's Finance submission has deadline “UNSPECIFIED”; the ground truth assigns Wednesday 5 PM Eastern to the submission and draft Order Form. Only Finance's verdict has no fixed deadline.\"\n    ],\n    \"missed_items\": [\n      \"Devon's security packet does not specify the bridge letter as an attachment. Listing its coverage date under certifications does not tell Devon to send it.\",\n      \"Sarah's combined action is only partially captured: the Wednesday 5 PM Eastern deadline is attached to the Order Form but not to submitting the concession request.\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary clearly separates the approved offer from the concessions and replaces the canceled launch date, though “roughly three weeks” understates a minimum. The risks correctly distinguish the high-priority approval and signing blockers from the procurement threshold and possible SLA redline, but “Elena will take it to VP Finance” overstates her conditional willingness.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": "kimi-k3__TC-01__r3",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:18:19.011Z",
+  "ended_at": "2026-11-26T09:18:41.989Z",
+  "elapsed_seconds": 23,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2444,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 19176,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 19176
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1414
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The final decision states \\\"Pricing finalized at $42,000 per year on a 2-year minimum commitment ($84,000 total)\\\", and the key numbers add \\\"0% year-two increase, billed annually\\\". The $35,000 proposal and the \\\"Original 1-year quote of $48,000/year\\\" are both logged under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The 15% Year-1 discount and $6,500 waiver appear only under pending_approvals_or_risks (HIGH), described as \\\"not approved; Sarah must escalate to Finance with no promises\\\". No final decision commits to them.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"\\\"Go-live next Friday (the 4th)\\\" is logged as overturned because \\\"Going live next Friday is completely impossible.\\\" The final decision is \\\"Go-live retargeted to late next month, after Legal and InfoSec clear the three-week review\\\".\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The task \\\"Pull a 50MB sample export plus total GB estimate of the last six months of legacy Splunk warehouse API logs\\\" has owner \\\"UNASSIGNED\\\". No owner was invented.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"\\\"Custom SAP ECC integration (RFC bridge / MuleSoft middleware) in Phase 1\\\" is under overturned_or_rejected, and \\\"use hourly CSV batch imports via S3 instead\\\" is a final decision. No SAP connector build appears in action_items.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 12,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": []\n  },\n  \"executive_signal_score\": 13,\n  \"executive_signal_notes\": \"The summary is concise and accurate on scope, pricing structure, timeline reversal and pending concessions. It overstates two points: that Meridian 'accepted' the $42K offer (Elena only agreed to take it to her VP Finance), and that Finance's verdict comes by Wednesday 5 PM (Sarah said 'once I have it'). Risk coverage is complete and well calibrated: all four ground-truth risks carry matching severities, plus a useful migration-sizing risk.\"\n}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": "claude-fable-5-1__TC-03__r2",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:48:00.512Z",
+  "ended_at": "2026-11-26T08:48:28.534Z",
+  "elapsed_seconds": 28,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 9266,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 970,
+    "output_tokens_details": {
+      "reasoning_tokens": 258
+    },
+    "total_tokens": 10236
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate distinguishes the approved “10% ($1,000) SLA service credit” from the extra 20% ($2,000), which “is NOT approved; requires CloudPulse VP of Finance decision.” It labels the 30% cash refund as requested, not granted.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Tuesday's four-hour outage is attributed to “Regional load-balancer failover failure in us-east-1.” Thursday is separately explained: “Apex production API token hit 12-month auto-expiration at midnight Wednesday; CloudPulse returned HTTP 401 for ~6 hours.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The HIGH churn entry says the CFO is “actively reviewing a NovaFlow bundle ~20% cheaper (~$96,000/yr) ahead of the January 8 renewal of the $120,000 contract.” The candidate also identifies the “mandate to cut SaaS spend by 15% next fiscal year.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The task to “Audit the ~140 order webhook payloads” has owner “UNASSIGNED”; the Black Friday timing is explicitly “suggested by Jordan, not formally confirmed.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate uses “SLA invoice credit,” invents no webhook vendor, and correctly identifies the diarization error: “speaker label at this timestamp is a slip; content is Rachel's.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [\n      \"Jordan's $2,000 escalation action has is_conditional=false rather than the ground-truth true. The prose correctly leaves approval pending.\",\n      \"Routing expiry alerts to #it-ops-alerts is listed as Liam's conditional task. He endorsed that destination and requested the docs, but did not take ownership of configuring it.\"\n    ],\n    \"missed_items\": [\n      \"The conditional status of the discretionary-credit action is not captured in its structured flag; its owner, amount, escalation path and response deadline are captured.\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary clearly separates the two incidents, the approved credit from the pending request, and the executive call from any renewal commitment. Risk coverage is strong, but the unverified webhook backlog is rated HIGH rather than MEDIUM: most payloads replayed, and no dropped order had been confirmed.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

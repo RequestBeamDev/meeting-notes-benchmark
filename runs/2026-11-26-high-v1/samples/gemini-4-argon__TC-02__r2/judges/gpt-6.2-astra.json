@@ -1,0 +1,45 @@
+{
+  "sample_id": "gemini-4-argon__TC-02__r2",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:44:12.880Z",
+  "ended_at": "2026-11-26T08:44:52.644Z",
+  "elapsed_seconds": 39.8,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 10756,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 876,
+    "output_tokens_details": {
+      "reasoning_tokens": 225
+    },
+    "total_tokens": 11632
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC02-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The final decision says “Monday, December 7 at 10:00 AM Eastern.” The rejected list explicitly records “Tuesday, December 1,” “Thursday, December 3,” and “Friday, December 4 (afternoon).”\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The rejected list names the “In-app Holiday 20% Promo Banner inside the Billing V3 dashboard for V1.” Derek’s action is limited to “the marketing landing page and in outbound emails rather than inside the Billing V3 dashboard.”\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The action to “Update the public pricing FAQ section” has owner “UNASSIGNED” and deadline “Before flipping the feature flag.”\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate directs Derek to “Remove the 99.99% billing uptime statistic” and records the contractual value as “99.9% (vs. rejected 99.99% marketing claim).”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 8,\n    \"spurious_or_wrong_items\": [\n      \"Carlos’s consent_metadata subtask has deadline “UNSPECIFIED”; the ground truth includes it in his Wednesday end-of-day action.\",\n      \"Priya’s Friday visual sign-off is marked conditional; the ground truth records it as part of her committed legal action.\"\n    ],\n    \"missed_items\": [\n      \"Carlos’s owned actions cover testing, reporting and metadata, but do not assign him implementation of the composite database constraint and Redis advisory locks. The fix appears only as a decision.\",\n      \"Priya’s copy handoff and sign-off times are correct, but her sign-off commitment is not captured with the ground-truth status.\",\n      \"Derek’s rescheduling action gives Monday, December 7 but omits 10 AM Eastern for the HubSpot blast and TechRadar embargo; that time is recorded only for the launch itself.\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary clearly states the locked launch time, why the earlier dates failed, and what was cut. The risk list correctly rates the webhook defect HIGH and the counsel delay and unowned FAQ MEDIUM, but leaves the projected 72 affected workspaces outside the risk entry and gives a tentative Q1 idea unnecessary prominence.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "sample_id": "gpt-6-astra__TC-04__r3",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:49:37.264Z",
+  "ended_at": "2026-11-26T08:50:22.762Z",
+  "elapsed_seconds": 45.5,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 5535,
+    "completion_tokens_details": {
+      "reasoning_tokens": 4869
+    },
+    "prompt_tokens": 12403,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 17938
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate accurately identifies GeoRate gateway v3.8 overwriting the 500 QPS limit with 200 QPS plus internal synchronous HTTP 429 retries as the root cause, and explicitly rejects Redis memory exhaustion, the 64GB upgrade, and the v2.4.1 rollback in both final_decisions and overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate cleanly separates all versions (v2.4.1 innocent, v2.4.2 abandoned staging tag, v2.4.3 hotfix, v3.8 vendor gateway), QPS values (500 contracted, 200 enforced, 340 peak), error codes (upstream HTTP 429 vs customer-facing HTTP 502), and duration (47 minutes, 14:12-14:59 UTC).\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate places the requested 15% GeoRate invoice credit under pending_approvals_or_risks stating it 'is not approved' and requires account director sign-off, excludes it from final_decisions, and notes 'no credit approval was committed' in the escalation action item.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate assigns every external vendor task to Greg Holloway and every internal task to the exact right owner (Alex Rivera, Nadia Benali, Tessa Brooks), while marking Tessa's customer status update as is_conditional: true pending Greg's restoration confirmation.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 12,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": []\n  },\n  \"executive_signal_score\": 15,\n  \"executive_signal_notes\": \"The meeting_summary is concise, executive-ready, and factually complete across root cause, canceled actions, commitments, and pending items. The pending_approvals_or_risks section accurately captures both ground-truth commercial and operational risks with exact severity calibration while adding well-grounded compliance (SOC2 RCA) and interim resilience/observability risks.\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

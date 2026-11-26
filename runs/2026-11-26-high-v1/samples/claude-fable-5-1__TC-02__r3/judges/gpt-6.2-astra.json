@@ -1,0 +1,45 @@
+{
+  "sample_id": "claude-fable-5-1__TC-02__r3",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:43:24.706Z",
+  "ended_at": "2026-11-26T09:43:53.285Z",
+  "elapsed_seconds": 28.6,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 10307,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 975,
+    "output_tokens_details": {
+      "reasoning_tokens": 276
+    },
+    "total_tokens": 11282
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC02-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The final decision says “Launch Billing V3 and the Self-Serve Usage Portal on Monday, December 7 at 10 AM Eastern.” The rejected list explicitly names “Original launch date of Tuesday, December 1 at 10 AM Eastern,” “Revised launch date of Thursday, December 3,” and “Derek's proposal to launch Friday, December 4 afternoon.”\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The rejected list names “Holiday 20% Promo Banner inside the new billing dashboard for annual upgrades.” The decision records the rejection, not a shipping commitment: “In-app holiday promo banner is cut from V1; holiday offer runs only on the landing page and outbound emails.”\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The task “Update the public pricing FAQ section explaining how mid-cycle seat true-ups are billed on the next monthly invoice, before the feature flag is flipped” has owner “UNASSIGNED.”\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The social-copy decision says “the 99.99% uptime stat is dropped from social copy,” and the rejected claim is described as an “Unverified marketing claim that does not match the MSA SLA of 99.9%.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 8,\n    \"spurious_or_wrong_items\": [\n      \"Carlos’s consent_metadata action lists its deadline as UNSPECIFIED rather than Wednesday end of day on the ground-truth backend action.\",\n      \"Priya’s Friday afternoon staging sign-off is marked conditional; the ground truth records it as a committed Legal action.\"\n    ],\n    \"missed_items\": [\n      \"Carlos’s testing and reporting are captured, but not his responsibility to fix the race using a composite database constraint and Redis advisory locks.\",\n      \"Priya’s wording deadline and sign-off time are captured, but not the committed status of the sign-off.\",\n      \"Derek’s action specifies December 7 for the HubSpot blast and TechRadar embargo but does not specify 10 AM Eastern for either; that time is stated only for the product launch.\"\n    ]\n  },\n  \"executive_signal_score\": 11,\n  \"executive_signal_notes\": \"The summary clearly explains the schedule changes and Friday veto, but its EU/UK framing omits California’s ARL from the legal rationale. The risk list captures the counsel delay and ownerless FAQ, but rates the launch-blocking webhook defect MEDIUM instead of HIGH despite the projected 72 corrupted ledgers, and treats Marketing’s pre-lock request for date certainty as still pending.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

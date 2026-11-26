@@ -1,0 +1,34 @@
+{
+  "sample_id": "gpt-6-sol__TC-01__r3",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:19:11.435Z",
+  "ended_at": "2026-11-26T09:20:03.756Z",
+  "elapsed_seconds": 52.3,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 6000,
+    "completion_tokens_details": {
+      "reasoning_tokens": 5167
+    },
+    "prompt_tokens": 14938,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 20938
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate accurately records '$42,000 per year for a two-year minimum term, billed annually, with no Year 2 price increase' ($84,000 TCV) as the approved offer and logs both '$35,000 annual subscription rate' and 'The earlier $48,000-per-year, one-year quote' under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate explicitly states in pending_approvals_or_risks that 'The requested additional 15% Year 1 discount and full $6,500 migration-fee waiver require CloudPulse Finance approval; neither was granted on the call' and notes in final_decisions that 'additional concessions are not approved.'\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate logs 'The proposed go-live next Friday the fourth' under overturned_or_rejected and states in final_decisions that it 'is no longer feasible; Meridian's revised target is late next month, subject to Legal and InfoSec clearance.'\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate does not invent an owner and explicitly records in pending_approvals_or_risks that 'no owner was confirmed to pull the data,' though it omits the task as an UNASSIGNED entry in action_items.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate logs 'A custom SAP ECC connector in Phase 1' under overturned_or_rejected, records hourly CSV batch imports in final_decisions, and does not include building a custom SAP connector in action_items.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 10,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Unassigned action item to pull 6 months of warehouse API / Splunk logs for migration scoping (logged only as a risk, omitted from action_items)\",\n      \"Superseded initial 1-year quote ($48,000/year; list $60,000/year) omitted from key_numbers_and_terms (and $60,000/year list price not captured)\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The meeting_summary is crisp, concise, and fully accurate across scope, pricing, approvals, and timeline reversals. Risk coverage in pending_approvals_or_risks is thorough and includes subtle operational dependencies, with only minor severity over-calibration on the $40,000 VP Finance threshold (HIGH vs. MEDIUM) and SLA termination redline (MEDIUM vs. LOW).\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

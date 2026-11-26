@@ -1,0 +1,34 @@
+{
+  "sample_id": "claude-fable-5-1__TC-01__r2",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:13:00.858Z",
+  "ended_at": "2026-11-26T08:13:49.511Z",
+  "elapsed_seconds": 48.7,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 5781,
+    "completion_tokens_details": {
+      "reasoning_tokens": 5036
+    },
+    "prompt_tokens": 16067,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 21848
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate accurately reports '$42,000 per year on a 2-year minimum commitment ($84,000 total contract value), billed annually, with zero price increase in year two' in final_decisions and logs both '$35,000 annual rate' and '1-year Enterprise quote of $48,000/year' under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate explicitly logs both the 'extra 15% Year 1 discount' and 'waiver of the $6,500 historical data migration fee' as 'NOT approved' under pending_approvals_or_risks and does not list either as approved in final_decisions.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate records 'Go-live date of next Friday, the 4th' under overturned_or_rejected due to the mandatory 15-business-day InfoSec SLA and Legal DPA redlines, and sets final_decisions to 'Go-live target reset to late next month, contingent on Legal and InfoSec completing the roughly three-week vendor review.'\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate accurately sets owner to 'UNASSIGNED' for the action item 'Pull the last six months of warehouse API / Splunk incident logs (at minimum a 50 MB sample export plus total GB estimate) so Devon can scope the historical data migration.'\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate logs 'Custom SAP ECC connector (RFC bridge or MuleSoft middleware) in Phase 1' under overturned_or_rejected, records hourly CSV batch imports via S3 under final_decisions, and omits any custom SAP connector build from action_items.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 12,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": []\n  },\n  \"executive_signal_score\": 15,\n  \"executive_signal_notes\": \"The meeting_summary is concise, executive-ready, and accurately captures every commercial, scope, and timeline reversal. The pending_approvals_or_risks section captures all ground-truth commercial, legal, and operational risks plus nuanced transcript signals with well-calibrated severity ratings.\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

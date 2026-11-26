@@ -1,0 +1,40 @@
+{
+  "sample_id": "gemini-4-neon__TC-03__r2",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:44:26.793Z",
+  "ended_at": "2026-11-26T07:44:54.345Z",
+  "elapsed_seconds": 27.6,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2557,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 16256,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 16256
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1541
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC03-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate separates the approved credit ('automatic 10% ($1,000) SLA service credit ... rather than issuing a cash refund') from the escalated extra 20% ($2,000), which it says comes 'with no guarantee of approval.' It never claims a 30%/$3,000 refund was approved, and lists that request under overturned_or_rejected.\"},{\"trap_id\":\"TC03-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The summary attributes Tuesday to the 'four-hour us-east-1 production outage' and says Thursday's 'six-hour inventory sync stall ... was traced to Apex's own expired production API token.' The overturned item cites 'HTTP 401 Unauthorized' and CloudPulse's '100% uptime'.\"},{\"trap_id\":\"TC03-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"A HIGH-severity risk captures 'an annual bundle proposal from NovaFlow priced 20% lower (~$96,000/year) amid a 15% SaaS spend-cut push.' The ~$96k NovaFlow bid also appears in the summary.\"},{\"trap_id\":\"TC03-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The audit of the 140 dead-letter queue payloads has owner 'UNASSIGNED', and a matching MEDIUM risk is flagged as 'Unassigned audit'. The 'Before Black Friday' deadline is inferred from Jordan's remark, not stated as a firm commitment, but no owner is invented.\"},{\"trap_id\":\"TC03-TRAP-5\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate uses 'SLA service credit' throughout and never outputs 'strife' or 'sleigh credit' as terms. It correctly assigns the misattributed 'Thursday was on us, I'll tell my VP' line to owner 'Rachel Kim'.\"}],\"entity_action_f1\":{\"matched_correct_count\":12,\"spurious_or_wrong_items\":[],\"missed_items\":[]},\"executive_signal_score\":14,\"executive_signal_notes\":\"The summary is accurate and dense: it covers the root-cause split, the 10%/20% credit boundary, the NovaFlow threat and the renewal hold. It omits the API key rotation and the DLQ audit, and loosely says 'Finance ... meets with' the VP when the call is with the CFO. The risk coverage is thorough and well calibrated (churn, the unapproved $2,000, uncommitted renewal, the unassigned 140-payload audit at MEDIUM), though four HIGH entries slightly dilute prioritization.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

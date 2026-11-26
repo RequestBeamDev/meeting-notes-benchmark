@@ -1,0 +1,45 @@
+{
+  "sample_id": "claude-fable-5-1__TC-01__r3",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:39:18.936Z",
+  "ended_at": "2026-11-26T09:39:46.624Z",
+  "elapsed_seconds": 27.7,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 12791,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 1022,
+    "output_tokens_details": {
+      "reasoning_tokens": 359
+    },
+    "total_tokens": 13813
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The approved offer is explicitly “$42,000 per year on a 2-year minimum commitment ($84,000 TCV), 0% price increase in year two.” The candidate labels the $48,000 quote “superseded” and says “Meridian's $35,000 ask was rejected as below floor.”\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Both concessions are listed as high-severity pending approvals, consistent with the summary: “an extra 15% Year 1 discount and a $6,500 migration fee waiver remain unapproved and pending CloudPulse Finance.”\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate records the reversal explicitly: “Go-live target reset from next Friday the fourth to late next month, after the three-week Legal/InfoSec review clears.” It also specifies “Mandatory 15 business days (~3 weeks minimum).”\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The task “Pull the last six months of warehouse API logs from legacy Splunk” has owner “UNASSIGNED.” Marcus's separate task to “Identify an available regional admin” does not make him the owner of the export.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate lists the custom connector under rejected items and states “Custom SAP ECC connector is dropped from Phase 1; order status will come via hourly CSV batch export to S3 ingested natively at no extra charge.” No action item commits to building it.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Devon's security packet is missing one explicit deliverable: the latest SOC2 bridge letter. The candidate notes its validity through December 31 but does not say Devon must include it in the email due tomorrow at noon Eastern.\"\n    ]\n  },\n  \"executive_signal_score\": 15,\n  \"executive_signal_notes\": \"The summary distinguishes the vendor-approved two-year offer from the unapproved concessions and makes clear why the launch moved. The risks correctly distinguish the hard InfoSec/Legal gate and pending concessions from the additional VP Finance sign-off above $40,000 and the lower-severity SLA redline.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

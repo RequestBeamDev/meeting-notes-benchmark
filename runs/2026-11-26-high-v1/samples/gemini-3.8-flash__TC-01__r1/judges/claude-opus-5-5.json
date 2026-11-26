@@ -1,0 +1,40 @@
+{
+  "sample_id": "gemini-3.8-flash__TC-01__r1",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T06:54:00.844Z",
+  "ended_at": "2026-11-26T06:54:23.418Z",
+  "elapsed_seconds": 22.6,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2424,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 18708,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 18708
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1291
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Final decision reads 'Baseline commercial subscription approved at $42,000 per year on a 2-year minimum commitment ($84,000 TCV) billed annually with a 0% Year 2 uplift cap'. Both '$35,000 annual contract rate' and 'Initial 1-year Enterprise annual quote of $48,000 per year' appear under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Both concessions are listed only under pending_approvals_or_risks as 'Unapproved concession request... requiring CloudPulse Finance approval', and the summary says they 'remain pending CloudPulse Finance approval'. Neither appears in final_decisions.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"'Target go-live date of next Friday the 4th' is logged under overturned_or_rejected. The final decision says 'Target production go-live rescheduled to late next month following completion of Meridian's mandatory three-week InfoSec and Legal review.'\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The log-pull task 'Pull the last six months of warehouse API logs from Splunk...' has owner 'UNASSIGNED' and deadline 'UNSPECIFIED'. No owner was invented.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"'Custom direct SAP ECC integration connector for Phase 1' is under overturned_or_rejected, and 'utilize out-of-the-box automated hourly CSV batch imports into S3' is a final decision. No SAP connector work appears in action_items.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Key number 'Initial 1-Year Quote (Superseded) $48,000/year' is missing from key_numbers_and_terms. Only list price $60k is captured there; the $48k quote appears only in overturned_or_rejected.\"\n    ]\n  },\n  \"executive_signal_score\": 12,\n  \"executive_signal_notes\": \"The summary is concise and accurate on scope, the SAP drop, the $42k 2-year baseline with pending concessions, and the timeline slip. It omits the superseded $48k/$35k figures and the unassigned log-sizing gap. Risk coverage includes all four GT risks, but the unapproved 15% discount and $6,500 waiver are rated MEDIUM instead of HIGH, and the $40k VP Finance threshold risk is not explicitly tied to the $42k price exceeding it.\"\n}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

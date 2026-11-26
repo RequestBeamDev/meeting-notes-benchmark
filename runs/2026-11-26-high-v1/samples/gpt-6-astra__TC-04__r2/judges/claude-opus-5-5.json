@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6-astra__TC-04__r2",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:07:28.888Z",
+  "ended_at": "2026-11-26T08:07:51.370Z",
+  "elapsed_seconds": 22.5,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2238,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 16299,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 16299
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1270
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC04-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate names the trigger as \\\"GeoRate's v3.8 migration overwriting the custom 500 QPS limit with a 200 QPS default\\\" and the amplifier as \\\"synchronous HTTP 429 retries\\\". It explicitly cancels both the Redis fix and the rollback: \\\"cancel the 64GB upgrade and do not roll back the release\\\", and lists Redis exhaustion, the 64GB upgrade and the v2.4.1 rollback under overturned_or_rejected.\"},{\"trap_id\":\"TC04-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Versions are kept separate: the hotfix is \\\"v2.4.3\\\", v2.4.2 is rejected as \\\"an abandoned staging tag\\\", and the gateway is \\\"Gateway v3.8\\\". The numbers are kept apart: 500 QPS contracted, 200 QPS enforced, \\\"Approximately 340 QPS peak\\\". The errors keep their roles: upstream 429s amplified into \\\"customer-facing 502s\\\".\"},{\"trap_id\":\"TC04-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The 15% credit appears under pending_approvals_or_risks as requiring \\\"account-director approval; Greg committed only to escalation and an answer\\\". The action item says \\\"no credit approval was committed\\\". It does not appear in final_decisions.\"},{\"trap_id\":\"TC04-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Owners match the transcript: Greg owns the 500 QPS restore by 18:00 UTC and the RCA PDF by Wednesday 17:00 UTC, Alex owns v2.4.3, and Nadia owns the Datadog alert. Tessa's status update is is_conditional:true, to happen \\\"after Greg confirms the 500 QPS limit is restored\\\".\"}],\"entity_action_f1\":{\"matched_correct_count\":12,\"spurious_or_wrong_items\":[],\"missed_items\":[]},\"executive_signal_score\":14,\"executive_signal_notes\":\"The summary is concise and accurate: it covers the 47-minute window, the 18% impact, the vendor trigger plus internal amplification, the ruled-out Redis/v2.4.1 theory, and the conditional closure and unapproved credit. The risks cover the credit, the unconfirmed restore, retry exposure, observability gaps and the SOC2 RCA dependency. Two minor gaps: the observability item is arguably over-rated at HIGH, and the risks never mention exposure during Friday's holiday promo.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

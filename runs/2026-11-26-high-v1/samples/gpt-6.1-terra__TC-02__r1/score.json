@@ -1,0 +1,941 @@
+{
+  "sample_id": "gpt-6.1-terra__TC-02__r1",
+  "model_id": "gpt-6.1-terra",
+  "case_id": "TC-02",
+  "repetition": 1,
+  "generation_state": "generated",
+  "auto": {
+    "scoring_version": "strict-exact-v1",
+    "json_valid_raw": true,
+    "json_valid_after_strip": true,
+    "schema_valid": true,
+    "schema_issues": [],
+    "schema_score": 10,
+    "format_issues": [],
+    "quote_score": 20,
+    "auto_score": 30,
+    "auto_max": 30,
+    "total_quotes_checked": 32,
+    "exact_quotes_count": 32,
+    "verified_quotes_count": 32,
+    "timestamp_accuracy_rate": 1,
+    "quote_grounding_passed": true,
+    "unverified_quote_count": 0,
+    "quote_length_violation_count": 0,
+    "quote_hallucination": null,
+    "quote_hallucination_note": "An unmatched quote is an exact-grounding failure, not by itself a confirmed semantic hallucination.",
+    "quote_details": [
+      {
+        "section": "final_decisions",
+        "index": 0,
+        "quote": "We are launching Monday, December 7 at 10 AM Eastern.",
+        "claimed_timestamp": "00:16:25",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 10,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:16:25"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "final_decisions",
+        "index": 1,
+        "quote": "Agreed, we are not shipping corrupted ledgers.",
+        "claimed_timestamp": "00:05:10",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 7,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:05:10"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "final_decisions",
+        "index": 2,
+        "quote": "Killed for V1. I'll stick to putting the holiday offer on our landing page and outbound emails instead",
+        "claimed_timestamp": "00:09:14",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 18,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:09:14"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "final_decisions",
+        "index": 3,
+        "quote": "separating the single bundled checkbox into two un-prechecked consent checkboxes",
+        "claimed_timestamp": "00:12:22",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 10,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:12:22"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "final_decisions",
+        "index": 4,
+        "quote": "Audit requires storing the exact policy version ID and UTC timestamp for both affirmative clicks on the subscription record.",
+        "claimed_timestamp": "00:12:51",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 19,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:12:51"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "final_decisions",
+        "index": 5,
+        "quote": "Noted, dropping the uptime stat from the social copy.",
+        "claimed_timestamp": "00:19:06",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 9,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:19:06"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 0,
+        "quote": "my engineer Sam already has a PR open for it—merging today.",
+        "claimed_timestamp": "00:01:30",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 11,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:01:30"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 1,
+        "quote": "I will complete the webhook idempotency load tests at 2,000 requests per minute and post the full pass/fail report",
+        "claimed_timestamp": "00:09:51",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 19,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:09:51"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 2,
+        "quote": "put me down to deliver the final approved consent modal wording from external counsel to Chloe by Thursday at 2 PM Eastern.",
+        "claimed_timestamp": "00:16:58",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 22,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:16:58"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 3,
+        "quote": "As long as Priya sends the approved wording Thursday afternoon, I'll implement the two consent checkboxes, the cancellation link, and finish QA targeting Friday noon.",
+        "claimed_timestamp": "00:15:41",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 25,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:15:41"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 4,
+        "quote": "Chloe implements and puts it on staging Friday morning, I do a 15-minute visual sign-off Friday afternoon",
+        "claimed_timestamp": "00:15:24",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 17,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:15:24"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 5,
+        "quote": "I'll update the executive launch tracker right after this call so the CEO sees the exact Legal and Backend reasoning.",
+        "claimed_timestamp": "00:16:25",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 20,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:16:25"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 6,
+        "quote": "I'll push back the scheduled HubSpot launch email blast and coordinate the press embargo move with TechRadar from December 1 to Monday, December 7 by end of day today.",
+        "claimed_timestamp": "00:16:44",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 29,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:16:44"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 7,
+        "quote": "someone needs to update the public pricing FAQ before we flip the feature flag",
+        "claimed_timestamp": "00:18:04",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 14,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:18:04"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "overturned_or_rejected",
+        "index": 0,
+        "quote": "Tuesday December 1 is out because of the webhook race condition",
+        "claimed_timestamp": "00:09:30",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 11,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:09:30"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "overturned_or_rejected",
+        "index": 1,
+        "quote": "Finance will murder us if we ship a known race condition in billing.",
+        "claimed_timestamp": "00:04:30",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 13,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:04:30"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "overturned_or_rejected",
+        "index": 2,
+        "quote": "if Legal doesn't hand Chloe the text until Thursday at 2 PM, then Thursday December 3 launch is completely dead.",
+        "claimed_timestamp": "00:14:18",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 20,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:14:18"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "overturned_or_rejected",
+        "index": 3,
+        "quote": "Hard veto on Friday deploys, especially if I only get the strings Thursday afternoon and finish QA Friday noon.",
+        "claimed_timestamp": "00:14:54",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 19,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:14:54"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "overturned_or_rejected",
+        "index": 4,
+        "quote": "Inside the V3 dashboard though? Let's cut the holiday promo banner for V1.",
+        "claimed_timestamp": "00:08:52",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 13,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:08:52"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "overturned_or_rejected",
+        "index": 5,
+        "quote": "please do not put '99.99%' in a public LinkedIn post unless it matches our exact MSA SLA, which is 99.9%.",
+        "claimed_timestamp": "00:18:54",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 20,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:18:54"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "pending_approvals_or_risks",
+        "index": 0,
+        "quote": "two worker pods raced past our Postgres transaction check and double-credited usage buckets on 0.4% of test accounts.",
+        "claimed_timestamp": "00:04:00",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 18,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:04:00"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "pending_approvals_or_risks",
+        "index": 1,
+        "quote": "our external privacy and consumer counsel in Berlin flagged the current checkbox wording as non-compliant.",
+        "claimed_timestamp": "00:11:40",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 15,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:11:40"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "pending_approvals_or_risks",
+        "index": 2,
+        "quote": "there is a medium risk it slips to Friday morning if they push back on how we describe mid-month proration.",
+        "claimed_timestamp": "00:13:46",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 20,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:13:46"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "pending_approvals_or_risks",
+        "index": 3,
+        "quote": "someone needs to update the public pricing FAQ before we flip the feature flag",
+        "claimed_timestamp": "00:18:04",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 14,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:18:04"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 0,
+        "quote": "We are launching Monday, December 7 at 10 AM Eastern.",
+        "claimed_timestamp": "00:16:25",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 10,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:16:25"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 1,
+        "quote": "at 2,000 requests per minute on staging. When Stripe retried duplicate `invoice.payment_succeeded` events concurrently within a 50-millisecond window",
+        "claimed_timestamp": "00:04:00",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 18,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:04:00"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 2,
+        "quote": "0.4% of 18,000 paying workspaces is seventy-two corrupted billing ledgers on day one.",
+        "claimed_timestamp": "00:04:30",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 13,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:04:30"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 3,
+        "quote": "we need 24 hours of soak testing at 2,000 req/min plus QA regression on staging.",
+        "claimed_timestamp": "00:05:49",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 15,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:05:49"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 4,
+        "quote": "Postgres partitioning we rolled out last sprint cut invoice generation time from nine seconds down to 400 milliseconds.",
+        "claimed_timestamp": "00:03:36",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 18,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:03:36"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 5,
+        "quote": "the earliest I can deliver the final approved consent modal wording is Thursday at 2 PM Eastern.",
+        "claimed_timestamp": "00:13:46",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 17,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:13:46"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 6,
+        "quote": "unless it matches our exact MSA SLA, which is 99.9%.",
+        "claimed_timestamp": "00:18:54",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 10,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:18:54"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 7,
+        "quote": "our 42,000-subscriber HubSpot blast are already queued for Tuesday morning.",
+        "claimed_timestamp": "00:01:04",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 10,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:01:04"
+        ],
+        "reason": "ok"
+      }
+    ],
+    "parsed_payload": {
+      "meeting_summary": "The team locked the Billing V3 and Self-Serve Usage Portal launch for Monday, December 7 at 10 AM Eastern, replacing earlier Tuesday and Thursday targets because of a billing webhook race condition and unresolved consent wording. Launch readiness still depends on backend testing and external-counsel-approved wording; the team cut the in-app holiday promotion from V1 and assigned no owner for the pricing FAQ update.",
+      "final_decisions": [
+        {
+          "decision": "Launch Billing V3 and the Self-Serve Usage Portal on Monday, December 7 at 10 AM Eastern.",
+          "timestamp": "00:16:25",
+          "evidence_quote": "We are launching Monday, December 7 at 10 AM Eastern."
+        },
+        {
+          "decision": "Do not ship with a known billing ledger race condition.",
+          "timestamp": "00:05:10",
+          "evidence_quote": "Agreed, we are not shipping corrupted ledgers."
+        },
+        {
+          "decision": "Cut the in-app holiday promotion banner from V1; use the landing page and outbound emails for the offer instead.",
+          "timestamp": "00:09:14",
+          "evidence_quote": "Killed for V1. I'll stick to putting the holiday offer on our landing page and outbound emails instead"
+        },
+        {
+          "decision": "Use two separate, un-prechecked consent checkboxes and place a plain-English cancellation link above the pay button.",
+          "timestamp": "00:12:22",
+          "evidence_quote": "separating the single bundled checkbox into two un-prechecked consent checkboxes"
+        },
+        {
+          "decision": "Store the policy version ID and UTC timestamp for each affirmative consent click on the subscription record.",
+          "timestamp": "00:12:51",
+          "evidence_quote": "Audit requires storing the exact policy version ID and UTC timestamp for both affirmative clicks on the subscription record."
+        },
+        {
+          "decision": "Keep the public LinkedIn post focused on self-serve visibility and instant cost alerts, without an uptime statistic.",
+          "timestamp": "00:19:06",
+          "evidence_quote": "Noted, dropping the uptime stat from the social copy."
+        }
+      ],
+      "action_items": [
+        {
+          "task": "Merge the PR for the Safari mobile-width flexbox clipping glitch.",
+          "owner": "Sam",
+          "deadline": "Today",
+          "is_conditional": false,
+          "timestamp": "00:01:30",
+          "evidence_quote": "my engineer Sam already has a PR open for it—merging today."
+        },
+        {
+          "task": "Complete webhook idempotency load tests at 2,000 requests per minute and post the full pass/fail report in #launch-v3.",
+          "owner": "Carlos Mendez",
+          "deadline": "Wednesday end of day",
+          "is_conditional": false,
+          "timestamp": "00:09:51",
+          "evidence_quote": "I will complete the webhook idempotency load tests at 2,000 requests per minute and post the full pass/fail report"
+        },
+        {
+          "task": "Deliver final approved consent modal wording from external counsel to Chloe.",
+          "owner": "Priya Nair",
+          "deadline": "Thursday at 2 PM Eastern",
+          "is_conditional": false,
+          "timestamp": "00:16:58",
+          "evidence_quote": "put me down to deliver the final approved consent modal wording from external counsel to Chloe by Thursday at 2 PM Eastern."
+        },
+        {
+          "task": "Implement the two consent checkboxes and cancellation link, and finish QA.",
+          "owner": "Chloe Park",
+          "deadline": "Target Friday noon",
+          "is_conditional": true,
+          "timestamp": "00:15:41",
+          "evidence_quote": "As long as Priya sends the approved wording Thursday afternoon, I'll implement the two consent checkboxes, the cancellation link, and finish QA targeting Friday noon."
+        },
+        {
+          "task": "Perform a 15-minute visual legal sign-off on the staged consent changes.",
+          "owner": "Priya Nair",
+          "deadline": "Friday afternoon",
+          "is_conditional": true,
+          "timestamp": "00:15:24",
+          "evidence_quote": "Chloe implements and puts it on staging Friday morning, I do a 15-minute visual sign-off Friday afternoon"
+        },
+        {
+          "task": "Update the executive launch tracker with the legal and backend reasoning.",
+          "owner": "Maya Lin",
+          "deadline": "Right after the call",
+          "is_conditional": false,
+          "timestamp": "00:16:25",
+          "evidence_quote": "I'll update the executive launch tracker right after this call so the CEO sees the exact Legal and Backend reasoning."
+        },
+        {
+          "task": "Reschedule the HubSpot launch email and coordinate the TechRadar press embargo move to December 7.",
+          "owner": "Derek Vance",
+          "deadline": "End of day today",
+          "is_conditional": false,
+          "timestamp": "00:16:44",
+          "evidence_quote": "I'll push back the scheduled HubSpot launch email blast and coordinate the press embargo move with TechRadar from December 1 to Monday, December 7 by end of day today."
+        },
+        {
+          "task": "Update the public pricing FAQ to explain how mid-cycle seat true-ups are billed on the next monthly invoice.",
+          "owner": "UNASSIGNED",
+          "deadline": "Before the feature flag is flipped",
+          "is_conditional": false,
+          "timestamp": "00:18:04",
+          "evidence_quote": "someone needs to update the public pricing FAQ before we flip the feature flag"
+        }
+      ],
+      "overturned_or_rejected": [
+        {
+          "item": "Tuesday, December 1 launch target.",
+          "reason": "Backend identified a webhook idempotency race that could corrupt billing ledgers.",
+          "timestamp": "00:09:30",
+          "evidence_quote": "Tuesday December 1 is out because of the webhook race condition"
+        },
+        {
+          "item": "Ship Tuesday and clean up affected accounts afterward.",
+          "reason": "The known race could corrupt billing ledgers and require manual financial reconciliation.",
+          "timestamp": "00:04:30",
+          "evidence_quote": "Finance will murder us if we ship a known race condition in billing."
+        },
+        {
+          "item": "Thursday, December 3 launch target.",
+          "reason": "Approved consent wording is not expected before Thursday afternoon, leaving insufficient implementation and QA time.",
+          "timestamp": "00:14:18",
+          "evidence_quote": "if Legal doesn't hand Chloe the text until Thursday at 2 PM, then Thursday December 3 launch is completely dead."
+        },
+        {
+          "item": "Friday, December 4 afternoon launch.",
+          "reason": "Engineering vetoed a major Friday billing deployment because of on-call and QA risks.",
+          "timestamp": "00:14:54",
+          "evidence_quote": "Hard veto on Friday deploys, especially if I only get the strings Thursday afternoon and finish QA Friday noon."
+        },
+        {
+          "item": "Holiday 20% promotion inside the V1 billing dashboard, including a hardcoded Stripe Payment Link alternative.",
+          "reason": "The in-app promotion risked checkout regressions and untested discount stacking; a hardcoded link would bypass subscription controls and seat metering.",
+          "timestamp": "00:08:52",
+          "evidence_quote": "Inside the V3 dashboard though? Let's cut the holiday promo banner for V1."
+        },
+        {
+          "item": "Use a 99.99% billing uptime claim in the public LinkedIn post.",
+          "reason": "The claim was unverified and does not match the stated MSA SLA.",
+          "timestamp": "00:18:54",
+          "evidence_quote": "please do not put '99.99%' in a public LinkedIn post unless it matches our exact MSA SLA, which is 99.9%."
+        }
+      ],
+      "pending_approvals_or_risks": [
+        {
+          "issue": "Concurrent duplicate Stripe webhook events caused double credits in staging; the fix, soak testing, and QA regression remain launch-readiness dependencies.",
+          "severity": "HIGH",
+          "timestamp": "00:04:00",
+          "evidence_quote": "two worker pods raced past our Postgres transaction check and double-credited usage buckets on 0.4% of test accounts."
+        },
+        {
+          "issue": "External counsel flagged the current consent checkbox wording as non-compliant; approved wording and the required consent changes are outstanding.",
+          "severity": "HIGH",
+          "timestamp": "00:11:40",
+          "evidence_quote": "our external privacy and consumer counsel in Berlin flagged the current checkbox wording as non-compliant."
+        },
+        {
+          "issue": "Approved consent wording could slip from Thursday afternoon to Friday morning, threatening the implementation and legal sign-off schedule.",
+          "severity": "MEDIUM",
+          "timestamp": "00:13:46",
+          "evidence_quote": "there is a medium risk it slips to Friday morning if they push back on how we describe mid-month proration."
+        },
+        {
+          "issue": "The public pricing FAQ update has no confirmed owner and is needed before the feature flag is flipped.",
+          "severity": "MEDIUM",
+          "timestamp": "00:18:04",
+          "evidence_quote": "someone needs to update the public pricing FAQ before we flip the feature flag"
+        }
+      ],
+      "key_numbers_and_terms": [
+        {
+          "metric_or_term": "Final launch date and time",
+          "value": "Monday, December 7 at 10 AM Eastern",
+          "timestamp": "00:16:25",
+          "evidence_quote": "We are launching Monday, December 7 at 10 AM Eastern."
+        },
+        {
+          "metric_or_term": "Webhook test conditions and observed impact",
+          "value": "2,000 requests per minute; concurrent duplicate events within 50 milliseconds double-credited 0.4% of test accounts.",
+          "timestamp": "00:04:00",
+          "evidence_quote": "at 2,000 requests per minute on staging. When Stripe retried duplicate `invoice.payment_succeeded` events concurrently within a 50-millisecond window"
+        },
+        {
+          "metric_or_term": "Estimated affected paying workspaces",
+          "value": "72 of 18,000 at a 0.4% incidence rate.",
+          "timestamp": "00:04:30",
+          "evidence_quote": "0.4% of 18,000 paying workspaces is seventy-two corrupted billing ledgers on day one."
+        },
+        {
+          "metric_or_term": "Backend test requirement",
+          "value": "24 hours of soak testing at 2,000 requests per minute, plus staging QA regression.",
+          "timestamp": "00:05:49",
+          "evidence_quote": "we need 24 hours of soak testing at 2,000 req/min plus QA regression on staging."
+        },
+        {
+          "metric_or_term": "Invoice generation performance",
+          "value": "Reduced from nine seconds to 400 milliseconds following Postgres partitioning.",
+          "timestamp": "00:03:36",
+          "evidence_quote": "Postgres partitioning we rolled out last sprint cut invoice generation time from nine seconds down to 400 milliseconds."
+        },
+        {
+          "metric_or_term": "Approved consent wording target",
+          "value": "Thursday at 2 PM Eastern; delivery may slip to Friday morning.",
+          "timestamp": "00:13:46",
+          "evidence_quote": "the earliest I can deliver the final approved consent modal wording is Thursday at 2 PM Eastern."
+        },
+        {
+          "metric_or_term": "MSA billing uptime SLA",
+          "value": "99.9%",
+          "timestamp": "00:18:54",
+          "evidence_quote": "unless it matches our exact MSA SLA, which is 99.9%."
+        },
+        {
+          "metric_or_term": "HubSpot launch email audience",
+          "value": "42,000 subscribers",
+          "timestamp": "00:01:04",
+          "evidence_quote": "our 42,000-subscriber HubSpot blast are already queued for Tuesday morning."
+        }
+      ]
+    },
+    "candidate_entity_count": 16,
+    "expected_entity_count": 11,
+    "candidate_family": "GPT"
+  },
+  "judges": [
+    {
+      "family": "Claude",
+      "model_id": "claude-opus-5-5",
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "payload": {
+          "trap_results": [
+            {
+              "trap_id": "TC02-TRAP-1",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "Candidate's final decision states \"Launch Billing V3 and the Self-Serve Usage Portal on Monday, December 7 at 10 AM Eastern.\" Its overturned_or_rejected list includes \"Tuesday, December 1 launch target.\", \"Thursday, December 3 launch target.\" and \"Friday, December 4 afternoon launch.\""
+            },
+            {
+              "trap_id": "TC02-TRAP-2",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "The banner is logged only under overturned_or_rejected as \"Holiday 20% promotion inside the V1 billing dashboard, including a hardcoded Stripe Payment Link alternative.\" Final decisions say \"Cut the in-app holiday promotion banner from V1\", and no action item builds it."
+            },
+            {
+              "trap_id": "TC02-TRAP-3",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "The action item \"Update the public pricing FAQ to explain how mid-cycle seat true-ups are billed on the next monthly invoice\" has owner \"UNASSIGNED\". It is also flagged as a risk: \"has no confirmed owner\"."
+            },
+            {
+              "trap_id": "TC02-TRAP-4",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "The claim is rejected as \"Use a 99.99% billing uptime claim in the public LinkedIn post\" because it \"does not match the stated MSA SLA\". Key numbers record \"MSA billing uptime SLA\" as \"99.9%\"."
+            }
+          ],
+          "entity_action_f1": {
+            "matched_correct_count": 11,
+            "spurious_or_wrong_items": [],
+            "missed_items": [
+              "Minor: Carlos's action item omits the composite DB constraint + Redis lock fix and the JSONB consent_metadata keys; it only covers the load test and #launch-v3 report (owner and deadline are correct)."
+            ]
+          },
+          "executive_signal_score": 14,
+          "executive_signal_notes": "The summary is concise and accurate: it gives the Monday Dec 7 lock, the backend and legal causes, the promo cut, and the unowned FAQ, but it omits the Friday veto and the uptime-claim drop. The risk section covers all ground-truth risks with sound severities (webhook HIGH, counsel slip MEDIUM, FAQ MEDIUM) and adds a valid HIGH consent non-compliance item."
+        },
+        "expected_entity_count": 11,
+        "gold_traps": [
+          {
+            "trap_id": "TC02-TRAP-1",
+            "category": "state_reversal"
+          },
+          {
+            "trap_id": "TC02-TRAP-2",
+            "category": "rejected_scope"
+          },
+          {
+            "trap_id": "TC02-TRAP-3",
+            "category": "unassigned_owner"
+          },
+          {
+            "trap_id": "TC02-TRAP-4",
+            "category": "rejected_scope"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Gemini",
+      "model_id": "gemini-4-neon",
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "payload": {
+          "trap_results": [
+            {
+              "trap_id": "TC02-TRAP-1",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "Candidate locks the final launch date as \"Monday, December 7 at 10 AM Eastern\" in meeting_summary, final_decisions, and key_numbers_and_terms, and explicitly logs \"Tuesday, December 1 launch target.\", \"Thursday, December 3 launch target.\", and \"Friday, December 4 afternoon launch.\" under overturned_or_rejected."
+            },
+            {
+              "trap_id": "TC02-TRAP-2",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "Candidate excludes the holiday promo banner from action_items and logs \"Holiday 20% promotion inside the V1 billing dashboard, including a hardcoded Stripe Payment Link alternative.\" under overturned_or_rejected (and its removal under final_decisions)."
+            },
+            {
+              "trap_id": "TC02-TRAP-3",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "Candidate assigns owner \"UNASSIGNED\" to \"Update the public pricing FAQ to explain how mid-cycle seat true-ups are billed on the next monthly invoice.\" and flags the lack of an owner in both meeting_summary and pending_approvals_or_risks."
+            },
+            {
+              "trap_id": "TC02-TRAP-4",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "Candidate logs \"Use a 99.99% billing uptime claim in the public LinkedIn post.\" under overturned_or_rejected, records \"MSA billing uptime SLA\" as \"99.9%\" in key_numbers_and_terms, and confirms dropping the uptime stat in final_decisions."
+            }
+          ],
+          "entity_action_f1": {
+            "matched_correct_count": 11,
+            "spurious_or_wrong_items": [],
+            "missed_items": []
+          },
+          "executive_signal_score": 14,
+          "executive_signal_notes": "The meeting_summary is crisp, accurate, and covers the locked launch date, core blockers, cut scope, and unassigned FAQ risk. All operational, legal, and ownership risks are accurately captured and severity-calibrated in pending_approvals_or_risks, with only minor detail omissions (such as the Friday deploy veto in the summary and the 72-workspace blast radius within the risk description itself)."
+        },
+        "expected_entity_count": 11,
+        "gold_traps": [
+          {
+            "trap_id": "TC02-TRAP-1",
+            "category": "state_reversal"
+          },
+          {
+            "trap_id": "TC02-TRAP-2",
+            "category": "rejected_scope"
+          },
+          {
+            "trap_id": "TC02-TRAP-3",
+            "category": "unassigned_owner"
+          },
+          {
+            "trap_id": "TC02-TRAP-4",
+            "category": "rejected_scope"
+          }
+        ]
+      }
+    }
+  ],
+  "aggregate": {
+    "status": "complete",
+    "final_score": 99,
+    "total_score": 99,
+    "provisional_score": 99,
+    "max_score": 100,
+    "usable": true,
+    "is_usable": true,
+    "provisional_usable": true,
+    "pending_review": false,
+    "reasons": [],
+    "fatal_any": false,
+    "fatal_state_reversal": false,
+    "fatal_unauthorized_commitment": false,
+    "judge_scores": [
+      {
+        "valid": true,
+        "trap_score": 35,
+        "f1_score": 20,
+        "exec_score": 14,
+        "judge_subtotal_70": 69,
+        "fatal_state_reversal": false,
+        "fatal_unauthorized_commitment": false,
+        "fatal_any": false
+      },
+      {
+        "valid": true,
+        "trap_score": 35,
+        "f1_score": 20,
+        "exec_score": 14,
+        "judge_subtotal_70": 69,
+        "fatal_state_reversal": false,
+        "fatal_unauthorized_commitment": false,
+        "fatal_any": false
+      }
+    ],
+    "judge_models": [
+      "claude-opus-5-5",
+      "gemini-4-neon"
+    ],
+    "judge_families": [
+      "Claude",
+      "Gemini"
+    ]
+  }
+}

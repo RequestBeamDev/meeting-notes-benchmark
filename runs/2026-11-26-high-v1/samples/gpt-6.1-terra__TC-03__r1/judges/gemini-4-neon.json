@@ -1,0 +1,34 @@
+{
+  "sample_id": "gpt-6.1-terra__TC-03__r1",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T06:50:34.173Z",
+  "ended_at": "2026-11-26T06:51:24.200Z",
+  "elapsed_seconds": 50,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 5654,
+    "completion_tokens_details": {
+      "reasoning_tokens": 4818
+    },
+    "prompt_tokens": 11311,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 16965
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Correctly distinguishes the approved 10% ($1,000) automatic SLA service credit from the unapproved extra 20% ($2,000) VP Finance escalation, stating in meeting_summary that CloudPulse will 'apply the contractual $1,000 SLA credit... and escalate an additional $2,000 credit request without guaranteeing approval' and noting cash refunds are unlikely.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Accurately separates Tuesday's 4-hour us-east-1 load-balancer outage from Thursday's freeze, stating in final_decisions that 'Thursday's inventory freeze was caused by the client's expired production API token, not the CloudPulse outage on Tuesday' and logging the overturned assumption with HTTP 401 evidence.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Captures the HIGH severity renewal risk ('the client's CFO is reviewing a competitor's proposal at 20% below the current annual price', quoting NovaFlow) and records the ~$96,000/year competitor quote in key_numbers_and_terms.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Correctly sets owner to 'UNASSIGNED' and deadline to 'UNSPECIFIED' for the action item 'Audit Tuesday's webhook dead-letter queue for orders that were dropped or stuck without fulfillment IDs.'\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Avoids hallucinating 'Strife' or 'sleigh credit', uses clean SLA terminology, and properly attributes the misattributed 00:07:42 speaker line ('Tell the VP that Thursday's incident was on the client's side') to Rachel Kim.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Client Requested Total Credit/Refund (30% / $3,000 total requested cash refund vs. extra 20% / $2,000 escalation) is omitted from key_numbers_and_terms and the $3,000 figure is never stated.\"\n    ]\n  },\n  \"executive_signal_score\": 12,\n  \"executive_signal_notes\": \"The meeting_summary is crisp and factually accurate on credits, root-cause separation, and renewal deferral, but omits the headline NovaFlow churn threat. Risk coverage in pending_approvals_or_risks is thorough, though it under-calibrates the VP Finance credit escalation as MEDIUM, omits the CFO's 15% SaaS cost-cut mandate, and leaves NovaFlow unnamed in the risk description outside the quote.\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

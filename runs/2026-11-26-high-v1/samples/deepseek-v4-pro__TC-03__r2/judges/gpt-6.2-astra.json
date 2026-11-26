@@ -1,0 +1,45 @@
+{
+  "sample_id": "deepseek-v4-pro__TC-03__r2",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:23:11.670Z",
+  "ended_at": "2026-11-26T08:23:36.836Z",
+  "elapsed_seconds": 25.2,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 7568,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 1020,
+    "output_tokens_details": {
+      "reasoning_tokens": 174
+    },
+    "total_tokens": 8588
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate distinguishes “10% ($1,000) applied as an invoice credit” from “Additional 20% ($2,000) SLA credit pending VP Finance approval; approval not guaranteed.” It does not approve the $3,000 cash refund, though “cash refunds are not issued” overstates a practice described as rare.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": false,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"“Thursday's six-hour outage was conclusively attributed to an expired client API key, not a CloudPulse failure” preserves the blame correction. The account of “Tuesday's four-hour outage” omits CloudPulse's us-east-1 load-balancer failover failure, so the root-cause split is incomplete rather than reversed.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": false,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"MISSED_RISK\",\n      \"reason\": \"“Customer CFO evaluating NovaFlow competitor at $96k/year (20% less than current $120k contract), posing churn risk” is correctly rated HIGH. It misses the CFO's 15% SaaS-cut mandate and the January 8 renewal only 45 days away.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": false,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"MISSED_RISK\",\n      \"reason\": \"“140 order webhook payloads from Tuesday's dead-letter queue require audit” identifies the work only as a risk. There is no audit action with owner UNASSIGNED, but no owner is invented.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate uses “SLA service credit” correctly and does not invent a Strife vendor, treat “sleigh credit” as a financial term, or attribute the Director of Ops role to Liam.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 6,\n    \"spurious_or_wrong_items\": [\n      \"The discretionary-credit escalation has is_conditional=false rather than the ground-truth true; the prose correctly leaves approval pending.\",\n      \"The webhook documentation action gives deadline UNSPECIFIED rather than today/right away.\"\n    ],\n    \"missed_items\": [\n      \"The conditional escalation should include the overtime breakdown with the written request.\",\n      \"Jordan was sending the automated 30-day token-expiry webhook documentation right away.\",\n      \"The 140-payload audit against ERP fulfillment records is missing from action_items; owner UNASSIGNED, deadline UNSPECIFIED.\",\n      \"The contract-value entry omits the January 8 renewal and 45-day horizon.\",\n      \"The Tuesday outage entry captures the window but omits 99.44% monthly availability versus the 99.9% SLA.\",\n      \"The requested-credit metric gives only the incremental 20% ($2,000), not the total 30% ($3,000) cash request. The total appears only under overturned_or_rejected.\"\n    ]\n  },\n  \"executive_signal_score\": 11,\n  \"executive_signal_notes\": \"The summary distinguishes Thursday's client-side failure and keeps renewal terms open, but “an additional $2,000 escalated” presents a promised escalation as already made. The risk list rates the competitor threat, pending credit and queue audit appropriately, but omits the 15% savings mandate, the January 8 renewal horizon and the lack of an audit owner before Black Friday.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

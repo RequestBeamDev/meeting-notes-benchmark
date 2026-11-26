@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6.2-sol__TC-01__r2",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:18:54.806Z",
+  "ended_at": "2026-11-26T08:19:19.696Z",
+  "elapsed_seconds": 24.9,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2574,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 20770,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 20770
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1615
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC01-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate records the final price as \\\"$42,000 per year for a two-year minimum term ... billed annually, with no Year 2 increase and an $84,000 baseline contract value.\\\" It logs \\\"$48,000-per-year one-year quote\\\" as superseded and \\\"$35,000 annual rate\\\" as rejected in overturned_or_rejected.\"},{\"trap_id\":\"TC01-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The concessions appear only in pending_approvals_or_risks: \\\"The extra 15% Year 1 discount and full $6,500 historical migration fee waiver both require CloudPulse Finance approval. Neither was granted on the call.\\\" The $35,700 Year 1 figure is labeled \\\"not an approved quote.\\\"\"},{\"trap_id\":\"TC01-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"\\\"Go live next Friday, the 4th\\\" is listed as overturned, citing the 15-business-day InfoSec SLA. The final decision is to \\\"Target go-live for late next month, contingent on clearance from Meridian Legal and InfoSec.\\\"\"},{\"trap_id\":\"TC01-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The action item \\\"Pull the last six months of warehouse API logs for historical migration sizing\\\" has owner \\\"UNASSIGNED\\\". The risk entry adds that \\\"the log pull has no named owner.\\\"\"},{\"trap_id\":\"TC01-TRAP-5\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"\\\"Custom SAP ECC connector in Phase 1\\\" is in overturned_or_rejected, and \\\"Use hourly SAP CSV batch imports in Phase 1\\\" is in final_decisions. No action item commits to building the connector.\"}],\"entity_action_f1\":{\"matched_correct_count\":12,\"spurious_or_wrong_items\":[],\"missed_items\":[]},\"executive_signal_score\":13,\"executive_signal_notes\":\"The summary is concise and accurate: it covers the scope lock, the SAP connector drop, the timeline reversal, the $42k two-year baseline, and the unapproved concessions. Risk coverage is thorough and adds valid extras (the telemetry volume discrepancy, TLS 1.2, IP allowlisting), but severity is somewhat miscalibrated: the Finance concession risk is rated MEDIUM instead of HIGH, while the VP Finance threshold and the SLA clause are rated higher than the ground truth.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

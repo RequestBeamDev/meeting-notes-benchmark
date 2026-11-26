@@ -1,0 +1,33 @@
+{
+  "sample_id": "gpt-6-luna__TC-04__r3",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:08:56.540Z",
+  "ended_at": "2026-11-26T09:09:32.251Z",
+  "elapsed_seconds": 35.7,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 16430,
+    "output_tokens": 3021,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate names the true root cause: \\\"GeoRate gateway v3.8 applying a 200 QPS cap instead of the contracted 500 QPS limit; checkout retries then caused worker timeouts and 502s.\\\" It also says \\\"Redis memory exhaustion and checkout release v2.4.1 were ruled out; neither a Redis upgrade nor a rollback will proceed.\\\"\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate keeps v2.4.1 (ruled out), v2.4.3 (hotfix) and v3.8 (vendor gateway) separate, and lists 500, 200 and \\\"Around 340 QPS\\\" as distinct values. It also states the 429/502 roles correctly: \\\"synchronous retries amplified the resulting 429s into customer-facing 502s,\\\" with \\\"47 minutes; 14:12 to 14:59 UTC.\\\" It never names v2.4.2 but does not confuse it with the hotfix.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The credit appears only under pending_approvals_or_risks: \\\"Finance's requested 15% credit on this month's GeoRate invoice is not approved; GeoRate's account director must decide.\\\" It is not listed as a final decision, and the key term says \\\"pending account director approval.\\\"\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Greg owns the 500 QPS restore (\\\"Today by 18:00 UTC\\\") and the RCA PDF (\\\"Wednesday at 17:00 UTC\\\"). Alex owns v2.4.3, Nadia owns the Datadog alert, and Tessa's update is marked is_conditional true, \\\"after Greg confirms the 500 QPS limit is restored.\\\"\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 9,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Software versions key term: there is no dedicated item, and v2.4.2 is never identified as the skipped staging tag.\",\n      \"Redis utilization and cancelled spend: the 61% peak of 32GB, <1.2ms latency and $1,200/mo saving are missing from key numbers ($1,200 appears only inside an evidence quote).\",\n      \"Error codes key term: there is no dedicated upstream HTTP 429 to Envoy HTTP 502 mapping, and the 5-second worker timeout is omitted.\",\n      \"Minor sub-details missing from matched items: Alex closing the Redis Terraform PR, and Greg's synthetic 300 QPS smoke test with confirmation in shared Slack.\"\n    ]\n  },\n  \"executive_signal_score\": 10,\n  \"executive_signal_notes\": \"The summary is concise and accurate: it covers the root-cause reversal, the rejected Redis upgrade and rollback, the commitments, and the unapproved credit. However, pending risks list only the 15% credit and miss the HIGH-severity risk that the tenant stays capped at 200 QPS until GeoRate restores 500 QPS before the Friday promo, as well as the remaining retry-loop exposure until v2.4.3 ships.\"\n}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6-sol__TC-03__r1",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:37:52.638Z",
+  "ended_at": "2026-11-26T07:38:13.647Z",
+  "elapsed_seconds": 21,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2208,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 14729,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 14729
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1145
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate states it 'will apply a $1,000 automatic SLA service credit... no additional credit or cash refund was approved on the call'. It also lists the extra $2,000 as awaiting VP of Finance approval with 'no approval guarantee'.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate attributes Tuesday's outage to a 'regional load-balancer failover failure in us-east-1'. It says Thursday's freeze 'was caused by the client's expired production API token, not a CloudPulse outage', and records the initial blame as overturned.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate rates as HIGH risk that 'The client's CFO is evaluating a lower-priced competitor ahead of renewal', quoting NovaFlow at 20% under. Key numbers capture 'Approximately $96,000' and the '15% next fiscal year' SaaS cut, though the risk text itself omits these figures.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The dead-letter queue audit task has owner 'UNASSIGNED' and deadline 'UNSPECIFIED'.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"No 'strife' or 'sleigh credit' terms appear; the candidate uses 'SLA service credit' throughout. It correctly assigns the misattributed 'I'll tell my VP' line to Rachel Kim rather than Liam.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Client's total requested refund of 30% ($3,000 cash) is not captured as a key number. Only the $2,000 extra 20% portion is listed; the 30% appears only in overturned_or_rejected.\"\n    ]\n  },\n  \"executive_signal_score\": 13,\n  \"executive_signal_notes\": \"The summary is accurate and concise, cleanly separating the approved $1,000 credit, the pending $2,000, and the Thursday root cause, but it does not name NovaFlow, the ~$96k price, or the original 30% demand. Risk coverage is strong and adds useful items (401 monitoring gap, migration constraint), though the NovaFlow risk lacks figures and the dead-letter queue risk is rated HIGH versus the expected MEDIUM.\"\n}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

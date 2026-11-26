@@ -1,0 +1,25 @@
+{
+  "sample_id": "gemini-4-neon__TC-02__r1",
+  "model_id": "gemini-4-neon",
+  "case_id": "TC-02",
+  "repetition": 1,
+  "family": "Gemini",
+  "phase": "generation",
+  "state": "http_error",
+  "high_requested": true,
+  "http_status": 524,
+  "started_at": "2026-11-26T01:09:27.013Z",
+  "ended_at": "2026-11-26T01:11:32.965Z",
+  "elapsed_seconds": 125.9,
+  "response_model": null,
+  "finish_reason": null,
+  "truncated": false,
+  "usage": null,
+  "response_reasoning": null,
+  "output_text": "",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 16384
+  }
+}

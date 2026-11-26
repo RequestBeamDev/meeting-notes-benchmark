@@ -1,0 +1,21 @@
+{
+  "sample_id": "minimax-m3__TC-01__r1",
+  "model_id": "minimax-m3",
+  "case_id": "TC-01",
+  "repetition": 1,
+  "family": "MiniMax",
+  "phase": "generation",
+  "state": "transport_error",
+  "high_requested": false,
+  "http_status": 200,
+  "started_at": "2026-11-26T01:53:47.128Z",
+  "ended_at": "2026-11-26T01:58:47.141Z",
+  "elapsed_seconds": 300,
+  "request_params": {
+    "model": "minimax-m3",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "max_tokens": 16384
+  }
+}

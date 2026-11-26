@@ -1,0 +1,12 @@
+{
+  "name": "meeting-notes-benchmark",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test scoring/*.test.mjs",
+    "rescore": "node scripts/rescore.mjs"
+  }
+}

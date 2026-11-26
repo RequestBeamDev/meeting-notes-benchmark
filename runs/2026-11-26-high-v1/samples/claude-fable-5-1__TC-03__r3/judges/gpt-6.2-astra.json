@@ -1,0 +1,45 @@
+{
+  "sample_id": "claude-fable-5-1__TC-03__r3",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:07:57.466Z",
+  "ended_at": "2026-11-26T09:08:14.976Z",
+  "elapsed_seconds": 17.5,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 8767,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 708,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 9475
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate identifies the approved amount as “10% SLA service credit ($1,000) applied to the December invoice as a service credit, not a cash refund.” It separately states that the “Additional 20% ($2,000) discretionary outage credit requires VP of Finance approval; not guaranteed.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Tuesday is attributed to a “regional load-balancer failover failure in us-east-1,” while Thursday is recorded as a “6-hour inventory sync freeze from 8 AM; HTTP 401 Unauthorized due to client API token 12-month auto-expiration.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate rates churn HIGH and states that “Apex's CFO is actively reviewing a NovaFlow bundle proposal priced 20% below CloudPulse (~$96,000) with the $120,000 renewal due January 8 in 45 days.” It also identifies the “CFO mandate to cut SaaS spend 15% next fiscal year.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The task “Audit the ~140 order webhook payloads in Apex's dead-letter queue from Tuesday's outage against the ERP fulfillment table” has owner “UNASSIGNED.” The separate support cross-check is conditional on Apex exporting the IDs.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate uses “SLA Credit Cap (MSA Section 8.2)” without inventing a vendor from the webhook transcription. It correctly assigns “Inform Apex's VP that Thursday's inventory freeze was caused internally (expired API token)” to “Rachel Kim.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [\n      \"Jordan's extra 20% ($2,000) escalation action has is_conditional=false; ground truth specifies true. The owner, amount and Tuesday response deadline are correct.\"\n    ],\n    \"missed_items\": [\n      \"The conditional flag on the discretionary-credit action is the only missed field; the candidate correctly describes Finance approval as pending elsewhere.\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary clearly separates the two incidents, approved credit from pending relief, and renewal discussions from commitments. The risk section correctly prioritizes churn and Finance approval, but rates the unverified 140-payload queue HIGH rather than MEDIUM and leaves its lack of an owner to the action list.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

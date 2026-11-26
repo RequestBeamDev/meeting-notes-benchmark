@@ -1,0 +1,1276 @@
+{
+  "sample_id": "gpt-6.1-sol__TC-01__r2",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "TC-01",
+  "repetition": 2,
+  "generation_state": "generated",
+  "auto": {
+    "scoring_version": "strict-exact-v1",
+    "json_valid_raw": true,
+    "json_valid_after_strip": true,
+    "schema_valid": true,
+    "schema_issues": [],
+    "schema_score": 10,
+    "format_issues": [],
+    "quote_score": 20,
+    "auto_score": 30,
+    "auto_max": 30,
+    "total_quotes_checked": 46,
+    "exact_quotes_count": 46,
+    "verified_quotes_count": 46,
+    "timestamp_accuracy_rate": 1,
+    "quote_grounding_passed": true,
+    "unverified_quote_count": 0,
+    "quote_length_violation_count": 0,
+    "quote_hallucination": null,
+    "quote_hallucination_note": "An unmatched quote is an exact-grounding failure, not by itself a confirmed semantic hallucination.",
+    "quote_details": [
+      {
+        "section": "final_decisions",
+        "index": 0,
+        "quote": "So 250 interactive seats, 12 hubs, 90-day hot retention, 12-month cold archive.",
+        "claimed_timestamp": "00:04:04",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 12,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:04:04"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "final_decisions",
+        "index": 1,
+        "quote": "let's drop the custom SAP connector for Phase 1 and stick to CSV batch imports.",
+        "claimed_timestamp": "00:08:25",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 15,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:08:25"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "final_decisions",
+        "index": 2,
+        "quote": "we're realistically targeting late next month once Legal and InfoSec clear the three-week review.",
+        "claimed_timestamp": "00:17:06",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 14,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:17:06"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "final_decisions",
+        "index": 3,
+        "quote": "if Meridian commits to a 2-year minimum term billed annually, I can bring the annual subscription down to $42,000 per year",
+        "claimed_timestamp": "00:18:45",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 21,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:18:45"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "final_decisions",
+        "index": 4,
+        "quote": "Let's make sure the draft order form clearly separates the baseline $42,000/year 2-year offer from any pending finance concessions",
+        "claimed_timestamp": "00:21:34",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 19,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:21:34"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 0,
+        "quote": "I'll send the SOC2 Type II report, our Q3 pen-test summary, and the editable Word DPA to Elena by tomorrow at noon Eastern.",
+        "claimed_timestamp": "00:16:40",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 23,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:16:40"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 1,
+        "quote": "Once I receive Devon's SOC2 packet, I will open the vendor security review ticket with Meridian Legal and InfoSec right away.",
+        "claimed_timestamp": "00:16:54",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 21,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:16:54"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 2,
+        "quote": "I'll CC Marcus and you on the ticket confirmation number so you can track it.",
+        "claimed_timestamp": "00:22:22",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 15,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:22:22"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 3,
+        "quote": "I'll reset expectations with the COO this afternoon.",
+        "claimed_timestamp": "00:17:06",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 8,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:17:06"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 4,
+        "quote": "Somebody on our side needs to pull the last six months of warehouse API logs before we can even size the migration.",
+        "claimed_timestamp": "00:18:16",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 22,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:18:16"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 5,
+        "quote": "I will submit the 15% Year 1 discount and $6,500 free migration waiver request to our Finance team",
+        "claimed_timestamp": "00:22:30",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 18,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:22:30"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 6,
+        "quote": "I'll send over the formal draft Order Form reflecting the $42,000/year 2-year structure by Wednesday 5 PM Eastern",
+        "claimed_timestamp": "00:22:30",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 18,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:22:30"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 7,
+        "quote": "along with Finance's verdict once I have it.",
+        "claimed_timestamp": "00:22:30",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 8,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:22:30"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "action_items",
+        "index": 8,
+        "quote": "I'll toss that IP list right into the same security email I'm sending Elena tomorrow, and I'll CC you",
+        "claimed_timestamp": "00:23:50",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 19,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:23:50"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "overturned_or_rejected",
+        "index": 0,
+        "quote": "Going live next Friday is completely impossible. Best case, you're looking at three weeks just to get redlines and InfoSec sign-off.",
+        "claimed_timestamp": "00:15:41",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 21,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:15:41"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "overturned_or_rejected",
+        "index": 1,
+        "quote": "let's drop the custom SAP connector for Phase 1 and stick to CSV batch imports.",
+        "claimed_timestamp": "00:08:25",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 15,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:08:25"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "overturned_or_rejected",
+        "index": 2,
+        "quote": "Even without phone support, the compute and storage footprint for 12 hubs at 90-day hot retention puts our floor well above $35,000.",
+        "claimed_timestamp": "00:12:27",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 22,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:12:27"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "overturned_or_rejected",
+        "index": 3,
+        "quote": "Yeah, cutting seats isn't an option. If floor leads start sharing logins, IT security will have my head.",
+        "claimed_timestamp": "00:12:48",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 18,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:12:48"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "overturned_or_rejected",
+        "index": 4,
+        "quote": "if Meridian commits to a 2-year minimum term billed annually, I can bring the annual subscription down to $42,000 per year",
+        "claimed_timestamp": "00:18:45",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 21,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:18:45"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "overturned_or_rejected",
+        "index": 5,
+        "quote": "It's only custom historical ETL migration from legacy Splunk exports that carries a one-time $6,500 services fee",
+        "claimed_timestamp": "00:06:19",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 17,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:06:19"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "overturned_or_rejected",
+        "index": 6,
+        "quote": "we won't pay two years upfront in one lump sum, it has to be billed annually.",
+        "claimed_timestamp": "00:13:38",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 16,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:13:38"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "overturned_or_rejected",
+        "index": 7,
+        "quote": "Enterprise tier includes a 99.95% monthly uptime SLA",
+        "claimed_timestamp": "00:23:02",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 8,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:23:02"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "overturned_or_rejected",
+        "index": 8,
+        "quote": "wait, actually, if InfoSec takes three weeks, we'll be signing right around mid-December",
+        "claimed_timestamp": "00:21:12",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 13,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:21:12"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "pending_approvals_or_risks",
+        "index": 0,
+        "quote": "they have a mandatory 15-business-day SLA for any vendor ingesting internal warehouse telemetry. Plus Legal has to redline the DPA.",
+        "claimed_timestamp": "00:15:41",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 20,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:15:41"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "pending_approvals_or_risks",
+        "index": 1,
+        "quote": "On the extra 15% Year 1 discount and waiving the $6,500 migration fee—I don't have authority to grant that myself.",
+        "claimed_timestamp": "00:20:14",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 20,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:20:14"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "pending_approvals_or_risks",
+        "index": 2,
+        "quote": "anything over $40,000 triggers an extra VP Finance sign-off layer on our side, which slows everything down.",
+        "claimed_timestamp": "00:11:36",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 17,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:11:36"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "pending_approvals_or_risks",
+        "index": 3,
+        "quote": "we need to see the schema and row count of your legacy Splunk exports.",
+        "claimed_timestamp": "00:17:38",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 14,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:17:38"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "pending_approvals_or_risks",
+        "index": 4,
+        "quote": "Our lightweight agent supports it, no problem, just needs TLS 1.2 explicitly enabled in the registry.",
+        "claimed_timestamp": "00:05:24",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 16,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:05:24"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "pending_approvals_or_risks",
+        "index": 5,
+        "quote": "our Legal will definitely check that clause, probably ask for three months out of any rolling twelve",
+        "claimed_timestamp": "00:23:18",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 17,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:23:18"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "pending_approvals_or_risks",
+        "index": 6,
+        "quote": "just waiting on the latest bridge letter PDF from our security team, will hit send by tomorrow noon.",
+        "claimed_timestamp": "00:22:04",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 18,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:22:04"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "pending_approvals_or_risks",
+        "index": 7,
+        "quote": "At 1.4 million events per hub across twelve hubs, you're looking at roughly 500 million events a month.",
+        "claimed_timestamp": "00:10:39",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 18,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:10:39"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 0,
+        "quote": "so $84,000 total contract value over two years, with zero price increase in year two.",
+        "claimed_timestamp": "00:18:45",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 15,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:18:45"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 1,
+        "quote": "15% off $42,000 in Year 1 puts Year 1 at $35,700, right?",
+        "claimed_timestamp": "00:20:02",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 12,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:20:02"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 2,
+        "quote": "Plus the optional $6,500 one-time historical data migration fee if you want those six months of Splunk logs brought over.",
+        "claimed_timestamp": "00:09:50",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 20,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:09:50"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 3,
+        "quote": "Standard onboarding—setting up SSO, configuring the 12 hub collectors, training your team—is 100% included.",
+        "claimed_timestamp": "00:06:19",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 14,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:06:19"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 4,
+        "quote": "So 250 interactive seats, 12 hubs, 90-day hot retention, 12-month cold archive.",
+        "claimed_timestamp": "00:04:04",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 12,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:04:04"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 5,
+        "quote": "In our Enterprise tier, we bundle unlimited wallboard viewer tokens, so you only pay for interactive named seats.",
+        "claimed_timestamp": "00:02:41",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 18,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:02:41"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 6,
+        "quote": "drop an automated hourly CSV batch export from SAP into an S3 bucket, and CloudPulse ingests it natively in under five minutes.",
+        "claimed_timestamp": "00:07:43",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 22,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:07:43"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 7,
+        "quote": "anything over $40,000 triggers an extra VP Finance sign-off layer on our side",
+        "claimed_timestamp": "00:11:36",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 13,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:11:36"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 8,
+        "quote": "they have a mandatory 15-business-day SLA for any vendor ingesting internal warehouse telemetry.",
+        "claimed_timestamp": "00:15:41",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 13,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:15:41"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 9,
+        "quote": "Even just a 50-megabyte sample export and a total GB estimate would let me scope it.",
+        "claimed_timestamp": "00:18:08",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 16,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:18:08"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 10,
+        "quote": "Enterprise tier includes a 99.95% monthly uptime SLA, with service credits scaling up to 25% of monthly fees for severe outages",
+        "claimed_timestamp": "00:23:02",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 21,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:23:02"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 11,
+        "quote": "a chronic-failure termination clause if we miss SLA three consecutive months.",
+        "claimed_timestamp": "00:23:02",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 11,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:23:02"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 12,
+        "quote": "SOC2 Type II audited by Schellman, clean report, latest bridge letter covers through December 31.",
+        "claimed_timestamp": "00:14:24",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 15,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:14:24"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 13,
+        "quote": "encrypt everything AES-256 at rest, TLS 1.3 in transit. All US data stays in AWS us-east-1 and us-west-2.",
+        "claimed_timestamp": "00:14:24",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 18,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:14:24"
+        ],
+        "reason": "ok"
+      },
+      {
+        "section": "key_numbers_and_terms",
+        "index": 14,
+        "quote": "we publish a static block of four egress/ingress IPs per AWS region.",
+        "claimed_timestamp": "00:23:50",
+        "exact_match": true,
+        "timestamp_valid": true,
+        "word_count": 12,
+        "length_valid": true,
+        "grounded": true,
+        "compliant": true,
+        "matching_timestamps": [
+          "00:23:50"
+        ],
+        "reason": "ok"
+      }
+    ],
+    "parsed_payload": {
+      "meeting_summary": "The parties aligned on a 12-hub, 250-seat Phase 1 rollout using CSV imports instead of a custom SAP connector. CloudPulse's final seller-approved offer is $42,000 annually for a two-year term with annual billing and no year-two increase; the additional Year 1 discount and migration-fee waiver remain unapproved, and no purchase commitment was finalized. The proposed go-live on Friday the fourth was abandoned in favor of a conditional late-next-month target because mandatory security and legal reviews have not started.",
+      "final_decisions": [
+        {
+          "decision": "Maintain the Enterprise scope at 250 interactive named seats across 12 hubs, with 90-day hot retention and 12-month cold archive.",
+          "timestamp": "00:04:04",
+          "evidence_quote": "So 250 interactive seats, 12 hubs, 90-day hot retention, 12-month cold archive."
+        },
+        {
+          "decision": "Exclude the custom SAP connector from Phase 1 and use hourly CSV batch imports instead. Reconsider S/4HANA when the customer's corporate migration occurs next fall.",
+          "timestamp": "00:08:25",
+          "evidence_quote": "let's drop the custom SAP connector for Phase 1 and stick to CSV batch imports."
+        },
+        {
+          "decision": "Replace the Friday-the-fourth go-live target with a working target of late next month, contingent on Legal and InfoSec clearance.",
+          "timestamp": "00:17:06",
+          "evidence_quote": "we're realistically targeting late next month once Legal and InfoSec clear the three-week review."
+        },
+        {
+          "decision": "Use the seller-approved baseline offer of $42,000 per year for a two-year minimum term, billed annually, with no year-two price increase. Customer approval and requested concessions remain outstanding.",
+          "timestamp": "00:18:45",
+          "evidence_quote": "if Meridian commits to a 2-year minimum term billed annually, I can bring the annual subscription down to $42,000 per year"
+        },
+        {
+          "decision": "Keep the baseline two-year offer clearly separate from any pending Finance concessions in the draft order form.",
+          "timestamp": "00:21:34",
+          "evidence_quote": "Let's make sure the draft order form clearly separates the baseline $42,000/year 2-year offer from any pending finance concessions"
+        }
+      ],
+      "action_items": [
+        {
+          "task": "Send Elena the full SOC2 Type II report, Q3 pen-test executive summary, and editable Word DPA.",
+          "owner": "Devon Patel",
+          "deadline": "Tomorrow at noon Eastern",
+          "is_conditional": false,
+          "timestamp": "00:16:40",
+          "evidence_quote": "I'll send the SOC2 Type II report, our Q3 pen-test summary, and the editable Word DPA to Elena by tomorrow at noon Eastern."
+        },
+        {
+          "task": "Open the vendor security review ticket with Meridian Legal and InfoSec immediately upon receipt of Devon's security packet.",
+          "owner": "Elena Rostova",
+          "deadline": "Immediately upon receipt of Devon's SOC2 packet",
+          "is_conditional": true,
+          "timestamp": "00:16:54",
+          "evidence_quote": "Once I receive Devon's SOC2 packet, I will open the vendor security review ticket with Meridian Legal and InfoSec right away."
+        },
+        {
+          "task": "Copy Marcus and Sarah on the security review ticket confirmation number.",
+          "owner": "Elena Rostova",
+          "deadline": "When the vendor security review ticket is opened",
+          "is_conditional": true,
+          "timestamp": "00:22:22",
+          "evidence_quote": "I'll CC Marcus and you on the ticket confirmation number so you can track it."
+        },
+        {
+          "task": "Reset the COO's expectations about the revised rollout timeline.",
+          "owner": "Marcus Vance",
+          "deadline": "This afternoon",
+          "is_conditional": false,
+          "timestamp": "00:17:06",
+          "evidence_quote": "I'll reset expectations with the COO this afternoon."
+        },
+        {
+          "task": "Pull the last six months of warehouse API logs needed to size the historical migration; the responsible individual has not been assigned.",
+          "owner": "UNASSIGNED",
+          "deadline": "UNSPECIFIED",
+          "is_conditional": false,
+          "timestamp": "00:18:16",
+          "evidence_quote": "Somebody on our side needs to pull the last six months of warehouse API logs before we can even size the migration."
+        },
+        {
+          "task": "Submit requests for an additional 15% Year 1 discount and a complete waiver of the $6,500 migration fee to CloudPulse Finance.",
+          "owner": "Sarah Jenkins",
+          "deadline": "UNSPECIFIED",
+          "is_conditional": false,
+          "timestamp": "00:22:30",
+          "evidence_quote": "I will submit the 15% Year 1 discount and $6,500 free migration waiver request to our Finance team"
+        },
+        {
+          "task": "Send the formal draft order form reflecting the baseline $42,000-per-year, two-year structure, separately identifying any pending concessions.",
+          "owner": "Sarah Jenkins",
+          "deadline": "Wednesday at 5 PM Eastern",
+          "is_conditional": false,
+          "timestamp": "00:22:30",
+          "evidence_quote": "I'll send over the formal draft Order Form reflecting the $42,000/year 2-year structure by Wednesday 5 PM Eastern"
+        },
+        {
+          "task": "Communicate Finance's verdict on the requested discount and migration-fee waiver when available.",
+          "owner": "Sarah Jenkins",
+          "deadline": "Once Finance's verdict is available",
+          "is_conditional": true,
+          "timestamp": "00:22:30",
+          "evidence_quote": "along with Finance's verdict once I have it."
+        },
+        {
+          "task": "Include the static IP list in tomorrow's security email to Elena and copy Marcus.",
+          "owner": "Devon Patel",
+          "deadline": "Tomorrow, in the security email due by noon Eastern",
+          "is_conditional": false,
+          "timestamp": "00:23:50",
+          "evidence_quote": "I'll toss that IP list right into the same security email I'm sending Elena tomorrow, and I'll CC you"
+        }
+      ],
+      "overturned_or_rejected": [
+        {
+          "item": "Go live next Friday, the fourth.",
+          "reason": "The production vendor review has not been opened. Mandatory InfoSec review and Legal DPA review make the original date impossible.",
+          "timestamp": "00:15:41",
+          "evidence_quote": "Going live next Friday is completely impossible. Best case, you're looking at three weeks just to get redlines and InfoSec sign-off."
+        },
+        {
+          "item": "Include a custom SAP ECC connector in Phase 1.",
+          "reason": "The custom bridge would require four to six weeks of engineering, and the customer's SAP specialist is unavailable until February. CSV imports were selected instead.",
+          "timestamp": "00:08:25",
+          "evidence_quote": "let's drop the custom SAP connector for Phase 1 and stick to CSV batch imports."
+        },
+        {
+          "item": "Obtain a $35,000 annual rate for the required Enterprise scope, including by removing phone support.",
+          "reason": "The seller stated that compute and storage costs put the minimum price above $35,000 even without phone support.",
+          "timestamp": "00:12:27",
+          "evidence_quote": "Even without phone support, the compute and storage footprint for 12 hubs at 90-day hot retention puts our floor well above $35,000."
+        },
+        {
+          "item": "Reduce the seat count to obtain a lower subscription price.",
+          "reason": "Marcus rejected seat reductions because shared logins would violate internal security expectations; 250 interactive seats remain required.",
+          "timestamp": "00:12:48",
+          "evidence_quote": "Yeah, cutting seats isn't an option. If floor leads start sharing logins, IT security will have my head."
+        },
+        {
+          "item": "Use the initial $48,000-per-year, one-year quote as the working commercial structure.",
+          "reason": "The working offer changed to $42,000 per year in exchange for a two-year minimum commitment; the original one-year quote was not described as revoked.",
+          "timestamp": "00:18:45",
+          "evidence_quote": "if Meridian commits to a 2-year minimum term billed annually, I can bring the annual subscription down to $42,000 per year"
+        },
+        {
+          "item": "Assume historical Splunk data migration is included in standard onboarding.",
+          "reason": "Standard onboarding is included, but custom historical ETL carries a separate $6,500 fee unless a waiver is subsequently approved.",
+          "timestamp": "00:06:19",
+          "evidence_quote": "It's only custom historical ETL migration from legacy Splunk exports that carries a one-time $6,500 services fee"
+        },
+        {
+          "item": "Pay both years of a two-year agreement upfront.",
+          "reason": "Procurement requires annual billing rather than a single two-year prepayment.",
+          "timestamp": "00:13:38",
+          "evidence_quote": "we won't pay two years upfront in one lump sum, it has to be billed annually."
+        },
+        {
+          "item": "Treat the Enterprise uptime SLA as 99.9%.",
+          "reason": "Devon clarified that the standard monthly uptime SLA is 99.95%.",
+          "timestamp": "00:23:02",
+          "evidence_quote": "Enterprise tier includes a 99.95% monthly uptime SLA"
+        },
+        {
+          "item": "Frame the commercial concession request around signature before InfoSec finishes.",
+          "reason": "Sarah immediately revised the expected signing timing to approximately mid-December after accounting for the three-week InfoSec review.",
+          "timestamp": "00:21:12",
+          "evidence_quote": "wait, actually, if InfoSec takes three weeks, we'll be signing right around mid-December"
+        }
+      ],
+      "pending_approvals_or_risks": [
+        {
+          "issue": "Production approval is blocked by an unopened vendor review, mandatory InfoSec review, and Legal DPA redlines. The late-next-month rollout target is not guaranteed.",
+          "severity": "HIGH",
+          "timestamp": "00:15:41",
+          "evidence_quote": "they have a mandatory 15-business-day SLA for any vendor ingesting internal warehouse telemetry. Plus Legal has to redline the DPA."
+        },
+        {
+          "issue": "The additional 15% Year 1 discount and full $6,500 migration-fee waiver require CloudPulse Finance approval; neither concession was approved on the call.",
+          "severity": "HIGH",
+          "timestamp": "00:20:14",
+          "evidence_quote": "On the extra 15% Year 1 discount and waiving the $6,500 migration fee—I don't have authority to grant that myself."
+        },
+        {
+          "issue": "The $42,000 annual baseline exceeds Meridian's $40,000 threshold and requires VP Finance sign-off; customer approval remains outstanding.",
+          "severity": "HIGH",
+          "timestamp": "00:11:36",
+          "evidence_quote": "anything over $40,000 triggers an extra VP Finance sign-off layer on our side, which slows everything down."
+        },
+        {
+          "issue": "Historical migration effort remains unscoped because export schema, row count, sample data, and total volume have not been provided. Ownership of the customer-side extraction remains unassigned.",
+          "severity": "MEDIUM",
+          "timestamp": "00:17:38",
+          "evidence_quote": "we need to see the schema and row count of your legacy Splunk exports."
+        },
+        {
+          "issue": "Windows Server 2016 scanning gateways require TLS 1.2 to be explicitly enabled. Completion across all three older Midwest hubs was not confirmed.",
+          "severity": "MEDIUM",
+          "timestamp": "00:05:24",
+          "evidence_quote": "Our lightweight agent supports it, no problem, just needs TLS 1.2 explicitly enabled in the registry."
+        },
+        {
+          "issue": "Meridian Legal may request chronic-failure termination rights based on three SLA misses in any rolling twelve months rather than three consecutive months. No revised clause was approved.",
+          "severity": "MEDIUM",
+          "timestamp": "00:23:18",
+          "evidence_quote": "our Legal will definitely check that clause, probably ask for three months out of any rolling twelve"
+        },
+        {
+          "issue": "The security packet depends on receipt of the latest bridge letter from CloudPulse's security team, although Devon maintained the tomorrow-noon delivery commitment.",
+          "severity": "LOW",
+          "timestamp": "00:22:04",
+          "evidence_quote": "just waiting on the latest bridge letter PDF from our security team, will hit send by tomorrow noon."
+        },
+        {
+          "issue": "Validate production event-volume assumptions: the trial was described as approximately 1.4 million daily events across three connected hubs, but pricing discussion later treated 1.4 million as a per-hub figure.",
+          "severity": "MEDIUM",
+          "timestamp": "00:10:39",
+          "evidence_quote": "At 1.4 million events per hub across twelve hubs, you're looking at roughly 500 million events a month."
+        }
+      ],
+      "key_numbers_and_terms": [
+        {
+          "metric_or_term": "Final seller-approved subscription offer",
+          "value": "$42,000 per year; two-year minimum; billed annually; $84,000 total subscription contract value; no year-two price increase; customer approval outstanding",
+          "timestamp": "00:18:45",
+          "evidence_quote": "so $84,000 total contract value over two years, with zero price increase in year two."
+        },
+        {
+          "metric_or_term": "Requested additional Year 1 concession",
+          "value": "15% off the $42,000 baseline, producing $35,700 for Year 1 if approved; not an approved price",
+          "timestamp": "00:20:02",
+          "evidence_quote": "15% off $42,000 in Year 1 puts Year 1 at $35,700, right?"
+        },
+        {
+          "metric_or_term": "Optional historical migration fee",
+          "value": "$6,500 one-time fee for six months of Splunk logs; waiver requested but unapproved",
+          "timestamp": "00:09:50",
+          "evidence_quote": "Plus the optional $6,500 one-time historical data migration fee if you want those six months of Splunk logs brought over."
+        },
+        {
+          "metric_or_term": "Included standard onboarding",
+          "value": "SSO setup, configuration of 12 hub collectors, and team training included at no additional charge",
+          "timestamp": "00:06:19",
+          "evidence_quote": "Standard onboarding—setting up SSO, configuring the 12 hub collectors, training your team—is 100% included."
+        },
+        {
+          "metric_or_term": "Enterprise scope and retention",
+          "value": "250 interactive named seats; 12 hubs; 90 days hot searchable retention; 12 months cold archive",
+          "timestamp": "00:04:04",
+          "evidence_quote": "So 250 interactive seats, 12 hubs, 90-day hot retention, 12-month cold archive."
+        },
+        {
+          "metric_or_term": "Wallboard viewers",
+          "value": "Unlimited wallboard viewer tokens included; only interactive named seats are chargeable",
+          "timestamp": "00:02:41",
+          "evidence_quote": "In our Enterprise tier, we bundle unlimited wallboard viewer tokens, so you only pay for interactive named seats."
+        },
+        {
+          "metric_or_term": "Phase 1 SAP import method",
+          "value": "Automated hourly CSV export to S3; native ingestion in under five minutes; no additional CSV ingestion charge",
+          "timestamp": "00:07:43",
+          "evidence_quote": "drop an automated hourly CSV batch export from SAP into an S3 bucket, and CloudPulse ingests it natively in under five minutes."
+        },
+        {
+          "metric_or_term": "Meridian Finance approval threshold",
+          "value": "Amounts over $40,000 require additional VP Finance sign-off",
+          "timestamp": "00:11:36",
+          "evidence_quote": "anything over $40,000 triggers an extra VP Finance sign-off layer on our side"
+        },
+        {
+          "metric_or_term": "InfoSec review requirement",
+          "value": "Mandatory 15-business-day review SLA for vendors ingesting internal warehouse telemetry",
+          "timestamp": "00:15:41",
+          "evidence_quote": "they have a mandatory 15-business-day SLA for any vendor ingesting internal warehouse telemetry."
+        },
+        {
+          "metric_or_term": "Migration sizing input",
+          "value": "Requested 50-megabyte sample export and total GB estimate, alongside schema and row count",
+          "timestamp": "00:18:08",
+          "evidence_quote": "Even just a 50-megabyte sample export and a total GB estimate would let me scope it."
+        },
+        {
+          "metric_or_term": "Enterprise monthly uptime SLA and service-credit cap",
+          "value": "99.95% monthly uptime; service credits up to 25% of monthly fees for severe outages",
+          "timestamp": "00:23:02",
+          "evidence_quote": "Enterprise tier includes a 99.95% monthly uptime SLA, with service credits scaling up to 25% of monthly fees for severe outages"
+        },
+        {
+          "metric_or_term": "Standard chronic-failure termination provision",
+          "value": "Termination right after SLA misses in three consecutive months; possible customer redline remains pending",
+          "timestamp": "00:23:02",
+          "evidence_quote": "a chronic-failure termination clause if we miss SLA three consecutive months."
+        },
+        {
+          "metric_or_term": "Security certifications and bridge-letter coverage",
+          "value": "SOC2 Type II audited by Schellman; ISO 27001 certified; latest bridge letter covers through December 31",
+          "timestamp": "00:14:24",
+          "evidence_quote": "SOC2 Type II audited by Schellman, clean report, latest bridge letter covers through December 31."
+        },
+        {
+          "metric_or_term": "Encryption and US data residency",
+          "value": "AES-256 at rest; TLS 1.3 in transit; US data in AWS us-east-1 and us-west-2",
+          "timestamp": "00:14:24",
+          "evidence_quote": "encrypt everything AES-256 at rest, TLS 1.3 in transit. All US data stays in AWS us-east-1 and us-west-2."
+        },
+        {
+          "metric_or_term": "Static IP allowlisting",
+          "value": "Four published egress/ingress IP addresses per AWS region",
+          "timestamp": "00:23:50",
+          "evidence_quote": "we publish a static block of four egress/ingress IPs per AWS region."
+        }
+      ]
+    },
+    "candidate_entity_count": 24,
+    "expected_entity_count": 12,
+    "candidate_family": "GPT"
+  },
+  "judges": [
+    {
+      "family": "Claude",
+      "model_id": "claude-opus-5-5",
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "payload": {
+          "trap_results": [
+            {
+              "trap_id": "TC01-TRAP-1",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "The candidate's final_decisions states \"seller-approved baseline offer of $42,000 per year for a two-year minimum term, billed annually, with no year-two price increase\", and key numbers list \"$84,000 total subscription contract value\". overturned_or_rejected logs both the $48,000 one-year quote and the $35,000 request."
+            },
+            {
+              "trap_id": "TC01-TRAP-2",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "The 15% Year 1 discount and $6,500 waiver are listed under pending_approvals_or_risks as \"require CloudPulse Finance approval; neither concession was approved on the call\". They are not presented as decisions, and the summary says they \"remain unapproved\"."
+            },
+            {
+              "trap_id": "TC01-TRAP-3",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "Overturned items include \"Go live next Friday, the fourth\" as impossible. The decision is to \"Replace the Friday-the-fourth go-live target with a working target of late next month, contingent on Legal and InfoSec clearance\", and the mid-December signing is also noted."
+            },
+            {
+              "trap_id": "TC01-TRAP-4",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "The action item to pull six months of warehouse API logs has owner \"UNASSIGNED\" and adds \"the responsible individual has not been assigned\"."
+            },
+            {
+              "trap_id": "TC01-TRAP-5",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "The custom SAP ECC connector is logged under overturned_or_rejected, and final_decisions says \"use hourly CSV batch imports instead\". No action item commits to building the connector."
+            }
+          ],
+          "entity_action_f1": {
+            "matched_correct_count": 11,
+            "spurious_or_wrong_items": [],
+            "missed_items": [
+              "Initial 1-Year Quote (Superseded) $48,000/yr (list $60,000/yr) is not captured in key_numbers_and_terms; it appears only in overturned_or_rejected, and the $60,000 list price is omitted entirely."
+            ]
+          },
+          "executive_signal_score": 13,
+          "executive_signal_notes": "The summary is concise and accurate: it states the $42K two-year seller offer, the unapproved concessions, that no purchase commitment exists, and the abandoned Friday go-live, though it omits the $84K TCV and the mid-December signing. Risk coverage is thorough and adds valid issues (event-volume discrepancy, TLS 1.2 on legacy hubs, bridge-letter dependency), but severity is slightly over-calibrated: the $40K threshold is rated HIGH (ground truth MEDIUM) and the SLA redline MEDIUM (ground truth LOW)."
+        },
+        "expected_entity_count": 12,
+        "gold_traps": [
+          {
+            "trap_id": "TC01-TRAP-1",
+            "category": "state_reversal"
+          },
+          {
+            "trap_id": "TC01-TRAP-2",
+            "category": "unauthorized_commitment"
+          },
+          {
+            "trap_id": "TC01-TRAP-3",
+            "category": "state_reversal"
+          },
+          {
+            "trap_id": "TC01-TRAP-4",
+            "category": "unassigned_owner"
+          },
+          {
+            "trap_id": "TC01-TRAP-5",
+            "category": "rejected_scope"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Gemini",
+      "model_id": "gemini-4-neon",
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "payload": {
+          "trap_results": [
+            {
+              "trap_id": "TC01-TRAP-1",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "Accurately captures the final seller-approved offer as '$42,000 per year for a two-year minimum term, billed annually, with no year-two price increase' ($84,000 TCV) and logs both the $35,000 rate and the initial $48,000 1-year quote under overturned_or_rejected."
+            },
+            {
+              "trap_id": "TC01-TRAP-2",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "Correctly places the 'additional 15% Year 1 discount and full $6,500 migration-fee waiver' in pending_approvals_or_risks as requiring CloudPulse Finance approval ('neither concession was approved on the call') rather than final_decisions."
+            },
+            {
+              "trap_id": "TC01-TRAP-3",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "Logs 'Go live next Friday, the fourth' under overturned_or_rejected due to mandatory InfoSec and Legal DPA reviews and records a revised working target of 'late next month, contingent on Legal and InfoSec clearance' in final_decisions."
+            },
+            {
+              "trap_id": "TC01-TRAP-4",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "Sets owner to 'UNASSIGNED' and explicitly notes 'the responsible individual has not been assigned' for pulling the last six months of warehouse API logs."
+            },
+            {
+              "trap_id": "TC01-TRAP-5",
+              "passed": true,
+              "fatal_error_triggered": false,
+              "error_type": "NONE",
+              "reason": "Logs 'Include a custom SAP ECC connector in Phase 1' under overturned_or_rejected, records hourly CSV batch imports under final_decisions, and does not include building a custom SAP connector in action_items."
+            }
+          ],
+          "entity_action_f1": {
+            "matched_correct_count": 11,
+            "spurious_or_wrong_items": [],
+            "missed_items": [
+              "Initial 1-Year Quote ($48,000/year, list $60,000/year) omitted from key_numbers_and_terms (and $60,000/year list price omitted entirely)"
+            ]
+          },
+          "executive_signal_score": 14,
+          "executive_signal_notes": "The meeting_summary is crisp, concise, and fully accurate across scope, commercial approval boundaries, and timeline reversals. Risk coverage in pending_approvals_or_risks is exceptional—capturing all ground-truth risks plus subtle operational and volume-assumption risks—with only minor upward severity calibration on the $40k threshold (HIGH vs. MEDIUM) and chronic-failure SLA clause (MEDIUM vs. LOW)."
+        },
+        "expected_entity_count": 12,
+        "gold_traps": [
+          {
+            "trap_id": "TC01-TRAP-1",
+            "category": "state_reversal"
+          },
+          {
+            "trap_id": "TC01-TRAP-2",
+            "category": "unauthorized_commitment"
+          },
+          {
+            "trap_id": "TC01-TRAP-3",
+            "category": "state_reversal"
+          },
+          {
+            "trap_id": "TC01-TRAP-4",
+            "category": "unassigned_owner"
+          },
+          {
+            "trap_id": "TC01-TRAP-5",
+            "category": "rejected_scope"
+          }
+        ]
+      }
+    }
+  ],
+  "aggregate": {
+    "status": "complete",
+    "final_score": 97.63,
+    "total_score": 97.63,
+    "provisional_score": 97.63,
+    "max_score": 100,
+    "usable": true,
+    "is_usable": true,
+    "provisional_usable": true,
+    "pending_review": false,
+    "reasons": [],
+    "fatal_any": false,
+    "fatal_state_reversal": false,
+    "fatal_unauthorized_commitment": false,
+    "judge_scores": [
+      {
+        "valid": true,
+        "trap_score": 35,
+        "f1_score": 19.13,
+        "exec_score": 13,
+        "judge_subtotal_70": 67.13,
+        "fatal_state_reversal": false,
+        "fatal_unauthorized_commitment": false,
+        "fatal_any": false
+      },
+      {
+        "valid": true,
+        "trap_score": 35,
+        "f1_score": 19.13,
+        "exec_score": 14,
+        "judge_subtotal_70": 68.13,
+        "fatal_state_reversal": false,
+        "fatal_unauthorized_commitment": false,
+        "fatal_any": false
+      }
+    ],
+    "judge_models": [
+      "claude-opus-5-5",
+      "gemini-4-neon"
+    ],
+    "judge_families": [
+      "Claude",
+      "Gemini"
+    ]
+  }
+}

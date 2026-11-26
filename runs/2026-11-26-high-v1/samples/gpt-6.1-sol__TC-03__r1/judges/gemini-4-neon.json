@@ -1,0 +1,34 @@
+{
+  "sample_id": "gpt-6.1-sol__TC-03__r1",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:41:51.778Z",
+  "ended_at": "2026-11-26T07:42:43.538Z",
+  "elapsed_seconds": 51.8,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 6103,
+    "completion_tokens_details": {
+      "reasoning_tokens": 5352
+    },
+    "prompt_tokens": 11988,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 18091
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate clearly distinguishes the approved automatic 10% ($1,000) invoice credit ('not a cash refund') from the unapproved extra 20% ($2,000) VP of Finance escalation ('no approval guaranteed') and notes that the 30%/$3,000 cash refund was not approved.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate accurately separates Tuesday's 4-hour CloudPulse us-east-1 load-balancer failover outage from Thursday's 6-hour inventory freeze caused by Apex's expired 12-month API token returning HTTP 401, and logs the overturned attribution.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate flags the NovaFlow proposal ('20% below the current annual price', 'approximately $96,000 annually') as a HIGH-severity renewal risk alongside the CFO's 15% SaaS reduction target and January 8 renewal date.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate does not invent an owner for the 140 dead-letter queue payload audit, explicitly stating in pending_approvals_or_risks that 'A dead-letter queue audit was requested, but no owner or completion commitment was confirmed.'\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate cleanly avoids hallucinating 'Strife' or 'sleigh credit', uses 'SLA service credit' throughout, and properly attributes the misattributed speaker line ('Thursday was on us, I'll tell my VP') to Rachel Kim.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Unassigned action item to audit the 140 Tuesday dead-letter queue webhook payloads against ERP fulfillment records (logged under pending_approvals_or_risks and key_numbers_and_terms rather than action_items).\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The meeting summary is concise, accurate, and executive-ready, capturing all core commercial and technical outcomes. Risk coverage is comprehensive and catches subtle operational and roadmap dependencies, with only minor severity over-calibration on the DLQ audit and client migration constraints.\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

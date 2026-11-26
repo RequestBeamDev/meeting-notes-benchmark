@@ -1,0 +1,45 @@
+{
+  "sample_id": "gemini-4-neon__TC-03__r2",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:43:51.107Z",
+  "ended_at": "2026-11-26T07:44:26.775Z",
+  "elapsed_seconds": 35.7,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 9049,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 1151,
+    "output_tokens_details": {
+      "reasoning_tokens": 344
+    },
+    "total_tokens": 10200
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate limits approval to the “automatic 10% ($1,000) SLA service credit” and describes the additional 20% as subject to Finance's decision “with no guarantee of approval.” It lists “Immediate approval of a 30% ($3,000) cash refund” as rejected.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Tuesday is identified as “4 hours (Tuesday, November 17, 10:00 AM–2:00 PM Eastern; us-east-1 load-balancer failover failure).” For Thursday, the candidate reports a six-hour stall and says CloudPulse “returned HTTP 401 Unauthorized because Apex's own production API token auto-expired after 12 months.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate rates the January 8 renewal threat “HIGH” and states that “Apex's CFO is reviewing an annual bundle proposal from NovaFlow priced 20% lower (~$96,000/year) amid a 15% SaaS spend-cut push.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The task “Audit Apex's webhook dead-letter queue from Tuesday's outage (140 order webhook payloads)” has owner “UNASSIGNED.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate uses “SLA service credit” without inventing a vendor or financial term. It attributes “I'll tell my VP that so we don't blame you unfairly for Thursday” to “Rachel Kim,” correcting the speaker label.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 9,\n    \"spurious_or_wrong_items\": [\n      \"The discretionary-credit action has is_conditional=false, contrary to the ground-truth flag. Jordan committed to escalating and replying, not to obtaining approval.\",\n      \"The audit deadline is recorded as “Before Black Friday.” Verification before Black Friday was recommended, but no deadline was agreed.\",\n      \"The refund metric says the additional credit was “escalated to VP of Finance”; Jordan had committed to submitting the request that day, not reported that submission was complete.\"\n    ],\n    \"missed_items\": [\n      \"Discretionary-credit action: the owner, amounts and response date are correct, but the structured conditional status does not match.\",\n      \"Dead-letter audit: the owner and payload count are correct, but the deadline should be unspecified and the task should explicitly call for comparison against ERP fulfillment records.\",\n      \"Requested-refund metric: the $3,000 total and $2,000 discretionary portion are correct, but the escalation was still pending.\"\n    ]\n  },\n  \"executive_signal_score\": 15,\n  \"executive_signal_notes\": \"The summary separates the incidents, distinguishes the invoice credit from the Finance request, and makes clear that no bridge was agreed. The risk section appropriately rates the competitor bid and discretionary credit as high severity while treating the 140 unverified payloads as a medium risk, not confirmed order loss.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

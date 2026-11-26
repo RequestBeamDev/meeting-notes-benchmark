@@ -1,0 +1,45 @@
+{
+  "sample_id": "gemini-3.8-flash__TC-02__r2",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:42:35.771Z",
+  "ended_at": "2026-11-26T08:42:57.750Z",
+  "elapsed_seconds": 22,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 9295,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 681,
+    "output_tokens_details": {
+      "reasoning_tokens": 55
+    },
+    "total_tokens": 9976
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC02-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The final decision says “Monday, December 7 at 10 AM Eastern.” The rejected list explicitly includes “Target launch date of Tuesday, December 1,” “Tentative launch date of Thursday, December 3,” and “Deploying launch on Friday afternoon (December 4).”\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"“Adding an in-app Holiday 20% Promo Banner to the V3 billing dashboard” appears under overturned_or_rejected, with the explicit instruction “Let's cut the holiday promo banner for V1.” No action item commits to building it.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The task “Update public pricing FAQ explaining how mid-cycle seat true-ups are billed on the next monthly invoice” has owner “UNASSIGNED” and deadline “before we flip the feature flag.”\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The rejected list includes “Claiming 99.99% billing uptime in the CEO's Monday LinkedIn post” and identifies the actual “contractual Master Services Agreement (MSA) SLA of 99.9%.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 8,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Carlos’s action covers testing and reporting but omits implementing the composite database constraint with Redis advisory locks and adding the JSONB consent metadata keys.\",\n      \"Priya’s action captures the Thursday 2 PM wording handoff but omits her 15-minute staging visual sign-off on Friday afternoon.\",\n      \"Chloe’s conditional Friday-noon action says “complete QA” but omits the required Playwright E2E test updates and does not specify staging.\"\n    ]\n  },\n  \"executive_signal_score\": 12,\n  \"executive_signal_notes\": \"The summary clearly states the locked launch time, both reasons for the delay, the rejected banner and uptime claim, and the unowned FAQ. The risk register correctly rates the webhook defect HIGH and counsel slippage MEDIUM, but omits the MEDIUM pre-launch FAQ risk and does not state that launch requires a passing 24-hour soak at 2,000 requests per minute, with roughly 72 workspaces at risk.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

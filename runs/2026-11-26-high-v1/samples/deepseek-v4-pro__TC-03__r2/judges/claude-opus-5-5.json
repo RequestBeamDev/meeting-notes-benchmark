@@ -1,0 +1,40 @@
+{
+  "sample_id": "deepseek-v4-pro__TC-03__r2",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:23:36.842Z",
+  "ended_at": "2026-11-26T08:24:15.204Z",
+  "elapsed_seconds": 38.4,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 4107,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 13641,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 13641
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 2827
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate correctly separates the approved credit ('Apply the $1,000 SLA service credit to December invoice by this Friday') from the pending 'Additional 20% ($2,000) SLA credit pending VP Finance approval; approval not guaranteed.' It explicitly marks the '30% ($3,000) cash refund' as rejected.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate states 'Thursday's six-hour outage was conclusively attributed to an expired client API key, not a CloudPulse failure' and cites the HTTP 401 evidence. It keeps Tuesday's 4-hour CloudPulse outage separate, although it never names the us-east-1 load-balancer cause.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Captured at HIGH severity: 'Customer CFO evaluating NovaFlow competitor at $96k/year (20% less than current $120k contract), posing churn risk.' It omits the CFO's 15% SaaS cost-cut mandate and the January 8 renewal date, which weakens the risk context but is not fatal.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": false,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"MISSED_RISK\",\n      \"reason\": \"Candidate invents no owner, but it also omits the dead-letter audit from action_items entirely. It is listed only as a risk ('140 order webhook payloads ... require audit') and never flagged as UNASSIGNED, so the ownership gap goes unsurfaced.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"No 'Strife' or 'sleigh credit' terms appear; candidate consistently uses 'SLA service credit'. It also does not rely on the misattributed 'as Director of Ops' line.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 10,\n    \"spurious_or_wrong_items\": [\n      \"Send token-expiry webhook documentation: deadline given as 'UNSPECIFIED', but Jordan committed to sending it right away ('Sending right now')\"\n    ],\n    \"missed_items\": [\n      \"Audit of 140 dead-letter queue webhook payloads as an action item with owner UNASSIGNED / deadline UNSPECIFIED\",\n      \"Token-expiry doc deadline of today / right away\",\n      \"January 8 renewal date (45 days out) attached to the $120,000 ACV\",\n      \"99.44% monthly uptime vs 99.9% SLA target and the MSA Section 8.2 basis for the outage credit\"\n    ]\n  },\n  \"executive_signal_score\": 12,\n  \"executive_signal_notes\": \"The summary is concise and accurate on the credit split, root-cause reversal, NovaFlow threat and renewal hold, but omits the January 8 renewal date and the dead-letter-queue exposure. Risk coverage is well calibrated (HIGH for the credit and churn risks, MEDIUM for the DLQ) but misses the CFO's 15% SaaS-cut mandate and does not flag the DLQ audit as unowned before Black Friday.\"\n}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

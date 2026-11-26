@@ -1,0 +1,34 @@
+{
+  "sample_id": "gpt-6-astra__TC-02__r3",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:04:32.429Z",
+  "ended_at": "2026-11-26T09:05:18.675Z",
+  "elapsed_seconds": 46.2,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 4779,
+    "completion_tokens_details": {
+      "reasoning_tokens": 4190
+    },
+    "prompt_tokens": 13697,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 18476
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC02-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Correctly sets the final launch date to 'Monday, December 7 at 10 AM Eastern' in final_decisions and meeting_summary, and logs Tuesday Dec 1, Thursday Dec 3, and Friday Dec 4 under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Logs 'Holiday 20% promo banner inside the V1 billing dashboard' (and the static Stripe Payment Link fallback) under overturned_or_rejected, excludes it in final_decisions, and limits Derek's action item to the landing page and outbound emails.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Correctly assigns owner 'UNASSIGNED' for 'Update the public pricing FAQ to explain how mid-cycle seat true-ups are billed on the next monthly invoice' and flags the missing owner in meeting_summary and pending_approvals_or_risks.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Logs 'Use of a 99.99% billing uptime claim in the public LinkedIn post' under overturned_or_rejected, notes the actual 99.9% MSA SLA in key_numbers_and_terms, and records omitting the uptime stat from Monday's LinkedIn post.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": []\n  },\n  \"executive_signal_score\": 15,\n  \"executive_signal_notes\": \"The meeting_summary is crisp, accurate, and captures every key decision, dependency, and gap. Risk extraction is thorough and well-calibrated, covering all ground-truth risks plus subtle legal-approval, frontend lead-time, and TechRadar external-coordination dependencies.\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": "gemini-3.8-flash__TC-03__r2",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:11:48.515Z",
+  "ended_at": "2026-11-26T08:12:31.087Z",
+  "elapsed_seconds": 42.6,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 3703,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 15059,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 15059
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 2405
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC03-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate keeps the approved credit separate from the request: 'apply the automatic 10% ($1,000) SLA service credit to Apex's December invoice' versus 'Discretionary 20% invoice credit request ($2,000) is unapproved and requires VP of Finance authorization.' It also lists the '30% cash refund ($3,000)' under overturned/rejected, so it never claims that refund was approved.\"},{\"trap_id\":\"TC03-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate attributes Thursday's 'six-hour inventory freeze' to 'Apex's own expired API credentials rather than a CloudPulse outage'. It ties the us-east-1 load-balancer failure only to Tuesday's four-hour outage, so the root causes stay separate.\"},{\"trap_id\":\"TC03-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate rates the threat HIGH: 'Imminent churn risk as Apex CFO evaluates a competing proposal from NovaFlow offering 20% lower pricing ($96,000/year) amid a corporate 15% SaaS reduction mandate.' The meeting_summary, however, leaves out the NovaFlow threat.\"},{\"trap_id\":\"TC03-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The dead-letter queue audit is marked 'owner':'UNASSIGNED'. A separate conditional cross-check item is given to Jordan Taylor, but it is framed as contingent on Apex exporting the event IDs, so no owner is invented for the audit itself.\"},{\"trap_id\":\"TC03-TRAP-5\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The output contains neither 'Strife' nor 'sleigh credit'; it consistently uses 'SLA service credit'. It also attributes the 'Director of Ops' perspective to Rachel Kim, not Liam.\"}],\"entity_action_f1\":{\"matched_correct_count\":11,\"spurious_or_wrong_items\":[\"The conditional 'Cross-check CloudPulse ingestion logs against exported dead-letter queue failed event IDs' item names Jordan Taylor as owner. The transcript offers CloudPulse support engineers, and only if Apex exports the IDs, so this attribution is a stretch.\",\"The 20% escalation action item is marked is_conditional:false, but the ground truth flags it as conditional ('no guarantee on approval yet').\"],\"missed_items\":[\"Client's original total request of 30% ($3,000 cash refund) is missing from key_numbers_and_terms; only the $2,000 discretionary portion is captured there.\",\"Token-expiry doc link deadline is given as UNSPECIFIED instead of today/right away ('Sending right now').\",\"Escalation task omits Rachel's requirement to attach the overtime breakdown email.\"]},\"executive_signal_score\":11,\"executive_signal_notes\":\"The summary is accurate on the credit split, the Thursday root cause and the deferred bridge, but it omits the NovaFlow churn threat and the dead-letter queue exposure, and it says the exec call was 'scheduled' when it was only agreed to be scheduled. Risk coverage is strong (NovaFlow HIGH, unapproved $2,000 HIGH, DLQ, us-east-1 SPOF), though the DLQ is over-rated as HIGH versus MEDIUM and NovaFlow's switching barriers are framed as a risk when they are really a retention advantage.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

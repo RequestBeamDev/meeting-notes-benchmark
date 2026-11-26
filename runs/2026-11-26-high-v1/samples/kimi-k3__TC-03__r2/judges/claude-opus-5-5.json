@@ -1,0 +1,40 @@
+{
+  "sample_id": "kimi-k3__TC-03__r2",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:22:47.041Z",
+  "ended_at": "2026-11-26T08:23:11.658Z",
+  "elapsed_seconds": 24.6,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2628,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 14977,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 14977
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1439
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate separates 'the automatic 10% ($1,000) SLA service credit to the client's December invoice' from the 'Additional 20% ($2,000) discretionary credit requires VP of Finance approval; approval is explicitly not guaranteed'. It lists the '30% refund ($3,000 cash back)' under overturned/rejected and never claims it was approved.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate states 'Thursday's six-hour inventory sync failure is conclusively attributed to the client's own expired production API token (HTTP 401 responses), not to CloudPulse' and keeps it separate from the four-hour Nov 17 outage. It omits the us-east-1 load-balancer root cause of Tuesday's outage, but that does not reverse the blame split.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate flags 'Competitive churn risk: client's CFO is actively reviewing a NovaFlow annual bundle priced 20% below CloudPulse, 45 days before the January 8 renewal' as HIGH. It also captures '~$96,000 per year' and the '15% SaaS spend cuts' mandate.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The dead-letter queue audit of '140 webhook events' has owner 'UNASSIGNED'. CloudPulse support's cross-check is correctly framed as contingent on the client exporting event IDs, not as an owner assignment.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"No 'Strife' vendor or 'sleigh credit' appears; the candidate uses 'SLA service credit' throughout. The misattributed 'as Director of Ops' line is not attributed to Liam anywhere.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [\n      \"Token-expiry webhook doc action item has deadline 'UNSPECIFIED', but the transcript sets an immediate deadline ('Sending right now'; GT: Today / right away).\"\n    ],\n    \"missed_items\": [\n      \"Immediate (today/right away) deadline for sending the token-expiry webhook documentation link.\"\n    ]\n  },\n  \"executive_signal_score\": 12,\n  \"executive_signal_notes\": \"The summary is concise and accurate on the credit split, the Thursday root-cause reversal, the NovaFlow threat and the uncommitted renewal, but it omits Tuesday's us-east-1 load-balancer failover cause. Risk coverage is thorough, but the unapproved $2,000 Finance credit is rated MEDIUM instead of HIGH, and the DLQ risk is over-rated HIGH versus MEDIUM.\"\n}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

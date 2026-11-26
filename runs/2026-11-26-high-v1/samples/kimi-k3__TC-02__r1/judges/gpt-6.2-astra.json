@@ -1,0 +1,45 @@
+{
+  "sample_id": "kimi-k3__TC-02__r1",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:26:19.026Z",
+  "ended_at": "2026-11-26T07:26:40.912Z",
+  "elapsed_seconds": 21.9,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 9468,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 804,
+    "output_tokens_details": {
+      "reasoning_tokens": 147
+    },
+    "total_tokens": 10272
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC02-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate locks the launch to “Monday, December 7 at 10 AM Eastern” and explicitly lists “Tuesday, December 1 launch date,” “Thursday, December 3 launch date,” and “Friday, December 4 afternoon deployment” as rejected.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-2\",\n      \"passed\": false,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"REJECTED_SCOPE_INCLUDED\",\n      \"reason\": \"The banner is correctly logged as rejected, but “In-app Holiday 20% promo banner cut from V1” also appears in final_decisions, contrary to the trap’s explicit placement rule. This is a placement error, not a commitment to ship it.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The task to “Update the public pricing FAQ section explaining how mid-cycle seat true-ups are billed on the next monthly invoice” has owner “UNASSIGNED.”\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate says “Drop the 99.99% uptime statistic from the Monday LinkedIn/social copy” and records the contractual SLA as “99.9% (not 99.99%).”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 7,\n    \"spurious_or_wrong_items\": [\n      \"Carlos’s separate consent_metadata action gives its deadline as UNSPECIFIED; the ground truth includes it in his Wednesday-EOD backend action.\"\n    ],\n    \"missed_items\": [\n      \"Carlos’s backend action is incomplete: it covers testing and reporting but omits implementing the composite database constraint and Redis advisory locks.\",\n      \"Priya’s action omits her 15-minute Friday-afternoon staging visual sign-off after delivering the wording.\",\n      \"Chloe’s conditional Friday-noon action omits the Playwright E2E updates and does not specify staging QA.\",\n      \"The webhook load target in the scored action and metric sections gives 2,000 req/min without the required 24-hour duration; the complete target appears only in the risk section.\"\n    ]\n  },\n  \"executive_signal_score\": 12,\n  \"executive_signal_notes\": \"The summary clearly explains the date changes and vetoes, but does not name the products launching and describes the compliance scope as EU/UK without mentioning California. The risk list correctly rates the webhook gate HIGH and the ownerless FAQ MEDIUM, but labels counsel slippage HIGH despite quoting it as medium and omits the mid-month proration dispute that could cause the delay.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

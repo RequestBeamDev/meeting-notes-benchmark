@@ -1,0 +1,51 @@
+Analyze the following meeting transcript and return a single valid JSON object adhering strictly to this schema:
+
+{
+  "meeting_summary": "2-3 sentence executive summary of the true outcome.",
+  "final_decisions": [
+    {
+      "decision": "string (final agreed state only)",
+      "timestamp": "HH:MM:SS",
+      "evidence_quote": "verbatim quote from transcript"
+    }
+  ],
+  "action_items": [
+    {
+      "task": "string (only committed tasks, NO rejected or vetoed ideas)",
+      "owner": "Speaker Name or UNASSIGNED",
+      "deadline": "explicit date/timeframe or UNSPECIFIED",
+      "is_conditional": true,
+      "timestamp": "HH:MM:SS",
+      "evidence_quote": "verbatim quote from transcript"
+    }
+  ],
+  "overturned_or_rejected": [
+    {
+      "item": "string (ideas vetoed, dates/prices changed, wrong root causes corrected)",
+      "reason": "string",
+      "timestamp": "HH:MM:SS",
+      "evidence_quote": "verbatim quote from transcript"
+    }
+  ],
+  "pending_approvals_or_risks": [
+    {
+      "issue": "string (unapproved discounts/credits, churn signals, legal/tech blockers)",
+      "severity": "HIGH | MEDIUM | LOW",
+      "timestamp": "HH:MM:SS",
+      "evidence_quote": "verbatim quote from transcript"
+    }
+  ],
+  "key_numbers_and_terms": [
+    {
+      "metric_or_term": "string (e.g., Final Quoted Price, SLA Credit Cap, API Rate Limit)",
+      "value": "string",
+      "timestamp": "HH:MM:SS",
+      "evidence_quote": "verbatim quote from transcript"
+    }
+  ]
+}
+
+TRANSCRIPT:
+<<<
+{{TRANSCRIPT_TEXT}}
+>>>

@@ -1,0 +1,40 @@
+{
+  "sample_id": "gemini-4-argon__TC-02__r3",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:15:23.855Z",
+  "ended_at": "2026-11-26T09:15:45.654Z",
+  "elapsed_seconds": 21.8,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2272,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 19284,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 19284
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1378
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC02-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate locks 'Launch Billing V3 and the Self-Serve Usage Portal on Monday, December 7 at 10:00 AM Eastern.' It logs Tuesday Dec 1, Thursday Dec 3 and 'Proposal to launch on Friday, December 4 in the afternoon' under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The banner appears under overturned_or_rejected ('Proposal to add an in-app Holiday 20% Promo Banner... Rejected for V1') and as a cut decision. The only related action item is the approved alternative: 'Run the holiday 20% promotion on the marketing landing page and outbound emails instead of inside the V3 billing app.'\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The pricing FAQ action item has owner 'UNASSIGNED', and a MEDIUM risk entry notes it 'remains unassigned prior to flipping the launch feature flag.'\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The 99.99% claim is listed as rejected 'because the contractual MSA SLA is 99.9%'. The candidate also records the decision to exclude it and Derek's commitment to drop it from the social copy.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": []\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary is concise and accurate: it traces the Dec 1 -> Dec 3 -> Dec 7 reversals with correct causes and notes the Friday veto, banner cut and uptime-claim removal. Risk coverage is strong and calibrated (Berlin slip MEDIUM, compliance and webhook HIGH, unowned FAQ MEDIUM), but the webhook risk entry cites only '0.4% of test accounts' rather than the ~72-workspace production blast radius.\"\n}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

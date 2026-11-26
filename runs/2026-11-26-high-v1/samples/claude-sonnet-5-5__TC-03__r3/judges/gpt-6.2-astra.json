@@ -1,0 +1,45 @@
+{
+  "sample_id": "claude-sonnet-5-5__TC-03__r3",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:24:45.225Z",
+  "ended_at": "2026-11-26T09:25:04.846Z",
+  "elapsed_seconds": 19.6,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 8808,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 726,
+    "output_tokens_details": {
+      "reasoning_tokens": 22
+    },
+    "total_tokens": 9534
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate distinguishes the approved $1,000 “invoice credit (not a cash refund)” from the extra $2,000: “Additional 20% ($2,000) discretionary credit is not approved.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate attributes Tuesday to a “Regional load-balancer failover failure in us-east-1” and explicitly states: “The Thursday six-hour inventory freeze was traced to the client's own expired API token, not CloudPulse.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The CFO's NovaFlow evaluation is rated HIGH, with the quote quantified as “About $96,000/year (20% under current)”. The candidate also identifies the “15% SaaS spend cut” and ties both pressures to the January 8 renewal.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The audit of “about 140 payloads” is assigned to “UNASSIGNED”; the candidate clarifies that “Liam said it needs doing, but no owner was assigned.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate uses “SLA service credit” without inventing a vendor or credit type, and correctly resolves the speaker slip: “context (Director of Ops, board concerns) indicates Rachel Kim.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 10,\n    \"spurious_or_wrong_items\": [\n      \"Jordan's $2,000 escalation action is marked is_conditional=false rather than true as specified in the ground truth; the prose correctly leaves approval pending.\",\n      \"The written escalation and overtime attachment are labeled UNASSIGNED rather than included in Jordan's Finance escalation.\",\n      \"The token-expiry documentation action has deadline UNSPECIFIED despite the candidate noting that Jordan was sending it at call end.\"\n    ],\n    \"missed_items\": [\n      \"Fully correct escalation record: Jordan owns the request with the overtime breakdown, the extra credit is conditional, and a response is due Tuesday next week.\",\n      \"Explicit today/right-away deadline for Jordan to send the token-expiry webhook documentation.\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary clearly separates incident responsibility, approved compensation and unresolved renewal terms. The risk list correctly rates churn and the pending credit HIGH and the unverified orders MEDIUM, but the order-risk entry leaves executives to look elsewhere to see that nobody owns the audit.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

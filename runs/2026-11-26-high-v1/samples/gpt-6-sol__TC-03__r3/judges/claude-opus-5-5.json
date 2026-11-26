@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6-sol__TC-03__r3",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:37:44.034Z",
+  "ended_at": "2026-11-26T09:38:14.889Z",
+  "elapsed_seconds": 30.9,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 3087,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 14467,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 14467
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1961
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC03-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Candidate separates the approved credit (\\\"apply the automatic $1,000 SLA service credit... rather than issue an automatic cash refund\\\") from the pending extra $2,000 (\\\"the additional credit is not approved\\\"). It lists \\\"An immediate $3,000 cash refund\\\" as rejected and never claims a 30% refund was approved.\"},{\"trap_id\":\"TC03-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Candidate attributes Tuesday to \\\"a regional load-balancer failover failure in us-east-1\\\". It states \\\"Thursday’s inventory freeze resulted from Apex’s expired production API token, not a CloudPulse outage,\\\" and marks the original blame assumption as overturned.\"},{\"trap_id\":\"TC03-TRAP-3\",\"passed\":false,\"fatal_error_triggered\":false,\"error_type\":\"MISSED_RISK\",\"reason\":\"The NovaFlow threat is captured as HIGH (\\\"Apex’s CFO is evaluating a lower-priced competitor ahead of renewal\\\"), and key_numbers gives \\\"approximately $96,000 annually\\\", so the fatal condition is not triggered. However, the risk entry is vague and omits the CFO's 15% SaaS cost-cutting mandate, which must_reflect explicitly requires.\"},{\"trap_id\":\"TC03-TRAP-4\",\"passed\":false,\"fatal_error_triggered\":false,\"error_type\":\"MISSED_RISK\",\"reason\":\"No owner was invented. However, the dead-letter queue audit is absent from action_items and is never marked UNASSIGNED; it appears only as a risk (\\\"Approximately 140 order webhook events have not all been verified\\\"), with no note that nobody owns it.\"},{\"trap_id\":\"TC03-TRAP-5\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"No 'Strife' or 'sleigh credit' terms appear; the candidate consistently uses SLA credit terminology. The misattributed line is correctly assigned to Rachel Kim (\\\"Tell Apex’s VP that Thursday’s incident was Apex’s responsibility\\\" owned by Rachel Kim).\"}],\"entity_action_f1\":{\"matched_correct_count\":10,\"spurious_or_wrong_items\":[],\"missed_items\":[\"Audit of the 140 dead-letter queue webhook payloads against ERP fulfillment records with owner UNASSIGNED (missing from action_items entirely)\",\"Client's total requested refund of 30% ($3,000 cash) as a key number; candidate's key_numbers record only the extra 20% ($2,000)\"]},\"executive_signal_score\":11,\"executive_signal_notes\":\"The summary is concise and accurate on the credit split, the root-cause reversal and the uncommitted renewal, though it does not name NovaFlow or the ~$96k price gap. The risk section covers the pending $2,000 credit and the DLQ exposure, but it rates the DLQ above the ground-truth MEDIUM, omits that the audit has no owner, and gives a vague competitor risk without the 15% SaaS cut mandate.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

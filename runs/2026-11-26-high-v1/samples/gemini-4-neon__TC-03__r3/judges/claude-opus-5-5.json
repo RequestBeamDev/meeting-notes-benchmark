@@ -1,0 +1,33 @@
+{
+  "sample_id": "gemini-4-neon__TC-03__r3",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:47:18.300Z",
+  "ended_at": "2026-11-26T09:47:42.143Z",
+  "elapsed_seconds": 23.8,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 19332,
+    "output_tokens": 2201,
+    "cache_read_input_tokens": 786,
+    "cache_creation_input_tokens": 0
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC03-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate keeps the two amounts separate. It says Jordan will apply 'the automatic 10% ($1,000) SLA service credit to Apex's December invoice... rather than issuing a cash refund', and it lists the 30% ($3,000) cash refund as rejected, with the extra 20% ($2,000) escalated and 'no guarantee of approval yet.'\"},{\"trap_id\":\"TC03-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate blames Tuesday on 'a CloudPulse regional load-balancer failover failure in us-east-1' and says Thursday was 'caused by Apex's own 12-month production API token expiring... while CloudPulse remained 100% operational.' It also records the first assumption about Thursday as overturned.\"},{\"trap_id\":\"TC03-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate rates this risk HIGH: 'Severe renewal churn risk: Apex's CFO is actively reviewing an annual bundle proposal from competitor NovaFlow priced 20% below CloudPulse (~$96,000/year vs. $120,000/year) amid a 15% company-wide SaaS spend reduction push, with renewal only 45 days away.'\"},{\"trap_id\":\"TC03-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The dead-letter queue audit (~140 payloads) has owner 'UNASSIGNED', and the matching risk says 'with no owner assigned.' The conditional cross-check of ingestion logs is also left UNASSIGNED.\"},{\"trap_id\":\"TC03-TRAP-5\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate writes 'Stripe webhook stall' and 'SLA service credit' and never repeats 'strife' or 'sleigh.' It also gives the misattributed line ('I'll tell my VP...') to Rachel Kim, not Liam.\"}],\"entity_action_f1\":{\"matched_correct_count\":12,\"spurious_or_wrong_items\":[],\"missed_items\":[]},\"executive_signal_score\":14,\"executive_signal_notes\":\"The summary is accurate and gets the key points right: the Tuesday/Thursday root-cause split, the 10% credit versus the escalated 20%, and the uncommitted renewal tied to NovaFlow pressure. It is a little dense. All ground-truth risks appear with the right severity, but four HIGH-severity items slightly dilute how the primary churn and credit risks stand out.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

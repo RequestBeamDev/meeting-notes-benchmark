@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6-sol__TC-02__r1",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:42:43.558Z",
+  "ended_at": "2026-11-26T07:43:04.962Z",
+  "elapsed_seconds": 21.4,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2103,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 17265,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 17265
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1111
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC02-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Candidate's final decision states 'Launch Monday, December 7 at 10 AM Eastern.' Its overturned_or_rejected section separately logs 'Launch Tuesday, December 1.', 'Launch Thursday, December 3.', and 'Launch Friday, December 4.' with correct reasons.\"},{\"trap_id\":\"TC02-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The banner is logged as rejected ('Add a 20% holiday promo banner inside the V3 billing dashboard for the initial release.') and as a decision to 'Exclude the in-app holiday promo banner'. The only related action item moves the offer to the 'marketing landing page and in outbound emails instead of in the billing app', which matches the meeting.\"},{\"trap_id\":\"TC02-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The action item 'Update the public pricing FAQ to explain billing of mid-cycle seat true-ups...' has owner 'UNASSIGNED'. It is also flagged as a MEDIUM risk: 'no owner was assigned.'\"},{\"trap_id\":\"TC02-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate rejects 'Quote 99.99% billing uptime in the public LinkedIn post.' because 'the MSA SLA... is 99.9%'. Its key numbers record '99.9%; the proposed 99.99% public claim was rejected'.\"}],\"entity_action_f1\":{\"matched_correct_count\":11,\"spurious_or_wrong_items\":[\"'Merge the webhook idempotency fix and add dead-letter telemetry' has owner UNASSIGNED, but Carlos (Backend Lead) clearly owns this work ('We're switching... Code will be merged tomorrow morning'; 'I'm diving back into the Redis lock PR'), so the owner is wrong.\"],\"missed_items\":[\"Carlos's task to add the two JSONB consent_metadata keys appears only as an ownerless final decision, not as an action item assigned to Carlos (minor omission).\"]},\"executive_signal_score\":13,\"executive_signal_notes\":\"The summary is concise and accurate on the Dec 1 -> Dec 3 -> Dec 7 path, the causes, and the banner cut, but it leaves out the Friday Dec 4 veto and the dropped uptime claim. Risk coverage is strong and well calibrated (webhook HIGH, consent non-compliance HIGH, counsel slip MEDIUM, unowned FAQ MEDIUM), though the webhook risk does not restate the ~72-workspace blast radius.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

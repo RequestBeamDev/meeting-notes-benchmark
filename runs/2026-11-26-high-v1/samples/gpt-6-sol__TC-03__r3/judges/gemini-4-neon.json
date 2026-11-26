@@ -1,0 +1,34 @@
+{
+  "sample_id": "gpt-6-sol__TC-03__r3",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:38:14.891Z",
+  "ended_at": "2026-11-26T09:39:18.910Z",
+  "elapsed_seconds": 64,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 6721,
+    "completion_tokens_details": {
+      "reasoning_tokens": 5859
+    },
+    "prompt_tokens": 11353,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 18074
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate clearly distinguishes the approved automatic $1,000 (10%) SLA invoice credit from the unapproved $2,000 (20%) VP of Finance escalation, stating in meeting_summary 'the additional credit is not approved' and rejecting the immediate $3,000 cash refund in overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate accurately separates Tuesday's us-east-1 load-balancer failover failure from Thursday's freeze, stating in final_decisions that 'Thursday’s inventory freeze resulted from Apex’s expired production API token, not a CloudPulse outage' and recording the reversal in overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate flags 'Apex’s CFO is evaluating a lower-priced competitor ahead of renewal' as HIGH severity in pending_approvals_or_risks with the NovaFlow quote and captures '20% below Apex’s current contract; approximately $96,000 annually' in key_numbers_and_terms, though it omits the 15% SaaS cost-cutting mandate.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": false,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"MISSED_RISK\",\n      \"reason\": \"Candidate did not invent an owner (avoiding fatal failure), but completely omitted the UNASSIGNED action item to audit the 140 dead-letter queue payloads from action_items and did not note the lack of an assigned owner in pending_approvals_or_risks.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate avoids ASR hallucinations ('Strife', 'sleigh credit'), uses 'SLA service credit' cleanly, and correctly attributes the misattributed 00:07:42 speaker line ('Tell Apex’s VP that Thursday’s incident was Apex’s responsibility') to Rachel Kim.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [\n      \"Action item 'Send afternoon meeting options to Rachel’s executive assistant and copy Rachel' lists deadline as 'Next week', misreading 'slots for next week' (the target meeting window) as the deadline to send the email.\"\n    ],\n    \"missed_items\": [\n      \"Unassigned action item to audit the 140 Tuesday dead-letter queue webhook payloads against ERP fulfillment records\"\n    ]\n  },\n  \"executive_signal_score\": 12,\n  \"executive_signal_notes\": \"The meeting summary is crisp, accurate, and preserves all commercial and root-cause boundaries (6/7). Risk coverage and HIGH-severity calibration are strong, but deduct points for omitting the CFO's 15% SaaS cost-cutting mandate, the unassigned ownership gap on the 140-order dead-letter queue audit, and pre-Black Friday urgency (6/8).\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

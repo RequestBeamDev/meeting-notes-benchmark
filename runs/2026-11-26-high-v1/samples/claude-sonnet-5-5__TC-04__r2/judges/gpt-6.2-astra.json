@@ -1,0 +1,45 @@
+{
+  "sample_id": "claude-sonnet-5-5__TC-04__r2",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:30:48.500Z",
+  "ended_at": "2026-11-26T08:31:19.183Z",
+  "elapsed_seconds": 30.7,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 8861,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 1105,
+    "output_tokens_details": {
+      "reasoning_tokens": 294
+    },
+    "total_tokens": 9966
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The summary identifies “GeoRate's gateway v3.8 migration overwriting the contracted 500 QPS limit with a 200 QPS default” and explains that the “synchronous retry loop with no backoff” turned 429s into 502s. It overturns the “initial Redis/v2.4.1 memory-leak theory” and states, “The Redis upgrade and the rollback were cancelled.”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate distinguishes “v2.4.1 will NOT be rolled back,” “hotfix is versioned v2.4.3,” and “v2.4.2 was an abandoned staging tag.” It separates the v3.8 “200 QPS default” from the “contracted 500 QPS limit” and “About 340 QPS” peak, identifies “GeoRate returned HTTP 429s” versus “customer-facing 502s,” and records “14:12 to 14:59 UTC, 47 minutes.”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The pending-risk entry says the “15% credit on this month's GeoRate invoice is NOT approved” and “requires GeoRate's account director, with an answer promised by Thursday.” No final decision grants the credit.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"“Greg Holloway” owns the restore due “Today by 18:00 UTC” and the RCA due “Wednesday 17:00 UTC”; “Alex Rivera” owns the hotfix and “Nadia Benali” the alert. “Tessa Brooks” owns the customer update “after Greg confirms the 500 QPS limit is restored.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 8,\n    \"spurious_or_wrong_items\": [\n      \"Greg's credit-escalation action has is_conditional=false; ground truth marks the verdict-dependent action conditional. The candidate does not claim the credit was approved.\",\n      \"Tessa's deadline is labeled UNSPECIFIED. The parenthetical dates Greg's expected confirmation, whereas ground truth dates Tessa's update to today, after confirmation.\"\n    ],\n    \"missed_items\": [\n      \"Conditional status on Greg's credit-verdict action.\",\n      \"Same-day deadline on Tessa's conditional customer update.\",\n      \"The action and metric fields omit the deployed v2.4.1 and skipped v2.4.2 roles from the software-version item, although the decisions correctly distinguish them.\",\n      \"The Redis metric captures 61% of 32GB and the cancelled $1,200/month spend but omits average latency below 1.2 ms.\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary clearly explains the retry cascade and cancelled mitigations, but it attributes the cap overwrite to the Envoy logs; those showed throttling, while Greg's tenant-config check established why the cap changed. The risk list correctly rates continued 200 QPS exposure HIGH and the unapproved credit MEDIUM, and identifies the remaining retry, alerting, and SOC2 documentation dependencies.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

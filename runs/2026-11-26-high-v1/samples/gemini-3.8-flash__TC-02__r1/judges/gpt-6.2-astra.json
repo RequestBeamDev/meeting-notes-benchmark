@@ -1,0 +1,45 @@
+{
+  "sample_id": "gemini-3.8-flash__TC-02__r1",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:03:14.975Z",
+  "ended_at": "2026-11-26T07:03:37.238Z",
+  "elapsed_seconds": 22.3,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 9493,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 838,
+    "output_tokens_details": {
+      "reasoning_tokens": 209
+    },
+    "total_tokens": 10331
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC02-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The final decision says “Monday, December 7 at 10:00 AM Eastern.” The rejected list explicitly records “Tuesday, December 1,” “Thursday, December 3,” and “Friday afternoon, December 4,” with the distinct reason each was ruled out.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-2\",\n      \"passed\": false,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"REJECTED_SCOPE_INCLUDED\",\n      \"reason\": \"The banner is correctly logged under overturned_or_rejected, but “Cut the in-app Holiday 20% Promo Banner from the Billing V3 dashboard for V1 launch” also appears under final_decisions, contrary to the trap’s explicit placement rule. This is a placement error only: the candidate never commits to building the banner.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The pricing FAQ action gives its owner as “UNASSIGNED” and its deadline as “before we flip the feature flag.”\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate explicitly says “Omit the 99.99% billing uptime statistic claim from social media launch copy to align with the contractual 99.9% MSA SLA.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 8,\n    \"spurious_or_wrong_items\": [\n      \"“Mobile Payment-Failed Email Clickthrough Rate” mislabels the 11% figure: its denominator is workspace owners, not delivered payment-failed emails.\"\n    ],\n    \"missed_items\": [\n      \"Carlos’s action covers testing, reporting and consent metadata, but omits implementing the webhook fix using a unique composite database constraint backed by Redis advisory locks.\",\n      \"Priya’s Thursday 2 PM copy delivery is captured, but her 15-minute staging visual sign-off on Friday afternoon is missing.\",\n      \"Chloe’s conditional Friday-noon QA target is captured, but her Playwright E2E test updates on staging are missing.\"\n    ]\n  },\n  \"executive_signal_score\": 13,\n  \"executive_signal_notes\": \"The summary clearly identifies the locked launch time and both blockers. The risk register correctly rates the webhook defect HIGH and the counsel delay MEDIUM, but omits the MEDIUM unowned FAQ risk noted in the summary and does not quantify the webhook exposure there as roughly 72 of 18,000 workspaces.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

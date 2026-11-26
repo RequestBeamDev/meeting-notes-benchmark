@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6.2-sol__TC-03__r1",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T06:55:23.059Z",
+  "ended_at": "2026-11-26T06:55:46.161Z",
+  "elapsed_seconds": 23.1,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2488,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 16273,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 16273
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1460
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC03-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate commits only to 'the automatic $1,000 SLA credit to Apex's December invoice'. It says the extra '$2,000 invoice credit remains subject to Finance approval' and that the 30% ($3,000) cash refund was not agreed: 'No cash refund was agreed.'\"},{\"trap_id\":\"TC03-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate attributes Tuesday to a 'Regional load-balancer failover failure in us-east-1'. It states 'Thursday's six-hour inventory freeze was caused by Apex's expired production API token, not Tuesday's outage or a new CloudPulse outage', with HTTP 401 cited.\"},{\"trap_id\":\"TC03-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate flags as HIGH: 'Its CFO is reviewing a NovaFlow proposal priced 20% below CloudPulse'. Key numbers capture 'Approximately $96,000 annually' and the '15% for the next fiscal year' SaaS cut. The risk entry itself omits the dollar figures.\"},{\"trap_id\":\"TC03-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The dead-letter queue audit task has owner 'UNASSIGNED'. Its deadline 'Before Black Friday' is a reasonable inference from Jordan's 'worth verifying before Black Friday'.\"},{\"trap_id\":\"TC03-TRAP-5\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate uses 'Stripe webhook' and 'SLA credit' correctly, with no 'strife' or 'sleigh' artifacts. It also correctly reattributes the misdiarized 'Thursday was on us, I'll tell my VP' line to Rachel Kim.\"}],\"entity_action_f1\":{\"matched_correct_count\":11,\"spurious_or_wrong_items\":[],\"missed_items\":[\"Key numbers omit the client's original total request of 30% ($3,000 cash refund). It appears only in overturned_or_rejected, while key_numbers lists only the extra 20% ($2,000).\"]},\"executive_signal_score\":12,\"executive_signal_notes\":\"The summary is accurate, concise and handles the credit boundary and root-cause split well, but it leaves out the NovaFlow churn threat, the most important executive signal. The risk section is strong and well calibrated (credit approval, NovaFlow churn, unassigned DLQ audit, undated roadmap), though the NovaFlow risk entry lacks the ~$96k figure and the 15% mandate, and the DLQ audit is rated HIGH rather than MEDIUM.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

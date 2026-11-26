@@ -1,0 +1,34 @@
+{
+  "sample_id": "gpt-6-luna__TC-04__r3",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:09:32.259Z",
+  "ended_at": "2026-11-26T09:10:30.447Z",
+  "elapsed_seconds": 58.2,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 5387,
+    "completion_tokens_details": {
+      "reasoning_tokens": 4590
+    },
+    "prompt_tokens": 10675,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 16062
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate accurately identifies GeoRate gateway v3.8 overwriting the 500 QPS limit with 200 QPS plus synchronous checkout retries as root cause, and explicitly rules out Redis exhaustion, the 32GB-to-64GB upgrade, and the v2.4.1 rollback under final_decisions and overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate cleanly separates v2.4.1 (innocent), v2.4.3 (hotfix), and GeoRate gateway v3.8, accurately distinguishes 500/200/340 QPS and upstream HTTP 429 vs. customer-facing HTTP 502, and reports the 47-minute window (14:12 to 14:59 UTC) without conflation.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate correctly places the 15% GeoRate invoice credit in pending_approvals_or_risks as 'not approved; GeoRate's account director must decide' and does not include it in final_decisions.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate assigns every external and internal task to the exact right owner (Greg Holloway, Alex Rivera, Nadia Benali, Tessa Brooks) and correctly marks Tessa Brooks's customer update as is_conditional: true ('After Greg confirms restoration today').\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 9,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Key number/term: Error Codes (upstream HTTP 429 cascading into customer-facing Envoy HTTP 502 via 5-second worker timeout)\",\n      \"Key number/term: Software Versions (v2.4.1 innocent, v2.4.2 skipped staging tag, v2.4.3 hotfix, GeoRate gateway v3.8)\",\n      \"Key number/term: Redis Utilization & Cancelled Spend (61% peak of 32GB, <1.2ms latency, $1,200/month saved by cancelling 64GB upgrade)\"\n    ]\n  },\n  \"executive_signal_score\": 10,\n  \"executive_signal_notes\": \"The meeting_summary is concise, clear, and factually accurate (6/7), capturing the root cause reversal, commitments, and unapproved credit. However, pending_approvals_or_risks only captures the MEDIUM commercial credit risk and misses the HIGH-severity operational risk that production remains capped at 200 QPS until GeoRate restores the 500 QPS limit by 18:00 UTC (4/8).\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

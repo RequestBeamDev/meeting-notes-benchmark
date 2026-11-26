@@ -1,0 +1,33 @@
+{
+  "sample_id": "gemini-3.8-flash__TC-03__r3",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:34:18.875Z",
+  "ended_at": "2026-11-26T09:34:50.779Z",
+  "elapsed_seconds": 31.9,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 17975,
+    "output_tokens": 2826,
+    "cache_read_input_tokens": 786,
+    "cache_creation_input_tokens": 0
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC03-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate keeps the approved credit separate from the unapproved request. It describes the approved amount as an \\\"automatic 10% ($1,000) SLA service credit... rather than issuing a cash refund\\\". It says the extra 20% ($2,000) \\\"remains unapproved with no guarantee of approval\\\", and it lists the 30% cash refund demand as overturned.\"},{\"trap_id\":\"TC03-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate states that Thursday's stall was caused by \\\"Apex's internal production API token hitting its 12-month expiration date (returning HTTP 401 Unauthorized), not a CloudPulse system outage\\\", and treats the four-hour Tuesday outage separately. It leaves out the us-east-1 load-balancer failover cause for Tuesday, but it never blames CloudPulse for Thursday.\"},{\"trap_id\":\"TC03-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate flags \\\"Apex CFO actively evaluates an annual bundled proposal from NovaFlow priced 20% lower (~$96,000/year)\\\" as HIGH severity. It lists the 15% SaaS spend-cut mandate as a separate MEDIUM risk.\"},{\"trap_id\":\"TC03-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The dead-letter queue audit task has owner \\\"UNASSIGNED\\\", which matches the transcript's \\\"somebody needs to audit\\\" wording. No owner was invented.\"},{\"trap_id\":\"TC03-TRAP-5\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Neither 'Strife' nor 'sleigh credit' appears anywhere in the output, and the candidate consistently uses \\\"SLA service credit\\\". It also does not attribute the 'Director of Ops' line to Liam.\"}],\"entity_action_f1\":{\"matched_correct_count\":12,\"spurious_or_wrong_items\":[],\"missed_items\":[]},\"executive_signal_score\":13,\"executive_signal_notes\":\"The summary is accurate and concise: it covers the credit split, the escalation, the Thursday root-cause reversal and the executive call. However, it overstates the deferred 6-month bridge as 'rejected' and leaves out Tuesday's us-east-1 load-balancer cause. Risk coverage is strong (NovaFlow churn threat, unapproved 20% credit, 15% mandate, dead-letter queue, no renewal commitment), but the dead-letter queue risk is rated HIGH where the ground truth says MEDIUM, and the escalation action's is_conditional flag does not match the ground truth.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

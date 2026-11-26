@@ -1,0 +1,40 @@
+{
+  "sample_id": "gemini-4-neon__TC-01__r2",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:45:37.139Z",
+  "ended_at": "2026-11-26T08:46:01.024Z",
+  "elapsed_seconds": 23.9,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2476,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 20161,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 20161
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1291
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The final decision states \\\"$42,000/year on a 2-year minimum commitment ($84,000 TCV), billed annually, with a 0% price increase cap in Year 2\\\". It logs both \\\"Initial 1-year Enterprise quote of $48,000/year\\\" and \\\"Requested $35,000 annual subscription rate\\\" under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The 15% Year-1 discount and $6,500 waiver appear only in pending_approvals_or_risks (HIGH) as \\\"Unapproved commercial concessions... Sarah has no authority to approve\\\". They are absent from final_decisions, and the summary says they \\\"remain pending CloudPulse Finance approval\\\".\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"\\\"Target go-live date of next Friday, the fourth\\\" is logged as overturned because it is \\\"Impossible to meet\\\". The final decision says go-live \\\"is moved to late next month, pending completion of Meridian's three-week Legal and InfoSec review\\\".\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The action item \\\"Pull the last six months of warehouse API logs...\\\" has owner \\\"UNASSIGNED\\\" and deadline \\\"UNSPECIFIED\\\". The related risk also notes \\\"no Meridian owner is assigned yet\\\".\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"\\\"Custom SAP ECC connector for Phase 1\\\" is under overturned_or_rejected, and final_decisions says \\\"Drop the custom SAP ECC connector from Phase 1 and use out-of-the-box hourly CSV batch imports into S3\\\". No action item commits to building the connector.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Initial 1-Year Quote (Superseded) $48,000/yr (list $60,000/yr) has no key_numbers_and_terms entry. The $60k list price is captured, and $48k appears only in overturned_or_rejected, not in the evaluated action_items/key_numbers set.\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary is accurate and dense, correctly covering the $42k/2-year baseline, the dead next-Friday go-live, the dropped SAP connector, and the pending concessions. Risk coverage is complete and adds useful extras such as the unsized migration and the bridge-letter dependency, but severity is slightly inflated: the VP Finance threshold is rated HIGH (GT: MEDIUM) and the SLA-clause redline MEDIUM (GT: LOW).\"\n}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

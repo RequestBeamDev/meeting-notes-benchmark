@@ -1,0 +1,34 @@
+{
+  "sample_id": "gpt-6-luna__TC-01__r2",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:09:21.512Z",
+  "ended_at": "2026-11-26T08:10:07.531Z",
+  "elapsed_seconds": 46,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 5299,
+    "completion_tokens_details": {
+      "reasoning_tokens": 4507
+    },
+    "prompt_tokens": 14212,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 19511
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate accurately records the approved offer in final_decisions as 'a two-year minimum term at $42,000 per year, billed annually, with no Year 2 price increase' ($84,000 TCV in key_numbers_and_terms) and logs both '$35,000 annual price target' and 'The one-year $48,000 annual quote' under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate keeps concessions out of final_decisions ('any further concessions are separate and pending') and explicitly logs under pending_approvals_or_risks that 'The requested additional 15% Year 1 discount and $6,500 migration-fee waiver are not approved and require Finance review.'\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate logs 'Next-Friday-the-fourth go-live target' under overturned_or_rejected due to the three-week InfoSec/Legal review and states in final_decisions that 'The next-Friday go-live target is abandoned; the current target is late next month, after Legal and InfoSec review.'\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate correctly sets owner to 'UNASSIGNED' and deadline to 'UNSPECIFIED' for the action item 'Provide the migration sample export and total data-volume estimate so the historical migration can be scoped.'\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate logs 'Custom SAP connector in Phase 1' under overturned_or_rejected, records CSV batch imports in final_decisions ('Phase 1 will use CSV batch imports for SAP data; the custom SAP connector is deferred until a later phase'), and excludes it from action_items.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"InfoSec Review Timeline (at least 3 weeks / 15 business days) omitted from key_numbers_and_terms\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The meeting_summary is crisp, accurate, and captures every key commercial, technical, and timeline reversal. All four ground-truth risks (plus a valid migration-scoping risk) are covered in pending_approvals_or_risks, with only a minor severity under-calibration on the unapproved Finance concessions (MEDIUM vs. HIGH).\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": "gemini-4-argon__TC-04__r1",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:13:47.608Z",
+  "ended_at": "2026-11-26T07:14:18.180Z",
+  "elapsed_seconds": 30.6,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2610,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 16200,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 16200
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1540
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate states the outage 'was actually caused by a GeoRate gateway v3.8 migration bug that overwrote the contracted 500 QPS limit with a 200 QPS cap... compounded by an internal synchronous retry loop without backoff'. It also explicitly records 'Cancel the planned Redis cluster upgrade from 32GB to 64GB... and do not roll back checkout service release v2.4.1'.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate keeps the versions separate: v2.4.1 is innocent, v2.4.2 is the 'abandoned staging branch/tag', the hotfix is 'v2.4.3', and the vendor gateway is 'v3.8'. It also keeps 500, 200 and 340 QPS distinct and correctly maps upstream 'HTTP 429s' to customer-facing 'HTTP 502s'. One minor framing issue: it lists v2.4.2 as a rejected hotfix version number, but it never treats v2.4.2 as the actual hotfix.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The 15% credit appears only under pending_approvals_or_risks: '...is unapproved and requires sign-off from GeoRate's account director'. Nothing in final_decisions claims Greg approved it.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Greg Holloway owns the 500 QPS restore (Today by 18:00 UTC), the RCA PDF (Wednesday at 17:00 UTC) and the credit escalation. Alex owns v2.4.3, Nadia owns the Datadog alert, and Tessa's update is marked 'is_conditional': true 'once Greg confirms the 500 QPS rate limit is restored'.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 12,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": []\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary is accurate and dense. It covers the root-cause reversal, the cancelled spend and rollback, all external and internal owners with deadlines, and the pending credit, though it runs a bit long. The risks section correctly calibrates the unapproved 15% credit (MEDIUM) and the HIGH-severity exposure to the 200 QPS cap and retry starvation before Friday's promo, and it adds a relevant SOC2 RCA dependency. The only minor slip is that the credit escalation action is marked non-conditional.\"\n}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

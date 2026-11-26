@@ -1,0 +1,45 @@
+{
+  "sample_id": "gemini-4-argon__TC-01__r3",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:33:08.128Z",
+  "ended_at": "2026-11-26T09:33:29.014Z",
+  "elapsed_seconds": 20.9,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 11801,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 808,
+    "output_tokens_details": {
+      "reasoning_tokens": 108
+    },
+    "total_tokens": 12609
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The baseline is a “2-year minimum commitment billed annually at $42,000/year ($84,000 TCV) with a 0% Year 2 price uplift cap.” The candidate marks the $48,000 quote as “superseded by the 2-year $42,000/year baseline offer” and the $35,000 counteroffer as “Rejected by Sarah.”\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The risk entry says the “extra 15% Year 1 discount (lowering Year 1 to $35,700) and complete waiver of the $6,500 historical data migration fee requires CloudPulse Finance approval, with no promises given.” Neither concession is recorded as granted.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate explicitly says “next Friday the fourth is dead” and records the new target as “late next month once Legal and InfoSec clear the three-week review.”\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The task to pull “the last six months of legacy Splunk warehouse API/incident logs” has owner “UNASSIGNED” and deadline “UNSPECIFIED.”\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The final decision says to “Drop the custom SAP ECC RFC/middleware connector from Phase 1 and use automated hourly CSV batch exports via an S3 bucket instead.” The connector is also listed as “Dropped for Phase 1,” with no build action assigned.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [\n      \"Sarah’s action makes Finance’s verdict an unconditional Wednesday 5 PM Eastern deliverable alongside the draft Order Form. Her quoted commitment qualifies the verdict with “once I have it.”\"\n    ],\n    \"missed_items\": [\n      \"Sarah’s two delivery obligations have different timing: send the baseline draft by Wednesday 5 PM Eastern without waiting for Finance, then communicate the concession decision when available.\"\n    ]\n  },\n  \"executive_signal_score\": 13,\n  \"executive_signal_notes\": \"The summary clearly separates baseline pricing from concessions, but conflates the late-next-month go-live target with the mid-December signing estimate. The risks cover all four ground-truth issues at the correct severities, but the candidate implies a Year 1 discount could remove the VP Finance approval requirement even though Year 2 remains at $42,000.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

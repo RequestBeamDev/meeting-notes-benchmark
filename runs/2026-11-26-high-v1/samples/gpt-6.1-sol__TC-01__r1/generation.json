@@ -1,0 +1,20 @@
+{
+  "sample_id": "gpt-6.1-sol__TC-01__r1",
+  "model_id": "gpt-6.1-sol",
+  "case_id": "TC-01",
+  "repetition": 1,
+  "family": "GPT",
+  "phase": "generation",
+  "state": "transport_error",
+  "high_requested": true,
+  "started_at": "2026-11-26T01:33:19.351Z",
+  "ended_at": "2026-11-26T01:33:19.355Z",
+  "elapsed_seconds": 0,
+  "request_params": {
+    "model": "gpt-6.1-sol",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 16384
+  }
+}

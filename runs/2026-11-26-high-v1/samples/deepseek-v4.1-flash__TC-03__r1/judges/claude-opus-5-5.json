@@ -1,0 +1,40 @@
+{
+  "sample_id": "deepseek-v4.1-flash__TC-03__r1",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T06:59:44.588Z",
+  "ended_at": "2026-11-26T07:00:16.086Z",
+  "elapsed_seconds": 31.5,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 3291,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 15678,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 15678
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 2036
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate states the remedy is 'fixed at the MSA Section 8.2 automatic 10% of monthly fee ($1,000), issued as a service credit ... rather than a cash refund' and that the extra 20% ($2,000) is 'unapproved and sits with CloudPulse's VP of Finance; Jordan gave no guarantee'. The 30% cash ask is listed as rejected.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate separates 'Tuesday's four-hour us-east-1 load-balancer outage' from Thursday, which was 'conclusively traced to Apex's own expired production API token returning HTTP 401 (CloudPulse was up 100%)'. It also lists the initial blame on CloudPulse as overturned.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate flags as HIGH an 'Active competitive churn risk: Apex's CFO is reviewing a NovaFlow annual bundle proposal roughly 20% below the current $120,000 contract (~$96,000/year)'. It also captures the 'CFO-level mandate ... to cut SaaS spend by 15%' as a separate risk.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The dead-letter queue task ('Export the ~140 failed event IDs ...') has owner 'UNASSIGNED', and the risk notes 'no internal owner has been assigned to the audit'. No owner was invented, though the task is reframed around the export step.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": false,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"ASR_ERROR\",\n      \"reason\": \"Stripe and SLA are handled cleanly, with no 'Strife' or 'sleigh credit' terms. However, the candidate accepted the misattributed 00:07:42 line and created the action 'Tell his VP that Thursday's six-hour freeze was Apex's own expired API token' with owner 'Liam O'Connor', when that line belongs to Rachel Kim.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 12,\n    \"spurious_or_wrong_items\": [\n      \"Action item 'Tell his VP that Thursday's six-hour freeze was Apex's own expired API token' is assigned to Liam O'Connor, but it comes from a misattributed speaker line that belongs to Rachel Kim (wrong owner).\"\n    ],\n    \"missed_items\": []\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary is accurate, dense and clear: it covers the 10% vs. extra 20% credit split, the Tuesday/Thursday root-cause separation, the NovaFlow threat and the deferred renewal. The risk section covers every ground-truth risk plus the 15% SaaS mandate and the unsecured renewal, but it rates the dead-letter audit HIGH rather than MEDIUM and oddly lists the dropped-orders concern as 'overturned' even though the audit is still open.\"\n}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

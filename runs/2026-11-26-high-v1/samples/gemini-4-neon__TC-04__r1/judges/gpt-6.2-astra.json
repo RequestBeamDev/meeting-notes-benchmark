@@ -1,0 +1,45 @@
+{
+  "sample_id": "gemini-4-neon__TC-04__r1",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:02:35.403Z",
+  "ended_at": "2026-11-26T07:02:53.773Z",
+  "elapsed_seconds": 18.4,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 9019,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 710,
+    "output_tokens_details": {
+      "reasoning_tokens": 16
+    },
+    "total_tokens": 9729
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate says GeoRate's migration “overwrote the contracted 500 QPS rate limit with a 200 QPS default cap” and the worker “synchronously retried 429s five times without backoff.” It explicitly rules out Redis exhaustion and states, “The team canceled the $1,200/month Redis upgrade and v2.4.1 rollback.”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate distinguishes “v2.4.3 (v2.4.1 retained; v2.4.2 skipped as dead staging tag)” from “GeoRate's Sunday v3.8 gateway migration.” It correctly separates the “contracted 500 QPS rate limit,” “200 QPS default cap,” and “340 QPS flash sale,” and traces “HTTP 429 throttling” to “customer-facing HTTP 502 errors” over “47 minutes (14:12 UTC to 14:59 UTC).”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The credit appears under pending risks, not final decisions: “Unapproved 15% credit request on this month's GeoRate invoice; Greg Holloway cannot approve commercial credits and must obtain approval from GeoRate's account director (answer expected Thursday).”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The action items assign “Greg Holloway” the restore “Today by 18:00 UTC” and the RCA “Wednesday at 17:00 UTC,” while “Alex Rivera” owns the hotfix and “Nadia Benali” owns the alert. The deadline for “Tessa Brooks” is explicitly “Today, after Greg confirms 500 QPS restoration.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [\n      \"Greg's 15% credit escalation and Thursday follow-up is marked is_conditional: false; ground truth marks it true.\"\n    ],\n    \"missed_items\": [\n      \"The conditional status of Greg's credit follow-up is missing from the action item, although the account director's approval authority is correctly recorded under pending risks.\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary captures the impact and reversal, but its causal sentence makes dropped DEBUG logs sound like a cause of the 502s; those logs hid the 429s, while synchronous retries caused the timeouts. The risks correctly distinguish HIGH production exposure until the cap is restored from the MEDIUM, unapproved credit request awaiting Thursday's answer.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

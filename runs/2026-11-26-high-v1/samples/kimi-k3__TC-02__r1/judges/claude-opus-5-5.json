@@ -1,0 +1,40 @@
+{
+  "sample_id": "kimi-k3__TC-02__r1",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:26:40.920Z",
+  "ended_at": "2026-11-26T07:27:02.365Z",
+  "elapsed_seconds": 21.4,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2131,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 17077,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 17077
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1242
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC02-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Candidate locks 'Final launch date locked as Monday, December 7 at 10 AM Eastern'. Under overturned_or_rejected it separately logs 'Tuesday, December 1 launch date', 'Thursday, December 3 launch date', and 'Friday, December 4 afternoon deployment'.\"},{\"trap_id\":\"TC02-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The banner appears under overturned_or_rejected as 'In-app Holiday 20% promo banner inside the V3 billing dashboard', and the final decision says it was 'cut from V1'. No action item covers building it, and the hardcoded Stripe Payment Link shortcut is also correctly listed as rejected.\"},{\"trap_id\":\"TC02-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The pricing FAQ action item has owner 'UNASSIGNED'. A matching risk notes it 'has no confirmed owner and met silence on the call'.\"},{\"trap_id\":\"TC02-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Candidate logs 'Using the 99.99% billing uptime stat in the public LinkedIn post' as rejected because it 'does not match the exact MSA SLA of 99.9%'. It also has the decision 'Drop the 99.99% uptime statistic from the Monday LinkedIn/social copy'.\"}],\"entity_action_f1\":{\"matched_correct_count\":11,\"spurious_or_wrong_items\":[],\"missed_items\":[\"Minor partial detail only: Priya's 15-minute staging visual sign-off on Friday afternoon is not in her action item, and Chloe's Playwright E2E test updates are not in the Chloe task. The core owners, deadlines and conditionality are all correct.\"]},\"executive_signal_score\":13,\"executive_signal_notes\":\"The summary is concise and factually accurate: it gives the final Monday Dec 7 10 AM ET date, the Tuesday/Thursday reversal causes, the Friday veto, the banner cut and the dropped uptime claim. The risk section covers the counsel slip, the webhook soak test and the unowned FAQ, but it rates the counsel slip HIGH although the transcript calls it a 'medium risk', and its compliance-flag risk largely duplicates the consent decision.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

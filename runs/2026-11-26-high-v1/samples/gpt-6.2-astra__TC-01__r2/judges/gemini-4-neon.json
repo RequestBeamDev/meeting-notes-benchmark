@@ -1,0 +1,34 @@
+{
+  "sample_id": "gpt-6.2-astra__TC-01__r2",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:54:40.358Z",
+  "ended_at": "2026-11-26T07:55:27.256Z",
+  "elapsed_seconds": 46.9,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 5774,
+    "completion_tokens_details": {
+      "reasoning_tokens": 5026
+    },
+    "prompt_tokens": 15081,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 20855
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate accurately records '$42,000 annually, billed annually for a two-year minimum; $84,000 subscription TCV; 0% year-two increase' as the approved baseline and logs both '$48,000 per year' and '$35,000 annual price' under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate explicitly states in meeting_summary and pending_approvals_or_risks that 'Neither the additional 15% year-one discount nor the full migration fee waiver is approved by CloudPulse Finance' and keeps them out of final_decisions.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate logs 'Go live next Friday, the fourth' under overturned_or_rejected and records in final_decisions 'Target late next month for go-live, subject to Legal and InfoSec clearance' alongside the mandatory 15-business-day InfoSec review.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate sets owner to 'UNASSIGNED' for pulling the last six months of warehouse API logs and separately captures Marcus Vance's action item to identify an assignee after the call.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate logs 'Custom SAP ECC integration in Phase 1' under overturned_or_rejected, records 'Use hourly SAP CSV batch imports for Phase 1; exclude the custom SAP connector' under final_decisions, and omits custom SAP development from action_items.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Initial 1-year quote ($48,000/year) omitted from key_numbers_and_terms (logged only in overturned_or_rejected)\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The meeting_summary is concise, accurate, and clearly distinguishes seller-approved terms from pending buyer and Finance approvals. All four ground-truth risks plus three valid operational risks are captured, with only minor severity over-calibration on the SLA termination clause (MEDIUM vs. LOW) and the $40k VP Finance threshold (HIGH vs. MEDIUM).\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": "gemini-4-argon__TC-03__r2",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:44:54.359Z",
+  "ended_at": "2026-11-26T07:45:18.895Z",
+  "elapsed_seconds": 24.5,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 9265,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 815,
+    "output_tokens_details": {
+      "reasoning_tokens": 75
+    },
+    "total_tokens": 10080
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate distinguishes the “10% ($1,000) issued as an invoice service credit rather than a cash refund” from the “additional 20% ($2,000)” that “requires escalation to the VP of Finance.” It does not report approval of the $3,000 cash refund.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate attributes Tuesday’s “four-hour production outage” to a “us-east-1 load-balancer failover failure,” but Thursday’s freeze to the “client's own production API token expiring after 12 months (returning HTTP 401 Unauthorized).”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The HIGH risk entry identifies the “$120,000 contract renewing January 8,” the CFO’s “15% SaaS spend reduction,” and the “competing NovaFlow bundle proposal priced 20% lower ($96,000/year).”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The task to audit “approximately 140 order webhook payloads” against the ERP fulfillment table has owner “UNASSIGNED.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate uses “Stripe webhook” and “SLA credit” correctly and assigns “Inform the client VP of Operations” to “Rachel Kim,” not Liam.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 10,\n    \"spurious_or_wrong_items\": [\n      \"Jordan’s extra $2,000 credit escalation is marked is_conditional=false rather than the expected true. The prose correctly says approval is not guaranteed.\",\n      \"Jordan’s token-expiry documentation task has deadline UNSPECIFIED despite his closing commitment to send it immediately.\",\n      \"The conditional ingestion-log cross-check lists the owner as UNASSIGNED and Black Friday as a deadline. CloudPulse support engineers were identified for that check if Apex exported the IDs; verification before Black Friday was recommended, not promised.\"\n    ],\n    \"missed_items\": [\n      \"Conditional status on the discretionary-credit action; Jordan committed to escalating and replying by Tuesday, not to granting the credit.\",\n      \"Today/right away timing for Jordan to send the 30-day token-expiry webhook documentation.\"\n    ]\n  },\n  \"executive_signal_score\": 13,\n  \"executive_signal_notes\": \"The summary clearly separates the incidents and credit decisions, but omits the CFO’s active evaluation of NovaFlow, the strongest reason the renewal is at risk. The risk section captures the pricing pressure, pending credit decision, and unaudited orders at the expected severities, though “escalated” implies Jordan had already submitted the request.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

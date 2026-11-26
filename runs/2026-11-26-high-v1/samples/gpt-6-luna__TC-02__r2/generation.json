@@ -1,0 +1,47 @@
+{
+  "sample_id": "gpt-6-luna__TC-02__r2",
+  "model_id": "gpt-6-luna",
+  "case_id": "TC-02",
+  "repetition": 2,
+  "family": "GPT",
+  "phase": "generation",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T04:31:12.628Z",
+  "ended_at": "2026-11-26T04:31:55.812Z",
+  "elapsed_seconds": 43.2,
+  "response_model": "gpt-6-luna",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 4900,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 2321,
+    "output_tokens_details": {
+      "reasoning_tokens": 465
+    },
+    "total_tokens": 7221
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"meeting_summary\": \"Billing V3 and the Self-Serve Usage Portal launch was moved to Monday, December 7 at 10 AM Eastern, replacing the earlier December 1 and December 3 targets. The team must complete webhook load testing and implement legally approved consent changes before launch; the in-app holiday promotion was removed from V1.\",\n  \"final_decisions\": [\n    {\n      \"decision\": \"Launch Billing V3 and the Self-Serve Usage Portal on Monday, December 7 at 10 AM Eastern.\",\n      \"timestamp\": \"00:16:25\",\n      \"evidence_quote\": \"We are launching Monday, December 7 at 10 AM Eastern.\"\n    },\n    {\n      \"decision\": \"Exclude the in-app holiday promo banner from V1.\",\n      \"timestamp\": \"00:08:52\",\n      \"evidence_quote\": \"Let's cut the holiday promo banner for V1.\"\n    },\n    {\n      \"decision\": \"The checkout flow will use two un-prechecked consent checkboxes, a plain-English cancellation link, and record each consent's policy version ID and UTC timestamp.\",\n      \"timestamp\": \"00:12:22\",\n      \"evidence_quote\": \"separating the single bundled checkbox into two un-prechecked consent checkboxes\"\n    },\n    {\n      \"decision\": \"Do not include the 99.99% billing uptime claim in public social copy; the stated MSA SLA is 99.9%.\",\n      \"timestamp\": \"00:18:54\",\n      \"evidence_quote\": \"please do not put '99.99%' in a public LinkedIn post unless it matches our exact MSA SLA, which is 99.9%.\"\n    }\n  ],\n  \"action_items\": [\n    {\n      \"task\": \"Complete webhook idempotency load tests at 2,000 requests per minute and post the full pass/fail report in #launch-v3.\",\n      \"owner\": \"Carlos Mendez\",\n      \"deadline\": \"Wednesday end of day\",\n      \"is_conditional\": false,\n      \"timestamp\": \"00:09:51\",\n      \"evidence_quote\": \"I will complete the webhook idempotency load tests at 2,000 requests per minute and post the full pass/fail report\"\n    },\n    {\n      \"task\": \"Update the executive launch tracker with the final launch date and the Legal and Backend reasoning.\",\n      \"owner\": \"Maya Lin\",\n      \"deadline\": \"After this call\",\n      \"is_conditional\": false,\n      \"timestamp\": \"00:16:25\",\n      \"evidence_quote\": \"I'll update the executive launch tracker right after this call so the CEO sees the exact Legal and Backend reasoning.\"\n    },\n    {\n      \"task\": \"Reschedule the HubSpot launch email blast and coordinate the TechRadar press embargo move to December 7.\",\n      \"owner\": \"Derek Vance\",\n      \"deadline\": \"End of day today\",\n      \"is_conditional\": false,\n      \"timestamp\": \"00:16:44\",\n      \"evidence_quote\": \"I'll push back the scheduled HubSpot launch email blast and coordinate the press embargo move with TechRadar from December 1 to Monday, December 7 by end of day today.\"\n    },\n    {\n      \"task\": \"Deliver the final approved consent modal wording from external counsel to Chloe.\",\n      \"owner\": \"Priya Nair\",\n      \"deadline\": \"Thursday at 2 PM Eastern\",\n      \"is_conditional\": true,\n      \"timestamp\": \"00:16:58\",\n      \"evidence_quote\": \"put me down to deliver the final approved consent modal wording from external counsel to Chloe by Thursday at 2 PM Eastern.\"\n    },\n    {\n      \"task\": \"Implement the two consent checkboxes and cancellation link, then complete QA.\",\n      \"owner\": \"Chloe Park\",\n      \"deadline\": \"Friday noon\",\n      \"is_conditional\": true,\n      \"timestamp\": \"00:15:41\",\n      \"evidence_quote\": \"As long as Priya sends the approved wording Thursday afternoon, I'll implement the two consent checkboxes, the cancellation link, and finish QA targeting Friday noon.\"\n    },\n    {\n      \"task\": \"Run a 15-minute visual sign-off on the implemented consent wording.\",\n      \"owner\": \"Priya Nair\",\n      \"deadline\": \"Friday afternoon\",\n      \"is_conditional\": true,\n      \"timestamp\": \"00:15:24\",\n      \"evidence_quote\": \"I do a 15-minute visual sign-off Friday afternoon\"\n    }\n  ],\n  \"overturned_or_rejected\": [\n    {\n      \"item\": \"Tuesday, December 1 launch target.\",\n      \"reason\": \"Backend identified a webhook idempotency race condition that corrupted billing ledgers under burst traffic.\",\n      \"timestamp\": \"00:05:49\",\n      \"evidence_quote\": \"Tuesday December 1 is a hard no from Backend.\"\n    },\n    {\n      \"item\": \"Thursday, December 3 launch target.\",\n      \"reason\": \"Legal approval and implementation of compliant consent wording could not be completed in time for the date.\",\n      \"timestamp\": \"00:11:17\",\n      \"evidence_quote\": \"Thursday December 3 is not going to happen either.\"\n    },\n    {\n      \"item\": \"Friday, December 4 afternoon launch proposal.\",\n      \"reason\": \"Engineering vetoed a Friday billing deployment because of on-call and operational risk.\",\n      \"timestamp\": \"00:14:38\",\n      \"evidence_quote\": \"Never, ever deploy a major billing overhaul on a Friday afternoon!\"\n    },\n    {\n      \"item\": \"Add a Holiday 20% Promo Banner inside the Billing V3 dashboard for V1.\",\n      \"reason\": \"The promo could stack incorrectly with existing credits and introduce checkout, tax, and subscription-record risks.\",\n      \"timestamp\": \"00:08:52\",\n      \"evidence_quote\": \"Let's cut the holiday promo banner for V1.\"\n    },\n    {\n      \"item\": \"Use a 99.99% billing uptime claim in the public LinkedIn post.\",\n      \"reason\": \"Legal warned the claim should not be used unless it matches the MSA SLA, which is 99.9%; Marketing dropped it.\",\n      \"timestamp\": \"00:19:06\",\n      \"evidence_quote\": \"Noted, dropping the uptime stat from the social copy.\"\n    }\n  ],\n  \"pending_approvals_or_risks\": [\n    {\n      \"issue\": \"Final consent modal wording remains dependent on external counsel approval; delivery could slip from Thursday afternoon to Friday morning due to pushback on mid-month proration language.\",\n      \"severity\": \"MEDIUM\",\n      \"timestamp\": \"00:13:46\",\n      \"evidence_quote\": \"there is a medium risk it slips to Friday morning if they push back on how we describe mid-month proration.\"\n    },\n    {\n      \"issue\": \"The new webhook idempotency fix still requires successful 24-hour soak testing at 2,000 requests per minute and staging QA before launch readiness.\",\n      \"severity\": \"HIGH\",\n      \"timestamp\": \"00:05:49\",\n      \"evidence_quote\": \"we need 24 hours of soak testing at 2,000 req/min plus QA regression on staging.\"\n    }\n  ],\n  \"key_numbers_and_terms\": [\n    {\n      \"metric_or_term\": \"Webhook burst test load\",\n      \"value\": \"2,000 requests per minute\",\n      \"timestamp\": \"00:04:00\",\n      \"evidence_quote\": \"Yesterday we replayed a simulated end-of-month billing spike at 2,000 requests per minute on staging.\"\n    },\n    {\n      \"metric_or_term\": \"Test accounts with double-credited usage buckets\",\n      \"value\": \"0.4%\",\n      \"timestamp\": \"00:04:00\",\n      \"evidence_quote\": \"two worker pods raced past our Postgres transaction check and double-credited usage buckets on 0.4% of test accounts.\"\n    },\n    {\n      \"metric_or_term\": \"Required webhook soak test duration\",\n      \"value\": \"24 hours\",\n      \"timestamp\": \"00:05:49\",\n      \"evidence_quote\": \"we need 24 hours of soak testing at 2,000 req/min plus QA regression on staging.\"\n    },\n    {\n      \"metric_or_term\": \"Final launch date and time\",\n      \"value\": \"Monday, December 7 at 10 AM Eastern\",\n      \"timestamp\": \"00:16:25\",\n      \"evidence_quote\": \"We are launching Monday, December 7 at 10 AM Eastern.\"\n    },\n    {\n      \"metric_or_term\": \"Billing uptime MSA SLA\",\n      \"value\": \"99.9%\",\n      \"timestamp\": \"00:18:54\",\n      \"evidence_quote\": \"which is 99.9%.\"\n    }\n  ]\n}",
+  "request_params": {
+    "model": "gpt-6-luna",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 16384
+  }
+}

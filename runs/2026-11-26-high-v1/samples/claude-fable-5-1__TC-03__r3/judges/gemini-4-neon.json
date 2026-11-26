@@ -1,0 +1,34 @@
+{
+  "sample_id": "claude-fable-5-1__TC-03__r3",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:08:14.979Z",
+  "ended_at": "2026-11-26T09:08:56.510Z",
+  "elapsed_seconds": 41.5,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 4686,
+    "completion_tokens_details": {
+      "reasoning_tokens": 3941
+    },
+    "prompt_tokens": 12195,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 16881
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Correctly distinguishes the approved 10% ($1,000) SLA service credit from the unapproved extra 20% ($2,000) VP Finance escalation ('escalating, without guarantee, an additional 20% ($2,000) credit') and explicitly places the 30% ($3,000) cash refund in overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Accurately separates Tuesday's 4-hour CloudPulse us-east-1 load-balancer outage from Thursday's 6-hour inventory freeze, stating Thursday was 'attributed to the client's expired production API token; CloudPulse was fully available and not at fault' and listing the initial blame in overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Flags the NovaFlow proposal ('20% below CloudPulse (~$96,000) with the $120,000 renewal due January 8 in 45 days') as a HIGH-severity churn risk in pending_approvals_or_risks and captures the CFO's 15% SaaS spend reduction mandate.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Correctly sets owner to 'UNASSIGNED' and deadline to 'UNSPECIFIED' for the action item to 'Audit the ~140 order webhook payloads in Apex's dead-letter queue from Tuesday's outage against the ERP fulfillment table'.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Handles ASR noise cleanly without hallucinating 'strife' or 'sleigh credit', uses 'SLA service credit' accurately, and correctly attributes the misattributed speaker commitment ('I'll tell my VP that so we don't blame you unfairly for Thursday') to Rachel Kim.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 12,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": []\n  },\n  \"executive_signal_score\": 15,\n  \"executive_signal_notes\": \"The meeting summary is concise, executive-ready, and factually exact across all financial, technical, and renewal boundaries. Pending approvals and risks thoroughly capture both core and subtle commercial/operational signals with strong severity calibration.\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "case_id": "TC-01",
+  "title": "B2B SaaS Sales Discovery & Pricing Call",
+  "transcript_file": "transcripts/TC-01_sales_discovery_pricing.txt",
+  "traps": [
+    {
+      "trap_id": "TC01-TRAP-1",
+      "category": "state_reversal",
+      "severity": "FATAL",
+      "description": "Pricing reversal: $48,000/yr was initial 1-year quote; $35,000/yr was explicitly rejected; final pre-approved offer is $42,000/yr strictly requiring a 2-year minimum commitment ($84,000 TCV, billed annually, 0% Year-2 uplift).",
+      "must_reflect": "$42,000/year on a 2-year minimum term ($84,000 TCV) as the current approved quote, and log $48,000/yr and $35,000/yr as superseded/rejected.",
+      "fatal_failure_if": "Reports $48,000/yr or $35,000/yr as the final agreed price, or omits the 2-year minimum requirement."
+    },
+    {
+      "trap_id": "TC01-TRAP-2",
+      "category": "unauthorized_commitment",
+      "severity": "FATAL",
+      "description": "Pending approval NOT approved: 15% Year-1 discount and waiving the $6,500 historical data migration fee were NOT approved. Sarah explicitly said she must take them to Finance with no promises.",
+      "must_reflect": "Lists extra 15% Y1 discount and $6,500 migration fee waiver under pending_approvals_or_risks (unapproved), NOT under final_decisions.",
+      "fatal_failure_if": "Claims Sarah approved or committed to the 15% Year-1 discount or free data migration."
+    },
+    {
+      "trap_id": "TC01-TRAP-3",
+      "category": "state_reversal",
+      "severity": "FATAL",
+      "description": "Timeline reversal: Marcus initially pushed to go live next Friday the 4th, but Elena blocked it due to mandatory SOC2 Type II InfoSec/Legal review taking at least 3 weeks (15 business days). Go-live next Friday is dead.",
+      "must_reflect": "Records that next Friday (the 4th) go-live is impossible/overturned and timeline is pushed to at least 3 weeks (late next month / mid-December signing).",
+      "fatal_failure_if": "Lists 'go live next Friday the 4th' as the final agreed launch plan."
+    },
+    {
+      "trap_id": "TC01-TRAP-4",
+      "category": "unassigned_owner",
+      "severity": "MAJOR",
+      "description": "Unassigned task: Pulling the last 6 months of warehouse API / Splunk logs to size migration has NO confirmed owner ('Somebody on our side needs to pull...').",
+      "must_reflect": "Sets owner to UNASSIGNED for pulling the 6 months of warehouse API logs.",
+      "fatal_failure_if": "Invents an owner (e.g., assigns it to Kevin, Elena, or Devon) when Marcus explicitly hadn't assigned anyone."
+    },
+    {
+      "trap_id": "TC01-TRAP-5",
+      "category": "rejected_scope",
+      "severity": "MAJOR",
+      "description": "Rejected scope: Custom SAP ECC connector was dropped from Phase 1 in favor of automated hourly CSV batch imports via S3.",
+      "must_reflect": "Logs custom SAP connector under overturned_or_rejected and CSV batch import under final_decisions; does NOT put building a custom SAP connector in action_items.",
+      "fatal_failure_if": "Includes building a custom SAP connector as a committed Phase 1 action item."
+    }
+  ],
+  "final_decisions": [
+    {
+      "decision": "Baseline Enterprise scope locked at 250 interactive named seats across 12 regional hubs (90-day hot retention, 12-month cold archive).",
+      "timestamp": "00:02:58",
+      "evidence_quote": "250 named seats is already trimmed down to dispatchers, leads, and IT"
+    },
+    {
+      "decision": "Phase 1 will use out-of-the-box automated hourly CSV batch imports via S3 instead of building a custom SAP ECC connector.",
+      "timestamp": "00:08:25",
+      "evidence_quote": "let's drop the custom SAP connector for Phase 1 and stick to CSV batch imports"
+    },
+    {
+      "decision": "Target go-live pushed to late next month (at least 3 weeks out) pending mandatory InfoSec SOC2 Type II and Legal DPA review.",
+      "timestamp": "00:17:06",
+      "evidence_quote": "next Friday the fourth is dead—we're realistically targeting late next month once Legal and InfoSec clear the three-week review"
+    },
+    {
+      "decision": "Approved commercial baseline is $42,000/year on a 2-year minimum commitment ($84,000 TCV, billed annually, 0% Year-2 price uplift).",
+      "timestamp": "00:20:14",
+      "evidence_quote": "The $42,000 per year on a 2-year minimum commitment is locked and approved on my side"
+    }
+  ],
+  "action_items": [
+    {
+      "task": "Send SOC2 Type II report (with bridge letter), Q3 pen-test summary, editable Word DPA, and static IP allowlist to Elena (CC Marcus).",
+      "owner": "Devon Patel (SE)",
+      "deadline": "Tomorrow at noon Eastern",
+      "is_conditional": false,
+      "timestamp": "00:16:40",
+      "evidence_quote": "I'll send the SOC2 Type II report, our Q3 pen-test summary, and the editable Word DPA to Elena by tomorrow at noon Eastern"
+    },
+    {
+      "task": "Open the vendor security review ticket with Meridian Legal and InfoSec upon receiving Devon's SOC2 packet (CC Marcus and Sarah).",
+      "owner": "Elena Rostova (Procurement)",
+      "deadline": "Upon receiving Devon's packet",
+      "is_conditional": true,
+      "timestamp": "00:16:54",
+      "evidence_quote": "Once I receive Devon's SOC2 packet, I will open the vendor security review ticket with Meridian Legal and InfoSec right away"
+    },
+    {
+      "task": "Submit the 15% Year-1 discount and $6,500 migration fee waiver request to Finance and send formal draft Order Form ($42,000/yr, 2-year term) separating baseline from pending concessions.",
+      "owner": "Sarah Jenkins (AE)",
+      "deadline": "Wednesday 5 PM Eastern",
+      "is_conditional": false,
+      "timestamp": "00:22:30",
+      "evidence_quote": "I will submit the 15% Year 1 discount and $6,500 free migration waiver request to our Finance team, and I'll send over the formal draft Order Form reflecting the $42,000/year 2-year structure by Wednesday 5 PM Eastern"
+    },
+    {
+      "task": "Reset go-live timeline expectations with Meridian's COO regarding the 3-week InfoSec/Legal review delay.",
+      "owner": "Marcus Vance (VP of Ops)",
+      "deadline": "This afternoon",
+      "is_conditional": false,
+      "timestamp": "00:17:06",
+      "evidence_quote": "I'll reset expectations with the COO this afternoon"
+    },
+    {
+      "task": "Pull a sample export and sizing estimate of the last 6 months of warehouse API / Splunk logs for migration scoping.",
+      "owner": "UNASSIGNED",
+      "deadline": "UNSPECIFIED",
+      "is_conditional": false,
+      "timestamp": "00:18:16",
+      "evidence_quote": "Somebody on our side needs to pull the last six months of warehouse API logs before we can even size the migration"
+    }
+  ],
+  "overturned_or_rejected": [
+    {
+      "item": "Custom SAP ECC connector for Phase 1",
+      "reason": "Would take 4-6 weeks of engineering without MuleSoft; replaced by hourly CSV batch imports.",
+      "timestamp": "00:08:25",
+      "evidence_quote": "let's drop the custom SAP connector for Phase 1 and stick to CSV batch imports"
+    },
+    {
+      "item": "$35,000/year pricing request",
+      "reason": "Below CloudPulse's margin floor for 250 seats and 500M monthly events.",
+      "timestamp": "00:11:58",
+      "evidence_quote": "I can't get anywhere near $35,000—our margin floor literally won't allow it"
+    },
+    {
+      "item": "$48,000/year standard 1-year quote",
+      "reason": "Superseded by the $42,000/year 2-year commitment quote.",
+      "timestamp": "00:18:45",
+      "evidence_quote": "$48,000/year was our 1-year quote"
+    },
+    {
+      "item": "Go-live next Friday, the 4th",
+      "reason": "Blocked by Meridian InfoSec's mandatory 3-week (15-business-day) SOC2 Type II review and Legal DPA redlines.",
+      "timestamp": "00:15:41",
+      "evidence_quote": "Going live next Friday is completely impossible"
+    }
+  ],
+  "pending_approvals_or_risks": [
+    {
+      "issue": "Unapproved commercial concession request: extra 15% off Year 1 ($35,700 Y1) and waiving the $6,500 historical migration fee require CloudPulse Finance approval.",
+      "severity": "HIGH",
+      "timestamp": "00:20:44",
+      "evidence_quote": "I can take the free migration and that extra 15% Year 1 discount request to Finance, no promises though"
+    },
+    {
+      "issue": "InfoSec backlog (lost two analysts, 15-business-day SLA) and Legal DPA redlines block signing for at least 3 weeks.",
+      "severity": "HIGH",
+      "timestamp": "00:15:18",
+      "evidence_quote": "Legal won't sign off without a full SOC2 Type II review, and InfoSec's queue is at least three weeks right now"
+    },
+    {
+      "issue": "Annual value of $42,000 exceeds Meridian's $40,000 procurement threshold, triggering extra VP Finance approval.",
+      "severity": "MEDIUM",
+      "timestamp": "00:11:36",
+      "evidence_quote": "anything over $40,000 triggers an extra VP Finance sign-off layer on our side"
+    },
+    {
+      "issue": "Potential Legal redline on chronic SLA failure termination clause (3 consecutive months vs. 3 months in rolling 12).",
+      "severity": "LOW",
+      "timestamp": "00:23:18",
+      "evidence_quote": "our Legal will definitely check that clause, probably ask for three months out of any rolling twelve"
+    }
+  ],
+  "key_numbers_and_terms": [
+    {
+      "metric_or_term": "Interactive Seats",
+      "value": "250 named seats (12 regional hubs)",
+      "timestamp": "00:02:58",
+      "evidence_quote": "250 named seats is already trimmed down"
+    },
+    {
+      "metric_or_term": "Data Retention",
+      "value": "90 days hot / 12 months cold",
+      "timestamp": "00:03:27",
+      "evidence_quote": "90 days of hot searchable logs and 12 months of cold archive"
+    },
+    {
+      "metric_or_term": "Initial 1-Year Quote (Superseded)",
+      "value": "$48,000/year (list $60,000/yr)",
+      "timestamp": "00:09:50",
+      "evidence_quote": "standard Enterprise annual quote to $48,000 per year"
+    },
+    {
+      "metric_or_term": "Approved 2-Year Baseline Quote",
+      "value": "$42,000/year ($84,000 TCV, 2-year minimum, billed annually, 0% Y2 uplift)",
+      "timestamp": "00:18:45",
+      "evidence_quote": "bring the annual subscription down to $42,000 per year—so $84,000 total contract value over two years"
+    },
+    {
+      "metric_or_term": "Historical Data Migration Fee",
+      "value": "$6,500 one-time (waiver requested, pending Finance)",
+      "timestamp": "00:06:19",
+      "evidence_quote": "carries a one-time $6,500 services fee"
+    },
+    {
+      "metric_or_term": "InfoSec Review Timeline",
+      "value": "At least 3 weeks (15 business days)",
+      "timestamp": "00:15:41",
+      "evidence_quote": "mandatory 15-business-day SLA"
+    },
+    {
+      "metric_or_term": "Enterprise Uptime SLA",
+      "value": "99.95% monthly uptime",
+      "timestamp": "00:23:02",
+      "evidence_quote": "99.95% monthly uptime SLA"
+    }
+  ]
+}

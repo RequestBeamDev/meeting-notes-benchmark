@@ -1,0 +1,45 @@
+{
+  "sample_id": "gemini-3.8-flash__TC-03__r3",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:33:50.524Z",
+  "ended_at": "2026-11-26T09:34:18.872Z",
+  "elapsed_seconds": 28.3,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 8712,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 989,
+    "output_tokens_details": {
+      "reasoning_tokens": 164
+    },
+    "total_tokens": 9701
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate specifies a “10% ($1,000) SLA service credit applied toward Apex's December invoice” and says the extra $2,000 “remains unapproved with no guarantee of approval.” It lists the $3,000 cash refund as a demand, not a decision.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": false,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate correctly attributes Thursday's freeze to “Apex's internal production API token hitting its 12-month expiration date (returning HTTP 401 Unauthorized).” It identifies “CloudPulse's Tuesday incident” but omits the us-east-1 load-balancer failover failure, leaving the required root-cause split incomplete without reversing blame.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate rates churn HIGH because the CFO “actively evaluates an annual bundled proposal from NovaFlow priced 20% lower (~$96,000/year).” It also records the $120,000 baseline, the “15% reduction for next fiscal year,” and the 45-day renewal horizon.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate assigns “UNASSIGNED” to “Audit webhook dead-letter queue from Tuesday's outage” and identifies the volume as “140 order webhook payloads.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate uses “SLA service credit” and “order webhook payloads” without inventing a vendor or financial term. It does not attribute the Director of Ops remark to Liam.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 9,\n    \"spurious_or_wrong_items\": [\n      \"Finance escalation action: is_conditional is false rather than the required true; Jordan committed to seeking and reporting a decision, not obtaining approval.\",\n      \"Token-expiry documentation: deadline is UNSPECIFIED despite Jordan saying he was sending it right away.\",\n      \"Queue audit: “before Black Friday” is a verification target, not an assigned deadline.\",\n      \"Conditional ingestion-log cross-check: the offer is supported, but no “before Black Friday” deadline was committed for this separate step.\",\n      \"Afternoon slots: “next week” describes the proposed meeting times, not the deadline for emailing Rachel's EA.\",\n      \"“Escalated Discretionary Credit Request” implies submission was complete; Jordan committed to escalating it that day.\"\n    ],\n    \"missed_items\": [\n      \"Correct conditional status for the $2,000 VP Finance item.\",\n      \"Today/right-away timing for Jordan's documentation link.\",\n      \"Audit the 140 payloads against ERP fulfillment records, with no specified deadline; the candidate omits the ERP comparison and supplies a deadline.\"\n    ]\n  },\n  \"executive_signal_score\": 12,\n  \"executive_signal_notes\": \"The summary distinguishes approved credit from the pending request and separates the outages, but omits Tuesday's failover cause and makes the deferred bridge sound rejected. The risk list correctly prioritizes churn and Finance approval, but rates the unverified orders HIGH rather than MEDIUM and describes the escalation as already submitted.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

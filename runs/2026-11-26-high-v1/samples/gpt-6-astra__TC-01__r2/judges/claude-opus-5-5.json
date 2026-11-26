@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6-astra__TC-01__r2",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:24:15.221Z",
+  "ended_at": "2026-11-26T08:24:40.345Z",
+  "elapsed_seconds": 25.1,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2770,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 20387,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 20387
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1661
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Final decision states \\\"$42,000 per year for a two-year minimum term, billed annually, totaling $84,000 with no year-two price increase.\\\" $35,000 and the \\\"$48,000-per-year one-year quote as the active commercial baseline\\\" are both logged under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The 15% Y1 discount and $6,500 waiver are logged only as pending, HIGH severity: \\\"requests only; Sarah lacks approval authority and made no promise of acceptance.\\\" Key numbers also mark both \\\"not approved.\\\"\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate records \\\"Replace the next-Friday go-live target with a tentative target of late next month, contingent on Legal and InfoSec clearance\\\" and lists the Friday-the-4th go-live under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The log-pull action item has owner \\\"UNASSIGNED\\\" with the note \\\"execution ownership remains unassigned\\\". A risk entry also flags that \\\"no extraction owner was confirmed.\\\"\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"\\\"Custom SAP ECC connector in Phase 1\\\" is under overturned_or_rejected, and final_decisions state \\\"use hourly CSV batch imports instead\\\". No SAP connector build appears in action_items.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Initial superseded 1-year quote of $48,000/yr (list $60,000/yr) is absent from key_numbers_and_terms; $48K appears only under overturned_or_rejected, and the $60,000 list price is never captured.\"\n    ]\n  },\n  \"executive_signal_score\": 13,\n  \"executive_signal_notes\": \"The summary is concise and accurate on scope, SAP descoping, the $42K/2-yr baseline, unapproved concessions and the go-live reversal, though it omits the mid-December signing estimate. Risk coverage is excellent: all four GT risks appear, plus sharp catches like the 1.4M-events per-hub vs. across-three-hubs sizing inconsistency. Severity is slightly inflated on the VP Finance threshold (HIGH vs. MEDIUM) and the SLA termination redline (MEDIUM vs. LOW, which Sarah called not a dealbreaker).\"\n}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

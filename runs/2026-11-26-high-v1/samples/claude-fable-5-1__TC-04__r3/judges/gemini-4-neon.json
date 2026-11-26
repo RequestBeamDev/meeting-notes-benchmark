@@ -1,0 +1,34 @@
+{
+  "sample_id": "claude-fable-5-1__TC-04__r3",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:20:20.879Z",
+  "ended_at": "2026-11-26T09:21:12.600Z",
+  "elapsed_seconds": 51.7,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 5595,
+    "completion_tokens_details": {
+      "reasoning_tokens": 4938
+    },
+    "prompt_tokens": 12610,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 18205
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Correctly identifies GeoRate gateway v3.8 wiping the 500 QPS override to 200 QPS plus the internal synchronous 429 retry loop as root cause, and explicitly rejects Redis exhaustion, cancels the 64GB upgrade, and keeps v2.4.1.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Accurately separates v2.4.1 (innocent), v2.4.2 (skipped staging tag), v2.4.3 (hotfix), and v3.8 (GeoRate gateway), as well as 500/200/340 QPS, upstream HTTP 429 vs. customer-facing HTTP 502, and the 47-minute window (14:12–14:59 UTC).\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Correctly places the 15% invoice credit under pending_approvals_or_risks stating 'Greg cannot approve it and has only committed to escalate to the account director with an answer by Thursday', and omits it from final_decisions.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Assigns all external GeoRate deliverables to Greg Holloway and internal tasks to Alex Rivera, Nadia Benali, and Tessa Brooks, explicitly marking Tessa's customer update as is_conditional: true gated on Greg confirming the 500 QPS restore.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 12,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": []\n  },\n  \"executive_signal_score\": 15,\n  \"executive_signal_notes\": \"The meeting_summary concisely and accurately captures the root-cause reversal, cancellations, cross-org follow-ups, and unapproved credit. pending_approvals_or_risks matches ground-truth severities on the ongoing 200 QPS exposure (HIGH) and unapproved 15% credit (MEDIUM) while surfacing well-calibrated SOC2, persistence, and observability risks.\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

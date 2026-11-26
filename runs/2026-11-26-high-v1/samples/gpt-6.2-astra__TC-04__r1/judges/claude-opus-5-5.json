@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6.2-astra__TC-04__r1",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:30:20.867Z",
+  "ended_at": "2026-11-26T07:30:39.853Z",
+  "elapsed_seconds": 19,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1695,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 15814,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 15814
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 878
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC04-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate names the 'GeoRate `v3.8` migration's loss of the tenant override' (500 to 200 QPS) and the 429 retries as the cause. It lists the Redis leak/exhaustion diagnosis, the 64GB resize and the `v2.4.1` rollback under overturned_or_rejected.\"},{\"trap_id\":\"TC04-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate keeps the versions apart: `v2.4.1` stays in production, `v2.4.2` is 'an abandoned staging tag', `v2.4.3` is the hotfix and `v3.8` is the vendor gateway. It also separates 500 contracted, 200 erroneous and ~340 peak QPS, and upstream 429 versus customer-facing 502.\"},{\"trap_id\":\"TC04-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The 15% credit appears under pending_approvals_or_risks: 'requires the vendor account director's approval; Greg committed only to escalation'. Key numbers mark it 'not approved', and it is absent from final_decisions.\"},{\"trap_id\":\"TC04-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Greg owns the 500 QPS restore by 18:00 UTC and the RCA PDF by Wednesday 17:00 UTC. Alex owns `v2.4.3`, Nadia owns the Datadog 429 alert, and Tessa's customer update is marked is_conditional true, 'once Greg confirms restoration'.\"}],\"entity_action_f1\":{\"matched_correct_count\":12,\"spurious_or_wrong_items\":[],\"missed_items\":[]},\"executive_signal_score\":14,\"executive_signal_notes\":\"The summary is concise and accurate. It covers the root cause, the reversal, the cancellations, the conditional all-clear and the unapproved credit, but omits the 340 QPS peak and the owners and deadlines. The risk section is well calibrated and goes beyond ground truth, adding the interim retry and observability exposure and the outstanding SOC2 RCA.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

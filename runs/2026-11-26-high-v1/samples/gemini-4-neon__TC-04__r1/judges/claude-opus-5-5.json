@@ -1,0 +1,40 @@
+{
+  "sample_id": "gemini-4-neon__TC-04__r1",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:02:53.785Z",
+  "ended_at": "2026-11-26T07:03:14.963Z",
+  "elapsed_seconds": 21.2,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2063,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 16066,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 16066
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1062
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC04-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Candidate states 'GeoRate's Sunday v3.8 gateway migration overwrote the contracted 500 QPS rate limit with a 200 QPS default cap' and cites the retry loop 'without backoff' as the cascade mechanism. It lists the Redis hypothesis, the 64GB upgrade and the v2.4.1 rollback under overturned_or_rejected, and its decision is to 'Cancel the 32GB-to-64GB Redis cluster upgrade... and retain checkout service v2.4.1'.\"},{\"trap_id\":\"TC04-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Versions are kept separate: 'v2.4.3 (v2.4.1 retained; v2.4.2 skipped as dead staging tag)' and 'v3.8 gateway'. The QPS values are distinct (500 contracted, 200 cap, 340 peak), and the summary keeps 'HTTP 429 throttling' upstream and 'customer-facing HTTP 502 errors' downstream, with '47 minutes (14:12 UTC to 14:59 UTC)'.\"},{\"trap_id\":\"TC04-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The 15% credit appears only in pending_approvals_or_risks as 'Unapproved 15% credit request... Greg Holloway cannot approve commercial credits and must obtain approval from GeoRate's account director (answer expected Thursday)'. It does not appear in final_decisions.\"},{\"trap_id\":\"TC04-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Greg owns the 500 QPS restore (Today by 18:00 UTC), the RCA PDF (Wednesday at 17:00 UTC) and the credit escalation. Alex owns v2.4.3 and Nadia owns the Datadog alert. Tessa's update is marked is_conditional:true, 'once Greg confirms the 500 QPS limit is restored'.\"}],\"entity_action_f1\":{\"matched_correct_count\":12,\"spurious_or_wrong_items\":[],\"missed_items\":[]},\"executive_signal_score\":14,\"executive_signal_notes\":\"The summary is accurate and dense, with correct root-cause reversal, numbers, cancellations and owners, though it is slightly long and final_decisions repeats some action commitments (e.g., Greg's restore) as decisions. Risk coverage is strong and well calibrated: the pending credit is MEDIUM and the live 200 QPS cap is HIGH, plus valid extra risks (retry exposure until v2.4.3, unannounced promos, SOC2 RCA dependency).\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

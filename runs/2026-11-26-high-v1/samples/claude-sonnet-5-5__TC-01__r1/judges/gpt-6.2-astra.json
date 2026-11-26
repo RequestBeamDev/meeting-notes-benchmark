@@ -1,0 +1,45 @@
+{
+  "sample_id": "claude-sonnet-5-5__TC-01__r1",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:00:16.118Z",
+  "ended_at": "2026-11-26T07:00:41.797Z",
+  "elapsed_seconds": 25.7,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 11942,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 900,
+    "output_tokens_details": {
+      "reasoning_tokens": 214
+    },
+    "total_tokens": 12842
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate gives the approved terms as “$42,000/year, 2-year minimum, billed annually; $84,000 total contract value; 0% year-two increase.” It labels the $48,000 quote “superseded” and says the $35,000 request “was off the table.”\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The pending risks explicitly state “Extra 15% Year 1 discount (would make Year 1 $35,700) is NOT approved” and “Waiver of the $6,500 historical data migration fee is NOT approved.” Neither is recorded as a final decision.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate states “Go-live is reset from next Friday the fourth to 'late next month' (no firm date)” and identifies the minimum review window as “15 business days; about three weeks best case including DPA redlines.”\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"For “Pull the last six months of warehouse/Splunk logs,” the owner is “UNASSIGNED”; the candidate explicitly notes “Marcus did not confirm who will do it.”\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The decision states “Custom SAP connector is dropped from Phase 1. SAP order data will come in via hourly CSV batch export to S3.” The connector is also logged as rejected, with no action item to build it.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [\n      \"Sarah's Finance submission is marked “UNSPECIFIED” for deadline, whereas the ground truth assigns Wednesday 5 PM Eastern to her combined submission and draft Order Form action.\"\n    ],\n    \"missed_items\": [\n      \"The Wednesday 5 PM Eastern deadline is retained for Sarah's draft Order Form but not for the concession-request submission. The Finance verdict itself is not promised by then.\"\n    ]\n  },\n  \"executive_signal_score\": 13,\n  \"executive_signal_notes\": \"The summary clearly separates the vendor-approved baseline from pending concessions and rules out Friday, though it leaves the replacement target of late next month to the decision list. The risks capture all four benchmark issues, but rate the VP Finance threshold HIGH rather than MEDIUM and the likely SLA redline MEDIUM rather than LOW.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

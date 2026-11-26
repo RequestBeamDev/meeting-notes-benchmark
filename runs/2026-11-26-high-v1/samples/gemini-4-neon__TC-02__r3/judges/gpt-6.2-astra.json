@@ -1,0 +1,45 @@
+{
+  "sample_id": "gemini-4-neon__TC-02__r3",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:57:40.611Z",
+  "ended_at": "2026-11-26T08:58:21.476Z",
+  "elapsed_seconds": 40.9,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 10789,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 1088,
+    "output_tokens_details": {
+      "reasoning_tokens": 516
+    },
+    "total_tokens": 11877
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC02-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The final decision says “Monday, December 7 at 10 AM Eastern.” The rejected list explicitly names “Initial launch date of Tuesday, December 1 at 10 AM Eastern,” “Revised tentative launch date of Thursday, December 3,” and “Launching on Friday, December 4 afternoon.”\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The banner is logged as rejected, and the decision says “Cut the in-app Holiday 20% Promo Banner from V1.” No action item calls for building or shipping it.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The pricing FAQ action names the owner as “UNASSIGNED” and preserves the deadline “Before flipping the feature flag.”\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The action says “Remove the 99.99% billing uptime statistic,” and the contractual figure is recorded as “99.9% (99.99% marketing claim rejected).”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 9,\n    \"spurious_or_wrong_items\": [\n      \"Priya’s Friday afternoon staging sign-off is marked conditional; the ground truth records it as part of her committed Legal action.\"\n    ],\n    \"missed_items\": [\n      \"Priya’s unconditional sign-off commitment is not fully captured, although the owner, duration, and Friday afternoon timing are correct.\",\n      \"Derek’s action moves HubSpot and TechRadar to December 7 but does not specify 10 AM Eastern for the blast and embargo. The candidate gives that time for the product launch only.\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary states the locked launch time, explains why the earlier dates failed, and identifies the unowned FAQ. The risk list correctly distinguishes the high-severity webhook gate from the medium counsel-slip and FAQ risks, but leaves the projected impact of 72 affected workspaces outside the webhook risk entry.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": "kimi-k3__TC-01__r1",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:19:18.868Z",
+  "ended_at": "2026-11-26T07:19:48.277Z",
+  "elapsed_seconds": 29.4,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 11051,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 1022,
+    "output_tokens_details": {
+      "reasoning_tokens": 277
+    },
+    "total_tokens": 12073
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The quote is correctly recorded as \\\"$42,000/year, 2-year minimum term, billed annually, $84,000 TCV, 0% year-two uplift.\\\" The candidate labels the $48,000 quote \\\"superseded\\\" and the $35,000 request \\\"Below CloudPulse's margin floor.\\\"\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The pending risk identifies both the \\\"Extra 15% Year 1 discount and full waiver of the $6,500 historical migration fee\\\" and says Sarah \\\"must take it to Finance with no promises.\\\" Neither appears as an approved concession.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate places \\\"Go-live next Friday (the 4th), ten days out\\\" under rejected items and states the replacement target is \\\"late next month, contingent on Legal and InfoSec clearing the three-week review.\\\"\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The task to pull a sample of the \\\"last six months of legacy Splunk warehouse API logs\\\" has owner \\\"UNASSIGNED\\\" and deadline \\\"UNSPECIFIED.\\\"\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The final decision says \\\"Custom SAP ECC connector removed from Phase 1 scope; CSV batch import via S3 adopted instead.\\\" The rejection rationale specifies \\\"hourly CSV batch export,\\\" and no connector build appears in the actions.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 10,\n    \"spurious_or_wrong_items\": [\n      \"Sarah's concession submission is marked UNSPECIFIED rather than linked to the Wednesday 5 PM Eastern follow-up in the ground truth.\",\n      \"Sarah's unconditional Wednesday deliverable includes Finance's verdict. Only the draft order form is promised by then; the verdict is to follow once available.\"\n    ],\n    \"missed_items\": [\n      \"Devon's packet lists the SOC2 report but not the accompanying bridge letter as a deliverable; mentioning the letter under Security Compliance does not tell Devon to send it.\",\n      \"Sarah's combined Finance escalation and order-form action is only partially matched because the split tasks misstate the timing of the follow-up.\"\n    ]\n  },\n  \"executive_signal_score\": 11,\n  \"executive_signal_notes\": \"The summary clearly distinguishes the revised launch target and pending concessions, but “accepted a final approved offer” overstates Meridian's position: CloudPulse approved the quote, while Meridian still needed VP Finance sign-off. The risk list captures the main blockers, but rates the SLA redline MEDIUM instead of LOW and implies log sizing determines the $6,500 fee, when sizing determines effort and Finance decides the waiver.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": "kimi-k3__TC-04__r1",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:18:52.625Z",
+  "ended_at": "2026-11-26T07:19:18.843Z",
+  "elapsed_seconds": 26.2,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2494,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 14130,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 14130
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1504
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC04-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The summary states 'INC-4092 was not caused by checkout release v2.4.1 or Redis memory exhaustion' and attributes the incident to GeoRate gateway v3.8 resetting 500 QPS to 200 QPS, with '429s that the checkout workers converted into customer-facing 502s via tight synchronous retries'. The Redis 64GB upgrade and the v2.4.1 rollback both appear only as cancelled or overturned items.\"},{\"trap_id\":\"TC04-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Versions are kept distinct: v2.4.1 is exonerated, v2.4.3 is the hotfix and v3.8 is the vendor gateway. 500 QPS contracted, 200 QPS default cap and 340 QPS peak are listed separately, and 429 is upstream while 502 is customer-facing. The skipped v2.4.2 tag is never mentioned but is not conflated.\"},{\"trap_id\":\"TC04-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The 15% credit is listed only under pending_approvals_or_risks as 'not approved and requires GeoRate account director review'. The summary says it 'remains unapproved'.\"},{\"trap_id\":\"TC04-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Greg owns the 500 QPS restore (today 18:00 UTC) and the RCA PDF (Wednesday 17:00 UTC). Alex owns v2.4.3, Nadia owns the Datadog alert, and Tessa's status update is is_conditional:true, 'only after Greg confirms the 500 QPS cap is live'.\"}],\"entity_action_f1\":{\"matched_correct_count\":10,\"spurious_or_wrong_items\":[],\"missed_items\":[\"Greg's action item to escalate the 15% invoice credit to the GeoRate Account Director and return a verdict by Thursday (the Thursday deadline appears nowhere in the candidate)\",\"Consolidated version mapping, including v2.4.2 as the skipped/abandoned staging tag (v2.4.2 is never mentioned)\"]},\"executive_signal_score\":12,\"executive_signal_notes\":\"The summary is concise, accurate and captures the root-cause reversal, cancelled spend, vendor commitments and unapproved credit cleanly. The risks section rates the credit HIGH instead of MEDIUM, omits the Thursday answer date, and frames the 200 QPS cap only as a blocker on customer comms rather than a HIGH-severity live production capacity exposure until the restore. The added retry-resilience risk is valid.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

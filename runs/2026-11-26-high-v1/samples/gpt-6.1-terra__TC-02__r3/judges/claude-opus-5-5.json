@@ -1,0 +1,33 @@
+{
+  "sample_id": "gpt-6.1-terra__TC-02__r3",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:15:45.665Z",
+  "ended_at": "2026-11-26T09:16:08.662Z",
+  "elapsed_seconds": 23,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 19107,
+    "output_tokens": 2134,
+    "cache_read_input_tokens": 786,
+    "cache_creation_input_tokens": 0
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC02-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate gives the final date as \\\"Launch Billing V3 and the Self-Serve Usage Portal on Monday, December 7 at 10 AM Eastern.\\\" It also logs Tuesday Dec 1, Thursday Dec 3 and \\\"A Friday, December 4 afternoon launch was rejected\\\" under overturned_or_rejected.\"},{\"trap_id\":\"TC02-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The banner appears under overturned_or_rejected as \\\"The in-app 20% holiday promotion banner was rejected for V1.\\\" The only decision about it is \\\"Cut the in-app holiday promotion from V1\\\", and no action item builds or ships it.\"},{\"trap_id\":\"TC02-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The action item \\\"Update the public pricing FAQ to explain how mid-cycle seat true-ups are billed\\\" has owner \\\"UNASSIGNED\\\". A risk entry also flags it as having \\\"no confirmed owner.\\\"\"},{\"trap_id\":\"TC02-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate logs \\\"The proposed 99.99% billing uptime statistic was dropped from social copy\\\" because it \\\"did not match the stated MSA SLA\\\". It also records the key number \\\"MSA SLA\\\" as \\\"99.9%\\\".\"}],\"entity_action_f1\":{\"matched_correct_count\":9,\"spurious_or_wrong_items\":[\"The webhook idempotency fix merge (composite constraint + Redis advisory locks) is listed with owner \\\"UNASSIGNED\\\". The transcript and ground truth both show Carlos Mendez (Backend Lead) owns this work.\"],\"missed_items\":[\"Key number: launch email audience of 42,000 HubSpot subscribers is missing from key_numbers and from the Derek action item.\",\"Key number: race condition blast radius of 0.4% of 18,000 paying workspaces (~72 corrupted ledgers) is missing. key_numbers only cites 0.4% of test accounts.\",\"Carlos's commitment to add the JSONB consent_metadata keys is not captured in his action item.\"]},\"executive_signal_score\":13,\"executive_signal_notes\":\"The summary is accurate and concise and states the Monday Dec 7 lock and the cut promo. It leaves out the Friday veto, the dropped 99.99% uptime claim and the unowned FAQ. Risk coverage is strong: webhook HIGH, counsel slip MEDIUM, FAQ owner gap MEDIUM. However, the 72-workspace blast radius is not quantified, and the separate HIGH entry for 'non-compliant wording' largely duplicates the slip risk and overstates severity, since a remediation plan is already in place.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "sample_id": "kimi-k3__TC-03__r1",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:32:55.691Z",
+  "ended_at": "2026-11-26T07:33:18.375Z",
+  "elapsed_seconds": 22.7,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 7969,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 877,
+    "output_tokens_details": {
+      "reasoning_tokens": 77
+    },
+    "total_tokens": 8846
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate distinguishes the approved “$1,000 service credit applied to next invoice, not cash refund” from the “Extra 20%; $2,000 discretionary credit pending VP Finance.” It records the $3,000 cash refund as a demand, not an approval.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The summary separates “Tuesday's four-hour us-east-1 load-balancer failover outage” from Thursday's freeze caused by “Apex's own expired production API token”; the candidate also identifies “HTTP 401 responses while CloudPulse remained up.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate rates “Active churn and competitive displacement risk from CFO review of NovaFlow bundle priced below CloudPulse” as HIGH. Its key terms quantify both “20% under $120,000; approximately $96,000 per year” and the “15% SaaS spend cut for next fiscal year.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The task “Verify and reconcile the 140 dead-letter webhook events” has owner “UNASSIGNED”; CloudPulse support is mentioned only for a cross-check, not as the audit owner.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate uses “automatic 10% SLA service credit” and “order webhook payloads.” It neither invents a vendor from the ASR error nor attributes the Director of Ops remark to Liam.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 7,\n    \"spurious_or_wrong_items\": [\n      \"The $2,000 Finance escalation action has is_conditional=false rather than the ground truth's true. Its prose correctly leaves approval pending.\",\n      \"The token-expiry documentation action gives deadline UNSPECIFIED rather than today/right away.\",\n      \"The audit action makes before Black Friday a firm deadline and marks the audit conditional. No deadline was assigned; only the support cross-check depends on an export.\"\n    ],\n    \"missed_items\": [\n      \"Finance escalation: attach the overtime breakdown and retain the conditional status of the discretionary credit.\",\n      \"Token-expiry webhook documentation: Jordan committed to sending the link immediately.\",\n      \"Dead-letter audit: reconcile all 140 payloads against ERP fulfillment records regardless of whether support receives an export.\",\n      \"Client's total requested remedy: 30% / $3,000 cash is correctly recorded under rejected items but missing from the scored action and key-number sections.\",\n      \"Client-reported warehouse overtime cost: $2,400.\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary clearly separates outage responsibility, approved relief, and the still-open renewal, while the risk section correctly rates churn and the pending Finance decision HIGH. The unverified-order risk is overstated at HIGH rather than MEDIUM: most events replayed, and the unresolved question is whether any orders lack fulfillment records.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

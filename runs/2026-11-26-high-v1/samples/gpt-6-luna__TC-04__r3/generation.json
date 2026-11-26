@@ -1,0 +1,47 @@
+{
+  "sample_id": "gpt-6-luna__TC-04__r3",
+  "model_id": "gpt-6-luna",
+  "case_id": "TC-04",
+  "repetition": 3,
+  "family": "GPT",
+  "phase": "generation",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T05:32:48.230Z",
+  "ended_at": "2026-11-26T05:33:35.516Z",
+  "elapsed_seconds": 47.3,
+  "response_model": "gpt-6-luna",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 3648,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 2543,
+    "output_tokens_details": {
+      "reasoning_tokens": 733
+    },
+    "total_tokens": 6191
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"meeting_summary\": \"The incident was caused by GeoRate’s gateway migration resetting the customer’s contracted 500 QPS limit to 200 QPS, while the checkout service’s synchronous retries amplified the resulting 429s into customer-facing 502s. Redis exhaustion and the v2.4.1 release were ruled out; the teams committed to restore the limit, improve retry handling and alerting, and deliver a vendor RCA, while a requested 15% invoice credit remains unapproved.\",\n  \"final_decisions\": [\n    {\n      \"decision\": \"The root cause was GeoRate gateway v3.8 applying a 200 QPS cap instead of the contracted 500 QPS limit; checkout retries then caused worker timeouts and 502s.\",\n      \"timestamp\": \"00:07:11\",\n      \"evidence_quote\": \"the default standard-tier cap of 200 QPS overwrote your contracted 500 QPS limit.\"\n    },\n    {\n      \"decision\": \"Redis memory exhaustion and checkout release v2.4.1 were ruled out; neither a Redis upgrade nor a rollback will proceed.\",\n      \"timestamp\": \"00:08:21\",\n      \"evidence_quote\": \"cancel the Redis 64GB upgrade immediately—we are not wasting $1,200 a month on memory we aren't using, and we are NOT rolling back `v2.4.1`.\"\n    }\n  ],\n  \"action_items\": [\n    {\n      \"task\": \"Restore the contracted 500 QPS limit, verify it persists across pod restarts, and confirm it in production.\",\n      \"owner\": \"Greg Holloway\",\n      \"deadline\": \"Today by 18:00 UTC\",\n      \"is_conditional\": false,\n      \"timestamp\": \"00:08:37\",\n      \"evidence_quote\": \"I will personally verify the 500 QPS limit is restored and confirmed in production today by 18:00 UTC.\"\n    },\n    {\n      \"task\": \"Deliver GeoRate's formal written root cause analysis PDF.\",\n      \"owner\": \"Greg Holloway\",\n      \"deadline\": \"Wednesday at 17:00 UTC\",\n      \"is_conditional\": false,\n      \"timestamp\": \"00:09:20\",\n      \"evidence_quote\": \"I'll deliver the formal written RCA PDF from GeoRate engineering by Wednesday at 17:00 UTC.\"\n    },\n    {\n      \"task\": \"Ship hotfix v2.4.3 with a circuit breaker and jittered exponential backoff for HTTP 429 responses.\",\n      \"owner\": \"Alex Rivera\",\n      \"deadline\": \"This Friday\",\n      \"is_conditional\": false,\n      \"timestamp\": \"00:09:29\",\n      \"evidence_quote\": \"I will ship hotfix `v2.4.3` implementing a circuit breaker and jittered exponential backoff for HTTP 429 responses by this Friday.\"\n    },\n    {\n      \"task\": \"Promote upstream 429 logs from DEBUG to WARN in the v2.4.3 PR.\",\n      \"owner\": \"Alex Rivera\",\n      \"deadline\": \"UNSPECIFIED\",\n      \"is_conditional\": false,\n      \"timestamp\": \"00:10:12\",\n      \"evidence_quote\": \"Already jotting that down for the `v2.4.3` PR.\"\n    },\n    {\n      \"task\": \"Add a Datadog alert that pages through PagerDuty when GeoRate upstream HTTP 429 errors exceed 2% over a 3-minute rolling window.\",\n      \"owner\": \"Nadia Benali\",\n      \"deadline\": \"Tomorrow\",\n      \"is_conditional\": false,\n      \"timestamp\": \"00:10:17\",\n      \"evidence_quote\": \"I will add a dedicated Datadog alert triggering PagerDuty whenever GeoRate's upstream HTTP 429 error rate exceeds 2% over a 3-minute rolling window, due tomorrow.\"\n    },\n    {\n      \"task\": \"Send the customer-facing incident status update and close the public status page entry after Greg confirms the 500 QPS limit is restored.\",\n      \"owner\": \"Tessa Brooks\",\n      \"deadline\": \"After Greg confirms restoration today\",\n      \"is_conditional\": true,\n      \"timestamp\": \"00:10:45\",\n      \"evidence_quote\": \"Once Greg confirms the 500 QPS limit is restored today, I will send the customer-facing incident status update and close out the public status page entry.\"\n    },\n    {\n      \"task\": \"Flag the account director about the incident and provide an answer on the requested 15% invoice credit.\",\n      \"owner\": \"Greg Holloway\",\n      \"deadline\": \"Answer by Thursday\",\n      \"is_conditional\": false,\n      \"timestamp\": \"00:11:44\",\n      \"evidence_quote\": \"I'll flag our account director today with the incident details and get back to you with an answer on the 15% invoice credit by Thursday.\"\n    }\n  ],\n  \"overturned_or_rejected\": [\n    {\n      \"item\": \"The preliminary hypothesis that v2.4.1 caused Redis memory exhaustion was overturned.\",\n      \"reason\": \"Raw Redis and Envoy telemetry showed no Redis memory exhaustion or eviction spike; the upstream 429s came from GeoRate's misconfigured rate limit.\",\n      \"timestamp\": \"00:05:01\",\n      \"evidence_quote\": \"Stop everything—it wasn't Redis at all!\"\n    },\n    {\n      \"item\": \"The proposed Redis upgrade from 32GB to 64GB and rollback of v2.4.1 were rejected.\",\n      \"reason\": \"Redis was not the cause, so the extra capacity and rollback were unnecessary.\",\n      \"timestamp\": \"00:08:21\",\n      \"evidence_quote\": \"cancel the Redis 64GB upgrade immediately—we are not wasting $1,200 a month on memory we aren't using, and we are NOT rolling back `v2.4.1`.\"\n    }\n  ],\n  \"pending_approvals_or_risks\": [\n    {\n      \"issue\": \"Finance's requested 15% credit on this month's GeoRate invoice is not approved; GeoRate's account director must decide.\",\n      \"severity\": \"MEDIUM\",\n      \"timestamp\": \"00:11:44\",\n      \"evidence_quote\": \"I can't sign off on billing credits myself—anything commercial has to go through our account director.\"\n    }\n  ],\n  \"key_numbers_and_terms\": [\n    {\n      \"metric_or_term\": \"Customer-facing incident duration\",\n      \"value\": \"47 minutes; 14:12 to 14:59 UTC\",\n      \"timestamp\": \"00:00:49\",\n      \"evidence_quote\": \"INC-4092 started yesterday at 14:12 UTC and fully resolved at 14:59 UTC—so a total customer-facing duration of 47 minutes.\"\n    },\n    {\n      \"metric_or_term\": \"Checkout sessions returning HTTP 502\",\n      \"value\": \"Roughly 18%\",\n      \"timestamp\": \"00:00:49\",\n      \"evidence_quote\": \"our checkout tax-and-shipping calculation endpoint returned HTTP 502 Bad Gateway to roughly 18% of live checkout sessions.\"\n    },\n    {\n      \"metric_or_term\": \"Contracted GeoRate QPS limit\",\n      \"value\": \"500 QPS burst and sustained\",\n      \"timestamp\": \"00:04:12\",\n      \"evidence_quote\": \"your Enterprise plan is contracted for 500 QPS burst and sustained.\"\n    },\n    {\n      \"metric_or_term\": \"Misapplied GeoRate gateway limit\",\n      \"value\": \"200 QPS\",\n      \"timestamp\": \"00:07:11\",\n      \"evidence_quote\": \"the default standard-tier cap of 200 QPS overwrote your contracted 500 QPS limit.\"\n    },\n    {\n      \"metric_or_term\": \"Peak checkout traffic\",\n      \"value\": \"Around 340 QPS\",\n      \"timestamp\": \"00:01:20\",\n      \"evidence_quote\": \"peak checkout traffic during that flash sale window hit right around 340 QPS\"\n    },\n    {\n      \"metric_or_term\": \"Requested invoice credit\",\n      \"value\": \"15% of this month's GeoRate invoice; pending account director approval\",\n      \"timestamp\": \"00:11:25\",\n      \"evidence_quote\": \"our Finance team is asking for a 15% credit on this month's GeoRate invoice.\"\n    },\n    {\n      \"metric_or_term\": \"Support tickets\",\n      \"value\": \"About 65\",\n      \"timestamp\": \"00:10:45\",\n      \"evidence_quote\": \"Support already fielded about 65 tickets from shoppers whose carts errored out.\"\n    }\n  ]\n}",
+  "request_params": {
+    "model": "gpt-6-luna",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 16384
+  }
+}

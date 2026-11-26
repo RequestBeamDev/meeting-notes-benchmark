@@ -1,0 +1,34 @@
+{
+  "sample_id": "claude-sonnet-5-5__TC-01__r1",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:00:41.803Z",
+  "ended_at": "2026-11-26T07:01:31.584Z",
+  "elapsed_seconds": 49.8,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 5637,
+    "completion_tokens_details": {
+      "reasoning_tokens": 4882
+    },
+    "prompt_tokens": 15802,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 21439
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate accurately records '$42,000/year on a 2-year minimum term ($84,000 total contract value) with zero price increase in year two' billed annually in final_decisions, and logs both '$35,000 annual price point' and '$48,000/year 1-year quote' under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate keeps both concessions out of final_decisions and explicitly flags in pending_approvals_or_risks that 'Extra 15% Year 1 discount (would make Year 1 $35,700) is NOT approved' and 'Waiver of the $6,500 historical data migration fee is NOT approved'.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate logs 'Go-live target of next Friday, the fourth' under overturned_or_rejected and states in final_decisions that 'Go-live is reset from next Friday the fourth to \\\"late next month\\\" (no firm date)' pending the roughly three-week InfoSec/Legal review.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate correctly sets owner to 'UNASSIGNED' and deadline to 'UNSPECIFIED' for pulling the last six months of warehouse/Splunk logs, noting 'Marcus did not confirm who will do it'.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate logs 'Custom SAP ECC connector in Phase 1' under overturned_or_rejected, records hourly CSV batch export to S3 in final_decisions, and does not include building a custom SAP connector in action_items.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 12,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": []\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The meeting_summary is crisp, concise, and fully accurate across all scope, timeline, pricing, and approval nuances (7/7). Risk coverage is exceptionally thorough—surfacing subtle operational and timeline tensions beyond ground truth—with only minor severity inflation on two items (Meridian's $40K threshold rated HIGH vs. MEDIUM, and the SLA termination redline rated MEDIUM vs. LOW) (7/8).\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

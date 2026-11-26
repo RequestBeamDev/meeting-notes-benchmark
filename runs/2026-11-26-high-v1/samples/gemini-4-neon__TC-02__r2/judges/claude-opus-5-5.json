@@ -1,0 +1,40 @@
+{
+  "sample_id": "gemini-4-neon__TC-02__r2",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:26:04.526Z",
+  "ended_at": "2026-11-26T08:26:23.558Z",
+  "elapsed_seconds": 19,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2005,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 19010,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 19010
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1138
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC02-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"final_decisions states 'Launch Billing V3 and the Self-Serve Usage Portal on Monday, December 7 at 10 AM Eastern.' overturned_or_rejected separately logs 'Original target launch date of Tuesday, December 1', 'Tentative revised launch date of Thursday, December 3', and 'Proposal to launch on Friday, December 4 afternoon.'\"},{\"trap_id\":\"TC02-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The banner is logged under overturned_or_rejected as 'In-app Holiday 20% Promo Banner inside the Billing V3 dashboard'. final_decisions says 'Cut the in-app Holiday 20% Promo Banner from Billing V3 V1', and no action item builds it.\"},{\"trap_id\":\"TC02-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The action item 'Update the public pricing FAQ section explaining how mid-cycle seat true-ups are billed...' has owner 'UNASSIGNED'. It is also flagged in pending risks as having 'no assigned owner'.\"},{\"trap_id\":\"TC02-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"overturned_or_rejected logs 'Quoting a 99.99% billing uptime statistic in the CEO's Monday launch LinkedIn post' as rejected because it 'exceeds the company's actual 99.9% MSA SLA'. The action item correctly says to remove the stat.\"}],\"entity_action_f1\":{\"matched_correct_count\":11,\"spurious_or_wrong_items\":[],\"missed_items\":[]},\"executive_signal_score\":14,\"executive_signal_notes\":\"The summary accurately traces the date changes from Tue Dec 1 and Thu Dec 3 to Mon Dec 7, and covers the cut banner, the Friday veto, the uptime claim, the counsel slip risk and the unassigned FAQ, though it is slightly verbose. Risk coverage includes all three ground-truth risks with correct severities, plus well-sourced extras (Safari bug, TechRadar sensitivity); rating the consent non-compliance as HIGH alongside the separate MEDIUM slip risk is slightly redundant.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

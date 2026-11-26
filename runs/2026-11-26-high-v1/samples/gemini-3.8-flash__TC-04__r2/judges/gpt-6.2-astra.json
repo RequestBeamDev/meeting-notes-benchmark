@@ -1,0 +1,45 @@
+{
+  "sample_id": "gemini-3.8-flash__TC-04__r2",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:49:42.963Z",
+  "ended_at": "2026-11-26T07:50:17.475Z",
+  "elapsed_seconds": 34.5,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 8046,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 1152,
+    "output_tokens_details": {
+      "reasoning_tokens": 434
+    },
+    "total_tokens": 9198
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate identifies the “v3.8 migration bug,” the cap of “200 QPS instead of the contracted 500 QPS,” and “worker pool timing out while retrying our mistaken 429s.” It rejects both remedies: “cancel the Redis 64GB upgrade immediately” and “we are NOT rolling back `v2.4.1`.”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate distinguishes “`v2.4.1` is completely innocent,” “`v2.4.3`, not `v2.4.2`,” and the vendor's “v3.8 migration bug.” It separates the “340 QPS” peak from the 200/500 QPS limits, traces customer-facing 502s to “retrying our mistaken 429s,” and reports “47 minutes (14:12 to 14:59 UTC).”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The pending-risk entry says “15% billing credit on the monthly GeoRate invoice pending vendor account director approval.” No final decision grants the credit.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate assigns both vendor deliverables to “Greg Holloway,” the hotfix to “Alex Rivera,” and the alert to “Nadia Benali.” Tessa's dependency is explicit: “Once Greg confirms the 500 QPS limit is restored today, I will send the customer-facing incident status update and close out the public status page entry.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 8,\n    \"spurious_or_wrong_items\": [\n      \"Greg's Thursday credit follow-up is marked is_conditional: false; ground truth marks it conditional. This is a status mismatch, not a claim that the credit was granted.\"\n    ],\n    \"missed_items\": [\n      \"Greg's restoration task omits the synthetic 300 QPS smoke test and confirmation in shared Slack.\",\n      \"Greg's RCA task omits the requirement to document how many tenants were affected.\",\n      \"The error-code chain is directionally correct but omits the five-second worker timeout and does not identify Envoy as the component returning the 502.\"\n    ]\n  },\n  \"executive_signal_score\": 13,\n  \"executive_signal_notes\": \"The summary explains the cause and cancelled remedies clearly, but omits the scale of customer impact: 47 minutes and roughly 18% of checkouts. The risk section correctly distinguishes the unapproved credit from the high operational risk, but should specify that traffic above 200 QPS can trigger throttling again before the 500 QPS override is verified by 18:00 UTC.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

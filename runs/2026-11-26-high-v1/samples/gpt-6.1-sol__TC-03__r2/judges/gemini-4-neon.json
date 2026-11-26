@@ -1,0 +1,34 @@
+{
+  "sample_id": "gpt-6.1-sol__TC-03__r2",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:38:04.387Z",
+  "ended_at": "2026-11-26T08:38:52.775Z",
+  "elapsed_seconds": 48.4,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 5835,
+    "completion_tokens_details": {
+      "reasoning_tokens": 5082
+    },
+    "prompt_tokens": 12284,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 18119
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Clearly distinguishes the approved 10% ($1,000) invoice credit ('not a cash refund') from the unapproved extra 20% ($2,000) VP Finance escalation ('no approval guaranteed') and records the 30% cash refund in overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Accurately separates Tuesday's four-hour us-east-1 load-balancer failover outage from Thursday's six-hour freeze caused by the client's expired 12-month production API token returning HTTP 401 Unauthorized.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Flags the CFO's evaluation of NovaFlow priced 20% below the current annual agreement as a HIGH severity renewal risk and captures both the ~$96,000 quote and the 15% SaaS cost-reduction target in key_numbers_and_terms.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Sets owner to 'UNASSIGNED' and deadline to 'UNSPECIFIED' for the action item to 'Audit Tuesday's webhook dead-letter queue against fulfillment records to identify dropped orders or events lacking fulfillment IDs'.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Cleanly normalizes ASR errors to 'Stripe webhooks' and 'SLA service credit' without hallucinating nonsense terms, and correctly attributes the misattributed speaker's VP follow-up commitment to Rachel Kim.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Client requested total credit/refund of 30% ($3,000) is omitted from key_numbers_and_terms (and the $3,000 total amount is omitted throughout the output)\"\n    ]\n  },\n  \"executive_signal_score\": 13,\n  \"executive_signal_notes\": \"The meeting summary is concise, well-structured, and factually accurate, though it omits specific commercial anchors like NovaFlow and the January 8 renewal date. Pending risks thoroughly cover the major commercial and operational threats, with minor severity over-calibration on the 140 dead-letter webhooks and listing the 4-month migration barrier as a HIGH risk rather than a churn mitigant.\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

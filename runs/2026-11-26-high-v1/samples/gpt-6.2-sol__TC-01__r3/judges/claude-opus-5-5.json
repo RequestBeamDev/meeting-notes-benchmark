@@ -1,0 +1,33 @@
+{
+  "sample_id": "gpt-6.2-sol__TC-01__r3",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:44:34.441Z",
+  "ended_at": "2026-11-26T09:45:02.320Z",
+  "elapsed_seconds": 27.9,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 22304,
+    "output_tokens": 2293,
+    "cache_read_input_tokens": 786,
+    "cache_creation_input_tokens": 0
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC01-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate gives the final terms as \\\"$42,000 per year for a two-year minimum term, billed annually with no Year 2 increase\\\" and \\\"$84,000 total subscription value.\\\" It lists the \\\"$35,000 annual rate\\\" and the \\\"original $48,000 one-year quote\\\" under overturned_or_rejected.\"},{\"trap_id\":\"TC01-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate's pending risks say \\\"CloudPulse Finance has not approved either the extra 15% Year 1 discount or the $6,500 historical migration-fee waiver.\\\" Neither concession appears in final_decisions, and the Year 1 figure is marked \\\"this is not approved.\\\"\"},{\"trap_id\":\"TC01-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate lists \\\"Go live next Friday, the 4th.\\\" under overturned_or_rejected because it is \\\"infeasible.\\\" Its final decision is \\\"Target go-live for late next month, contingent on Legal and InfoSec clearance.\\\"\"},{\"trap_id\":\"TC01-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The task \\\"Pull the last six months of warehouse API logs from the legacy Splunk exports for migration sizing\\\" has owner \\\"UNASSIGNED\\\" and deadline \\\"UNSPECIFIED.\\\"\"},{\"trap_id\":\"TC01-TRAP-5\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate puts \\\"Build a custom SAP ECC connector for Phase 1.\\\" under overturned_or_rejected. Its final decision is \\\"Use hourly SAP CSV batch imports for Phase 1 instead,\\\" and no SAP connector task appears in action_items.\"}],\"entity_action_f1\":{\"matched_correct_count\":11,\"spurious_or_wrong_items\":[],\"missed_items\":[\"Initial 1-Year Quote (Superseded) of $48,000/yr (list $60,000/yr) is missing from key_numbers_and_terms. The $48,000 figure appears only in overturned_or_rejected, and the $60,000 list price is never mentioned.\"]},\"executive_signal_score\":13,\"executive_signal_notes\":\"The summary is concise and accurate. It correctly separates the approved seller baseline from the pending concessions and Meridian's own approval, and it covers the scope, the SAP decision and the timeline reversal. The risks are broad and add valid items, such as migration scoping and TLS readiness, but some severities are off: the unapproved 15%/$6,500 concessions are rated MEDIUM instead of HIGH, VP Finance sign-off is HIGH instead of MEDIUM, and the SLA clause is MEDIUM instead of LOW.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

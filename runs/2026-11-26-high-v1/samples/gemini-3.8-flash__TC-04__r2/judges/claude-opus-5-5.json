@@ -1,0 +1,40 @@
+{
+  "sample_id": "gemini-3.8-flash__TC-04__r2",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:50:17.481Z",
+  "ended_at": "2026-11-26T07:50:45.826Z",
+  "elapsed_seconds": 28.3,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2737,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 14376,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 14376
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1633
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC04-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate names the vendor cap as root cause: 'improperly capped GeoRate API traffic at 200 QPS instead of the contracted 500 QPS... due to synchronous retries'. It lists the v2.4.1 Redis hypothesis, the 64GB upgrade and the v2.4.1 rollback under overturned_or_rejected, and the final decisions confirm cancellation and retention of v2.4.1.\"},{\"trap_id\":\"TC04-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Versions are kept separate: v2.4.1 retained, v2.4.2 explicitly rejected as a 'dead staging tag', hotfix 'v2.4.3', and the RCA cites the 'v3.8 migration bug'. QPS values are distinct (500 contracted, 200 erroneous, 340 peak), and 429 is upstream ('retrying our mistaken 429s') while 502 is customer-facing.\"},{\"trap_id\":\"TC04-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The 15% credit appears only under pending_approvals_or_risks as 'pending vendor account director approval' (MEDIUM), and the action item is 'Escalate the 15% invoice credit request'. Nothing claims Greg approved it.\"},{\"trap_id\":\"TC04-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Owners are correct: Greg has the 500 QPS restore (today 18:00 UTC), the RCA PDF (Wednesday 17:00 UTC) and the credit escalation. Alex has v2.4.3, Nadia has the Datadog 429 alert, and Tessa's status update is is_conditional: true with evidence 'Once Greg confirms the 500 QPS limit is restored'.\"}],\"entity_action_f1\":{\"matched_correct_count\":10,\"spurious_or_wrong_items\":[],\"missed_items\":[\"Error Codes key term (upstream HTTP 429 -> customer-facing Envoy HTTP 502, 5-second worker timeout) has no key_numbers entry; it appears only in decisions and rejected items\",\"Software Versions key term (v2.4.1 innocent / v2.4.2 skipped / v2.4.3 hotfix / v3.8 vendor gateway) has no consolidated key_numbers entry\",\"Minor: Greg's restore task omits the synthetic 300 QPS smoke test and shared-Slack confirmation details\"]},\"executive_signal_score\":14,\"executive_signal_notes\":\"The summary is accurate and concise, covering the vendor 200-vs-500 QPS root cause, the retry amplification, the cancelled Redis upgrade and rollback, and the pending credit, but it does not name HTTP 429 or gateway v3.8 explicitly. The risk section is well calibrated: the credit is MEDIUM, the 200 QPS exposure until restore is HIGH, and it adds a useful SOC2 RCA dependency.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

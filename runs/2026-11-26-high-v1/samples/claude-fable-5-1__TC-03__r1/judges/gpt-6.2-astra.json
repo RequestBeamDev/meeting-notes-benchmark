@@ -1,0 +1,45 @@
+{
+  "sample_id": "claude-fable-5-1__TC-03__r1",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:10:42.419Z",
+  "ended_at": "2026-11-26T07:11:18.634Z",
+  "elapsed_seconds": 36.2,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 9019,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 1147,
+    "output_tokens_details": {
+      "reasoning_tokens": 396
+    },
+    "total_tokens": 10166
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate distinguishes the approved “10% ($1,000) SLA service credit” from the “extra 20% ($2,000) credit” with “no approval guaranteed.” It explicitly says the approved amount is “an invoice credit, not a cash refund.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"It attributes Tuesday to a “regional load-balancer failover failure in us-east-1” and separately records that the “Apex production API token hit 12-month auto-expiration at midnight Wednesday; CloudPulse returned HTTP 401 for ~6 hours.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"It rates the churn risk HIGH and identifies the “NovaFlow annual bundle proposal ~20% cheaper (~$96,000/yr) with renewal 45 days away on January 8.” It also captures the “CFO mandate to cut SaaS spend 15%,” though it rates that driver MEDIUM separately.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The task “Audit the ~140 order webhook payloads in Apex's dead-letter queue” explicitly has owner “UNASSIGNED.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"It uses “SLA service credit” without inventing a vendor or credit type, and correctly assigns “Inform Apex's VP of Operations” to “Rachel Kim.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [\n      \"Jordan's $2,000 Finance escalation is marked is_conditional: false rather than true as specified in the ground truth. The escalation and Tuesday reply were promised; the credit was not.\",\n      \"Pointing alerts to #it-ops-alerts is recorded as a Liam-owned task. Liam endorsed that use but only explicitly requested the documentation.\",\n      \"The conditional ingestion-log cross-check has owner UNASSIGNED even though CloudPulse support engineers are the identified performers if Apex exports the IDs. It is the separate queue audit that has no owner.\"\n    ],\n    \"missed_items\": [\n      \"No task or key number is wholly absent; the extra 20% credit escalation misses an exact match on conditional status.\"\n    ]\n  },\n  \"executive_signal_score\": 13,\n  \"executive_signal_notes\": \"The summary clearly separates the two incidents, the credit amounts and the renewal gates, though “escalated” implies submission rather than a promise to submit. The risk list captures the commercial threat but rates the unverified queue HIGH rather than MEDIUM, omits its ownership gap from the risk entry, and attributes the VP's question about leaving the on-prem queue to the board as well.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

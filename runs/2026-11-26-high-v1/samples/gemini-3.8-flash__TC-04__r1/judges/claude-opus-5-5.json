@@ -1,0 +1,40 @@
+{
+  "sample_id": "gemini-3.8-flash__TC-04__r1",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T06:48:13.870Z",
+  "ended_at": "2026-11-26T06:48:49.722Z",
+  "elapsed_seconds": 35.9,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 3352,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 14985,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 14985
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 2179
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC04-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate attributes the outage to 'a GeoRate gateway v3.8 migration bug that inadvertently overwrote the customer's contracted 500 QPS rate limit with a 200 QPS standard cap'. It explicitly rejects Redis exhaustion, the 64GB upgrade and the v2.4.1 rollback ('Cancel the proposed 64GB Redis cluster upgrade and retain checkout service release v2.4.1 in production without rollback'), and it names the internal 'tight synchronous retries on HTTP 429s' as the 502 amplifier.\"},{\"trap_id\":\"TC04-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Versions are kept separate: v2.4.1 is innocent, v2.4.2 is a 'dead staging tag', the hotfix is 'v2.4.3' and the vendor gateway is 'v3.8'. Metrics are also correct: 'Contracted... 500 QPS', 'Erroneous... 200 QPS', 'Peak... 340 QPS', upstream 429 versus customer-facing 502, and '47 minutes (14:12 to 14:59 UTC)'. One minor issue: it frames v2.4.2 as a rejected hotfix designation, which nobody proposed, but nothing is conflated.\"},{\"trap_id\":\"TC04-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The 15% credit appears only in pending_approvals_or_risks ('Finance team request for a 15% invoice credit...') with the evidence 'I can't sign off on billing credits myself'. The summary says it 'was escalated for vendor commercial review', and nothing in final_decisions claims approval.\"},{\"trap_id\":\"TC04-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Owners are correct: Greg Holloway restores 500 QPS 'today by 18:00 UTC' and delivers the RCA PDF 'Wednesday at 17:00 UTC'; Alex owns v2.4.3; Nadia owns the Datadog alert. Tessa's update is marked is_conditional=true, 'once vendor confirms 500 QPS limit restoration'.\"}],\"entity_action_f1\":{\"matched_correct_count\":11,\"spurious_or_wrong_items\":[],\"missed_items\":[\"Greg Holloway's action item to escalate the 15% invoice credit to the GeoRate Account Director and answer by Thursday. It appears only as a pending risk, with no owner or Thursday deadline.\",\"Minor: Greg's restore task leaves out the synthetic 300 QPS smoke test and the shared Slack confirmation.\"]},\"executive_signal_score\":12,\"executive_signal_notes\":\"The summary is accurate and concise and correctly captures the root-cause reversal and the cancellations, but it omits the internal no-backoff retry loop as a contributing cause. The risks section covers the credit (MEDIUM), the retry flaw, the observability gap and the vendor safeguards well, but it misses the HIGH risk that the tenant stays capped at 200 QPS until Greg's restore lands, and it drops the Thursday deadline for the credit decision.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

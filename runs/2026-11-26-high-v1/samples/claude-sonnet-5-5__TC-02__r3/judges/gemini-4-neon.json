@@ -1,0 +1,34 @@
+{
+  "sample_id": "claude-sonnet-5-5__TC-02__r3",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:26:16.233Z",
+  "ended_at": "2026-11-26T09:27:14.510Z",
+  "elapsed_seconds": 58.3,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 6468,
+    "completion_tokens_details": {
+      "reasoning_tokens": 5725
+    },
+    "prompt_tokens": 13821,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 20289
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC02-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Correctly locked the final launch date as 'Monday, December 7 at 10 AM Eastern' in final_decisions and key_numbers_and_terms, while explicitly logging Tuesday Dec 1, Thursday Dec 3, and Friday Dec 4 in overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Correctly logged 'Holiday 20% Promo Banner inside the V3 billing dashboard' (and the static Stripe Payment Link workaround) under overturned_or_rejected, and noted in final_decisions that it is cut from V1 without adding it to V1 action_items.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Correctly set owner to 'UNASSIGNED' for 'Update the public pricing FAQ section explaining how mid-cycle seat true-ups are billed on the next monthly invoice' and flagged the missing owner in pending_approvals_or_risks.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Correctly logged 'Quoting the 99.99% billing uptime stat in the Monday LinkedIn post' in overturned_or_rejected, noted the actual MSA SLA is '99.9%' in key_numbers_and_terms, and recorded Derek Vance's action item to drop it from social copy.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [\n      \"Action item 'Merge the webhook idempotency fix (Backend team) and run 24 hours of soak testing at 2,000 req/min': wrongly marked owner as UNASSIGNED instead of Carlos Mendez (Backend Lead), contradicting ground truth and duplicating Carlos's soak-test commitment.\",\n      \"Action item 'Store policy version ID and UTC timestamp for both consent checkboxes on the subscription record': wrongly marked owner as UNASSIGNED instead of Carlos Mendez, who explicitly offered to add the two JSONB keys.\"\n    ],\n    \"missed_items\": []\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The meeting_summary is crisp, accurate, and captures the full date-reversal sequence, cut scope, and key dependencies (7/7). pending_approvals_or_risks covers all ground-truth legal, technical, and ownership risks with well-calibrated severities, with only a minor nit in stating the FAQ has 'no deadline' right before noting it must precede the feature flag flip (7/8).\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

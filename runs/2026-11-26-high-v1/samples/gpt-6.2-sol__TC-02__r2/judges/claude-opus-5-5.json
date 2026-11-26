@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6.2-sol__TC-02__r2",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:47:01.911Z",
+  "ended_at": "2026-11-26T08:47:21.354Z",
+  "elapsed_seconds": 19.4,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2137,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 19254,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 19254
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1179
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC02-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The final decision reads 'Launch Billing V3 and the Self-Serve Usage Portal on Monday, December 7 at 10 AM Eastern.' overturned_or_rejected separately logs 'Original launch on Tuesday, December 1.', 'Interim launch on Thursday, December 3.', and 'Launch Friday afternoon, December 4.'\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The banner appears under overturned_or_rejected as 'Add a 20% holiday promo banner for annual upgrades inside the V1 billing dashboard.' The only related action item is 'Run the holiday offer on the landing page and in outbound emails', which is the approved alternative and not the banner.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The FAQ action item has owner 'UNASSIGNED'. pending_approvals_or_risks also flags it: 'No owner accepted the public pricing FAQ update.'\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"overturned_or_rejected logs 'Quote 99.99% billing uptime in the CEO's launch LinkedIn post' with the reason that it 'did not match the 99.9% uptime SLA in the MSA'. Derek's action item is to 'Remove the uptime statistic from the LinkedIn launch copy.'\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Minor: Chloe's action item omits the Playwright E2E test updates, although the core task, condition and Friday noon target are correct.\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary is concise and accurate on the final Dec 7 10 AM ET date, the Dec 1 and Dec 3 reversals, the unowned FAQ and the banner cut, but it omits the Friday Dec 4 veto and the 99.99% claim drop. The risk list covers all three ground-truth risks with correct severities on the soak test and counsel slip, though splitting counsel approval and the staging sign-off into separate HIGH entries adds some redundancy.\"\n}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

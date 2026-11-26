@@ -1,0 +1,45 @@
+{
+  "sample_id": "deepseek-v4-pro__TC-01__r2",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:55:27.290Z",
+  "ended_at": "2026-11-26T07:56:02.921Z",
+  "elapsed_seconds": 35.6,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 10307,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 1131,
+    "output_tokens_details": {
+      "reasoning_tokens": 388
+    },
+    "total_tokens": 11438
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": false,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate ties the price to a “2‑year contract at $42,000 per year” and records the “1‑year annual subscription at $48,000” as replaced. But “a lower‑cost bid” does not identify the rejected $35,000/year request.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"“Finance approval needed for additional 15% Year 1 discount (to $35,700) and full $6,500 migration fee waiver” correctly identifies both concessions as pending, not granted.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"“Target go-live date of next Friday the 4th” is explicitly rejected, and “Go‑live moved to late next month after 3‑week InfoSec review” records the replacement target.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The Splunk export task has owner “UNASSIGNED,” and its evidence specifies “the last six months of warehouse API logs.”\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": false,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"“Drop custom SAP connector from Phase 1; use CSV batch imports instead” gets the decision right, and no connector build is assigned. The connector is missing from overturned_or_rejected, and the replacement decision omits automated hourly delivery via S3.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 9,\n    \"spurious_or_wrong_items\": [\n      \"Elena’s ticket has deadline “UNSPECIFIED” even though the task itself correctly says it is due upon receipt of Devon’s packet.\"\n    ],\n    \"missed_items\": [\n      \"The key terms omit the superseded $48,000 one-year quote and its $60,000/year list price; only the $48,000 figure appears in the rejection log.\",\n      \"The key terms omit the minimum InfoSec review period of three weeks (15 business days), although it appears in the risks.\",\n      \"Elena’s structured action omits the receipt-triggered deadline and the instruction to CC Marcus and Sarah.\",\n      \"Devon’s packet checklist omits the SOC2 bridge letter; Sarah’s Order Form task does not explicitly require separating the approved baseline from pending concessions.\"\n    ]\n  },\n  \"executive_signal_score\": 9,\n  \"executive_signal_notes\": \"The summary is concise but makes go-live contingent on optional concessions and the SLA redline rather than on mandatory SOC2 and DPA clearance. The risks correctly rate the concessions and InfoSec delay as high and the SLA redline as low, but omit Meridian’s separate VP Finance sign-off above $40,000 and overstate the threat to Q4 close.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

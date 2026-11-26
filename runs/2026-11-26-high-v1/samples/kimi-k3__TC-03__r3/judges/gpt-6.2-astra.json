@@ -1,0 +1,45 @@
+{
+  "sample_id": "kimi-k3__TC-03__r3",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:58:40.253Z",
+  "ended_at": "2026-11-26T08:59:13.147Z",
+  "elapsed_seconds": 32.9,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 7973,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 1044,
+    "output_tokens_details": {
+      "reasoning_tokens": 277
+    },
+    "total_tokens": 9017
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate specifies “no cash refund, credit only” for the approved $1,000 and says the additional $2,000 “requires VP of Finance approval and is not guaranteed.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate separates the “verified four-hour November 17 outage” from Thursday, when the “Client's own production API token hit its 12-month auto-expiration; CloudPulse was up 100% returning HTTP 401.” The blame reversal is correct, though Tuesday's us-east-1 load-balancer failure is omitted.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The CFO's NovaFlow evaluation is rated “HIGH,” and the candidate records “~$96,000 per year (20% under current $120,000),” the “15% cut for next fiscal year,” and “January 8 (45 days out).”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": false,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"MISSED_RISK\",\n      \"reason\": \"“UNASSIGNED” applies to “Export the 140 failed webhook event IDs,” not to the required audit against ERP fulfillment records. The candidate recognizes the verification gap and invents no owner, but does not record the audit itself as an unassigned task.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate uses “SLA service credit” correctly and introduces neither a fictitious webhook vendor nor a claim that Liam is Director of Ops.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 9,\n    \"spurious_or_wrong_items\": [\n      \"The $2,000 Finance escalation is marked is_conditional=false rather than true; the prose correctly leaves approval open.\",\n      \"The conditional event-ID export has a firm “Before Black Friday” deadline, although that was a verification target, not an agreed export deadline.\",\n      \"The token-expiry documentation action has deadline “UNSPECIFIED” despite Jordan's commitment to send it immediately.\"\n    ],\n    \"missed_items\": [\n      \"Correct conditional status for the discretionary credit item: Jordan committed to escalating and reporting back by Tuesday, not to granting the credit.\",\n      \"Immediate delivery deadline for Jordan's token-expiry documentation link.\",\n      \"Unassigned, nonconditional audit of all 140 payloads against ERP fulfillment records, with no specified deadline; an optional ingestion-log check is not equivalent.\"\n    ]\n  },\n  \"executive_signal_score\": 13,\n  \"executive_signal_notes\": \"The summary clearly distinguishes approved credit from pending relief, corrects Thursday's attribution, and states that no renewal structure is committed. The risk list correctly rates churn and Finance approval as high, but leaves the 15% mandate and January 8 renewal date outside the churn entry and rates the unowned queue audit HIGH rather than MEDIUM.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

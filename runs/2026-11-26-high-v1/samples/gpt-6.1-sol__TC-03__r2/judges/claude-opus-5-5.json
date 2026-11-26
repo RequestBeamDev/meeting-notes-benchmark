@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6.1-sol__TC-03__r2",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:37:40.720Z",
+  "ended_at": "2026-11-26T08:38:04.379Z",
+  "elapsed_seconds": 23.7,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2409,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 15954,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 15954
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1377
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC03-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Candidate states 'Apply the automatic 10% SLA service credit of $1,000... this is an invoice credit, not a cash refund' and lists the extra '$2,000 discretionary credit... requires VP of Finance approval. Neither that credit nor the originally requested cash refund is approved.' It never claims the 30% refund was approved.\"},{\"trap_id\":\"TC03-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Candidate attributes Tuesday's outage to 'a regional load-balancer failover failure in us-east-1' and states 'Thursday's inventory disruption was caused by the client's expired production API token, not a CloudPulse outage,' citing HTTP 401.\"},{\"trap_id\":\"TC03-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Candidate rates the renewal risk HIGH ('CFO is evaluating a competitor priced 20% below the current annual agreement') and its key numbers record 'NovaFlow... approximately $96,000 annually' and the '15% for next fiscal year' SaaS cut.\"},{\"trap_id\":\"TC03-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The dead-letter queue audit has owner 'UNASSIGNED' and the task text says 'no owner was assigned'. It also notes the export handoff had 'no exporter or completed handoff was confirmed.'\"},{\"trap_id\":\"TC03-TRAP-5\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Candidate writes 'Stripe webhooks' and 'SLA service credit' and never uses 'Strife' or 'sleigh credit'. It correctly gives the misattributed 'I'll tell my VP' commitment to Rachel Kim, not Liam.\"}],\"entity_action_f1\":{\"matched_correct_count\":11,\"spurious_or_wrong_items\":[],\"missed_items\":[\"Client requested total 30% ($3,000) cash refund as a key number: the candidate notes a '30% cash refund' only in overturned_or_rejected and never states the $3,000 figure; key_numbers captures only the extra 20%/$2,000.\"]},\"executive_signal_score\":13,\"executive_signal_notes\":\"The summary is concise and accurate on the credit boundary, the root-cause split, the unowned DLQ audit and the deferred renewal, but it says only 'competitive pricing pressure' without naming NovaFlow or the ~$96k figure. Risk coverage is strong with valid extra risks (migration constraint, undated roadmap, unassigned export handoff), though the DLQ item is rated HIGH versus the expected MEDIUM and the churn-risk item omits the 15% mandate and $96k inline.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

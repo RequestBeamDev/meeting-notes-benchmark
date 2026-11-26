@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6.2-astra__TC-02__r1",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:39:15.620Z",
+  "ended_at": "2026-11-26T07:39:33.841Z",
+  "elapsed_seconds": 18.2,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1927,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 17399,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 17399
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1019
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC02-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The final decision reads 'Launch Billing V3 and the Self-Serve Usage Portal on Monday, December 7 at 10 AM Eastern.' The candidate also logs 'Launch on Tuesday, December 1.', 'Launch on Thursday, December 3.' and 'Launch on Friday afternoon, December 4.' under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The banner appears only under overturned_or_rejected: 'Add a 20% annual-upgrade banner to the V1 billing dashboard.' The Stripe Payment Link workaround is rejected too. The action item 'Put the holiday offer on the landing page and in outbound emails' is the approved alternative, not the banner.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The action item 'Update the public pricing FAQ to explain how mid-cycle seat true-ups are billed on the next monthly invoice.' has owner 'UNASSIGNED'. The risk section adds 'no one accepted ownership.'\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Rejected item: 'Quote 99.99% billing uptime in the CEO's LinkedIn post.' with the reason 'does not match the 99.9% MSA SLA'. The candidate also includes Derek's action item 'Remove the uptime statistic from the social copy.'\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": []\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary is concise and accurate: it gives the locked Dec 7 10 AM ET date, the open backend and Legal dependencies, and where the holiday offer will run, though it leaves out the date-reversal history and the unowned FAQ. The risk section covers all three ground-truth risks with correct severities and adds useful nuance, such as test accounts versus production and the effect of a Legal slip on QA and sign-off.\"\n}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

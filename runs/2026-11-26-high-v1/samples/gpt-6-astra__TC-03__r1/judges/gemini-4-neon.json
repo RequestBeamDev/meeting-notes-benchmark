@@ -1,0 +1,34 @@
+{
+  "sample_id": "gpt-6-astra__TC-03__r1",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:21:48.147Z",
+  "ended_at": "2026-11-26T07:22:39.433Z",
+  "elapsed_seconds": 51.3,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 6393,
+    "completion_tokens_details": {
+      "reasoning_tokens": 5595
+    },
+    "prompt_tokens": 12318,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 18711
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate clearly distinguishes the approved $1,000 (10%) invoice credit from the unapproved extra $2,000 (20%) escalation ('committed to a $1,000 SLA service credit on the December invoice and to escalating an additional $2,000 discretionary credit, which remains unapproved') and explicitly rejects treating the $3,000 cash refund as authorized.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate cleanly separates Tuesday's four-hour us-east-1 load-balancer failover outage from Thursday's six-hour freeze ('Thursday's disruption was caused by the client's expired production API token; CloudPulse remained available and returned HTTP 401 errors') and logs the initial misattribution in overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate flags the NovaFlow churn threat as HIGH severity ('Renewal is at risk: the CFO is evaluating NovaFlow at 20% below the current annual price') and captures the ~$96,000/yr quote, January 8 renewal (45 days away), and 15% SaaS cost-reduction target in key_numbers_and_terms.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate sets owner to 'UNASSIGNED' for auditing Tuesday's webhook dead-letter queue ('Audit Tuesday's webhook dead-letter queue for dropped orders or orders stuck without fulfillment IDs; no owner was assigned') and reiterates in pending_approvals_or_risks that the audit has no assigned owner.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate avoids ASR hallucinations ('strife' or 'sleigh credit'), consistently uses 'SLA service credit', and even correctly attributes the mislabeled 00:07:42 speaker line ('Tell the VP of Operations that Thursday's disruption was the client's responsibility') to Rachel Kim.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 12,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": []\n  },\n  \"executive_signal_score\": 13,\n  \"executive_signal_notes\": \"The meeting_summary is crisp, accurate, and captures every major state reversal and commercial boundary; however, severity calibration in pending_approvals_or_risks is slightly inflated (5 of 8 items marked HIGH, including the client's migration barrier and already-committed 401 remediation, plus the DLQ audit rated HIGH vs. MEDIUM).\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

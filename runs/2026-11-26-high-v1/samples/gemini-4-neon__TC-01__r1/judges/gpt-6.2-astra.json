@@ -1,0 +1,45 @@
+{
+  "sample_id": "gemini-4-neon__TC-01__r1",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T06:46:43.529Z",
+  "ended_at": "2026-11-26T06:47:15.858Z",
+  "elapsed_seconds": 32.3,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 11589,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 1138,
+    "output_tokens_details": {
+      "reasoning_tokens": 467
+    },
+    "total_tokens": 12727
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The approved offer is “$42,000/year ($84,000 total contract value) on a 2-year minimum term, billed annually, with a 0% Year 2 price increase cap.” The candidate lists both “Initial 1-year Enterprise annual quote of $48,000/year” and “Meridian's proposed $35,000 annual subscription rate” under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The pending-risk entry states that the “extra 15% Year 1 discount (to $35,700) and a full waiver of the $6,500 historical data migration fee is unapproved.” Sarah commits to submitting the request, not granting it.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"“Target go-live date of next Friday, the fourth” is listed as overturned. The replacement decision says, “Target go-live is moved to late next month, pending completion of the three-week Meridian Legal and InfoSec review.”\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The task to “Pull the last six months of warehouse API logs (sample export and total GB estimate from Splunk)” has owner “UNASSIGNED” and deadline “UNSPECIFIED.”\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The decision says Phase 1 will “drop the custom SAP ECC connector and use out-of-the-box hourly CSV batch imports via S3.” The connector is also listed as rejected, with no action item to build it.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"The scored action_items and key_numbers_and_terms omit the superseded $48,000/year one-year quote. The $60,000 list price is present there, but the prior quote and its status appear only outside those sections.\"\n    ]\n  },\n  \"executive_signal_score\": 13,\n  \"executive_signal_notes\": \"The summary clearly distinguishes the approved offer from the requested concessions and the revised launch target from the scrapped date. All four ground-truth risks are covered, but the VP Finance sign-off is rated HIGH rather than MEDIUM, and the possible SLA termination redline is rated MEDIUM rather than LOW.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

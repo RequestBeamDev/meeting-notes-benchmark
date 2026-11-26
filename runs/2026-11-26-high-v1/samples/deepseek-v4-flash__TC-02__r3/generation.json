@@ -1,0 +1,9 @@
+{
+  "sample_id": "deepseek-v4-flash__TC-02__r3",
+  "model_id": "deepseek-v4-flash",
+  "case_id": "TC-02",
+  "repetition": 3,
+  "family": "DeepSeek",
+  "state": "blocked_not_sent",
+  "ended_at": "2026-11-26T06:05:42.383Z"
+}

@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6-astra__TC-03__r1",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:21:25.938Z",
+  "ended_at": "2026-11-26T07:21:48.141Z",
+  "elapsed_seconds": 22.2,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2283,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 15993,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 15993
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1312
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC03-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate separates the approved \\\"$1,000 service credit on December invoice by Friday; not a cash refund\\\" from the \\\"Additional 20% ($2,000), unapproved\\\" credit that needs VP of Finance approval. It also states \\\"a cash refund was not approved.\\\"\"},{\"trap_id\":\"TC03-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Tuesday is attributed to \\\"a regional load-balancer failover failure in us-east-1\\\". Thursday is attributed to \\\"the client's expired production API token; CloudPulse remained available and returned HTTP 401 errors,\\\" and the original blame is listed as overturned.\"},{\"trap_id\":\"TC03-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate marks HIGH severity: \\\"Renewal is at risk: the CFO is evaluating NovaFlow at 20% below the current annual price.\\\" Key numbers include \\\"approximately $96,000 annually\\\" and the \\\"15% for the next fiscal year\\\" SaaS cut target.\"},{\"trap_id\":\"TC03-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The dead-letter queue audit has owner \\\"UNASSIGNED\\\" and the task text says \\\"no owner was assigned.\\\" The candidate adds a deadline of \\\"Before Black Friday\\\" from Jordan's remark, where the ground truth has UNSPECIFIED, but no owner is invented.\"},{\"trap_id\":\"TC03-TRAP-5\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"There are no 'Strife' or 'sleigh credit' artifacts; SLA and webhook terms are used correctly throughout. The misattributed 'Thursday was on us, I'll tell my VP' line is correctly assigned to Rachel Kim.\"}],\"entity_action_f1\":{\"matched_correct_count\":12,\"spurious_or_wrong_items\":[],\"missed_items\":[]},\"executive_signal_score\":13,\"executive_signal_notes\":\"The summary is accurate and concise and states the credit boundaries and root-cause split correctly, but it does not name NovaFlow or the ~$96k/15% cost-cut figures, saying only 'competitive pricing pressure'. Risk coverage is thorough (NovaFlow HIGH, unapproved $2,000, unowned DLQ audit, export dependency), but severity is somewhat inflated: the DLQ is rated HIGH against the ground truth's MEDIUM, and several remediated or contextual items are marked HIGH.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

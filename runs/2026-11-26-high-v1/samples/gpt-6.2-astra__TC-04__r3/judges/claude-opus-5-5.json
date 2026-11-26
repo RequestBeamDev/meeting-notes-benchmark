@@ -1,0 +1,33 @@
+{
+  "sample_id": "gpt-6.2-astra__TC-04__r3",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:27:14.531Z",
+  "ended_at": "2026-11-26T09:27:38.384Z",
+  "elapsed_seconds": 23.9,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 18452,
+    "output_tokens": 2047,
+    "cache_read_input_tokens": 786,
+    "cache_creation_input_tokens": 0
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC04-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate names the root cause as the GeoRate `v3.8` migration, where \\\"the default standard-tier cap of 200 QPS overwrote your contracted 500 QPS limit,\\\" combined with \\\"synchronous retries\\\" that caused the 502s. It also explicitly rejects the Redis/`v2.4.1` diagnosis, the \\\"Proposed Redis upgrade from 32GB to 64GB,\\\" and the \\\"rollback from checkout `v2.4.1` to `v2.4.0`.\\\"\"},{\"trap_id\":\"TC04-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Versions are kept separate: `v2.4.1` is retained, `v2.4.3` is the hotfix, and gateway `v3.8` is the vendor change. The candidate also rejects \\\"Use of `v2.4.2` as the hotfix version.\\\" Metrics are correct: \\\"200 QPS enforced vs. 340 QPS demand\\\" against a 500 QPS contract, upstream 429s versus customer-facing 502s, and \\\"14:12–14:59 UTC; 47 minutes.\\\"\"},{\"trap_id\":\"TC04-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The 15% credit appears only under pending_approvals_or_risks as requiring \\\"GeoRate account director approval; Greg committed only to an answer.\\\" The action item also states \\\"no credit was promised.\\\"\"},{\"trap_id\":\"TC04-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Greg owns the 500 QPS restore (18:00 UTC), the Slack confirmation and the RCA PDF (Wednesday 17:00 UTC). Alex owns `v2.4.3`, Nadia owns the Datadog alert, and Tessa's customer update is marked is_conditional=true \\\"once Greg confirms restoration.\\\"\"}],\"entity_action_f1\":{\"matched_correct_count\":12,\"spurious_or_wrong_items\":[],\"missed_items\":[]},\"executive_signal_score\":14,\"executive_signal_notes\":\"The summary is concise and accurate. It covers the vendor root cause, the internal retry flaw, the cancelled upgrade and rollback, and the pending credit, though it leaves out the `v2.4.3`/`v3.8` identifiers and deadlines. Risk coverage is strong and well calibrated: the restore gap and retry exposure are rated HIGH, while the monitoring blind spot, outstanding SOC2 RCA and unapproved 15% credit are rated MEDIUM.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

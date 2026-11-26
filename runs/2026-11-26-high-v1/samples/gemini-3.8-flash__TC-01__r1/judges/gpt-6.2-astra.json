@@ -1,0 +1,45 @@
+{
+  "sample_id": "gemini-3.8-flash__TC-01__r1",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T06:53:40.064Z",
+  "ended_at": "2026-11-26T06:54:00.837Z",
+  "elapsed_seconds": 20.8,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 10788,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 842,
+    "output_tokens_details": {
+      "reasoning_tokens": 54
+    },
+    "total_tokens": 11630
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The approved quote is “$42,000 per year on a 2-year minimum commitment ($84,000 TCV) billed annually with a 0% Year 2 uplift cap.” The candidate lists both “Procurement's proposed $35,000 annual contract rate” and “Initial 1-year Enterprise annual quote of $48,000 per year” under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The risk entries explicitly label both requests unapproved: “an additional 15% discount on Year 1 subscription” and a request “to waive the one-time $6,500 historical data migration fee requiring CloudPulse Finance approval.” Neither is listed as a final decision.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate rejects “Target go-live date of next Friday the 4th” and records the replacement target as “late next month following completion of Meridian's mandatory three-week InfoSec and Legal review.”\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The task to “Pull the last six months of warehouse API logs from Splunk” has owner “UNASSIGNED” and deadline “UNSPECIFIED.”\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate rejects “Custom direct SAP ECC integration connector for Phase 1” and selects “out-of-the-box automated hourly CSV batch imports into S3 instead.” No connector build appears in the action items.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 8,\n    \"spurious_or_wrong_items\": [\n      \"Elena's ticket deadline is marked “UNSPECIFIED,” although the item's own quote specifies immediate filing upon receipt of Devon's packet.\",\n      \"Sarah's action bundles “Finance's decision” into the Wednesday 5 PM deliverable. The draft is due then; the verdict is to be forwarded only once available.\"\n    ],\n    \"missed_items\": [\n      \"Devon's security packet omits the latest SOC2 bridge letter. The separate IP allowlist action does capture the allowlist and CC to Marcus.\",\n      \"Elena's packet-receipt trigger is present in evidence but missing from the structured deadline.\",\n      \"Sarah's draft Order Form must explicitly separate the approved $42,000/year two-year baseline from the pending 15% Year 1 discount and $6,500 waiver.\",\n      \"The key-terms list gives the $60,000 list price but omits the superseded $48,000/year one-year quote. That quote is correctly recorded elsewhere.\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary clearly distinguishes the approved price from the requested concessions and explains why the launch target moved. The risk list covers the security backlog, procurement threshold, and SLA redline, but rates the two Finance-dependent concessions MEDIUM rather than HIGH.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

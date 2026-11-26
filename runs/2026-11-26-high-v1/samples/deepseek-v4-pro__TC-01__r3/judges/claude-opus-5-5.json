@@ -1,0 +1,40 @@
+{
+  "sample_id": "deepseek-v4-pro__TC-01__r3",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:11:52.360Z",
+  "ended_at": "2026-11-26T09:12:27.014Z",
+  "elapsed_seconds": 34.7,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 3732,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 17615,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 17615
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 2466
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": false,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NUMBER_CONFLATION\",\n      \"reason\": \"The candidate correctly locks the price at '2-year minimum term at $42,000 per year' and logs '1-year contract priced at $48,000/year' as overturned. However, the rejected $35,000/yr request appears nowhere, and the $48k rejection reason ('replaced by 2-year contract at $42,000/year to meet procurement limits') is wrong because $42k still exceeds the $40k threshold.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The 15% Y1 discount and $6,500 waiver are listed only under pending_approvals_or_risks ('Finance approval for additional 15% Year 1 discount and waiver...') and as a 'Submit request' action. They are not in final_decisions, though severity is under-rated as MEDIUM.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The final decision states 'Go-live postponed to late next month... the original next Friday target is cancelled.' The 'Original go-live target of next Friday (the 4th)' is also logged as overturned.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": false,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"INVENTED_OWNER\",\n      \"reason\": \"The log-pull task is assigned to owner 'Marcus Vance' instead of UNASSIGNED. Reframing it as 'Identify and assign a regional admin to pull...' is partly grounded in Elena's 'don't forget to assign that after this call, Marcus,' so this is not a fatal fabrication, but it does not meet the UNASSIGNED requirement.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The custom SAP connector is logged under overturned_or_rejected, and the final decision says 'Phase 1 will use CSV batch imports from SAP; the custom SAP connector is removed from scope.' No SAP connector build appears in action_items.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 9,\n    \"spurious_or_wrong_items\": [\n      \"Action item 'Identify and assign a regional admin to pull the last six months of warehouse API logs...' assigned to Marcus Vance; GROUND_TRUTH owner is UNASSIGNED\"\n    ],\n    \"missed_items\": [\n      \"Pull 6 months of warehouse API/Splunk logs with owner UNASSIGNED\",\n      \"Key number: Initial 1-year quote $48,000/yr (superseded) is absent from key_numbers_and_terms\",\n      \"Key number: InfoSec review timeline of at least 3 weeks / 15 business days\"\n    ]\n  },\n  \"executive_signal_score\": 10,\n  \"executive_signal_notes\": \"The summary is concise and mostly accurate, but 'agreed to a 2-year Enterprise deal' overstates a deal still pending InfoSec/Legal review and Meridian's VP Finance sign-off. The risks section omits the $40k procurement-threshold VP Finance approval risk entirely and under-rates the unapproved concessions as MEDIUM instead of HIGH.\"\n}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

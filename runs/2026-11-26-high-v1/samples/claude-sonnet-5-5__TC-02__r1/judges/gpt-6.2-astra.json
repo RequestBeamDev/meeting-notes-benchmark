@@ -1,0 +1,45 @@
+{
+  "sample_id": "claude-sonnet-5-5__TC-02__r1",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:25:19.833Z",
+  "ended_at": "2026-11-26T07:25:42.677Z",
+  "elapsed_seconds": 22.8,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 9818,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 878,
+    "output_tokens_details": {
+      "reasoning_tokens": 180
+    },
+    "total_tokens": 10696
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC02-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate states “launch is locked for Monday, December 7 at 10 AM Eastern.” It explicitly lists “Launch on Tuesday, December 1 (original target),” “Launch on Thursday, December 3 (interim target),” and “Launch on Friday, December 4 afternoon (Derek's proposal)” under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate lists “In-app Holiday 20% Promo Banner in the V3 billing dashboard” under overturned_or_rejected. The decision is “cut from V1,” not a commitment to build or ship it.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The public pricing FAQ action says “Nobody took ownership” and gives the owner as “UNASSIGNED.”\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate states “The '99.99%' billing uptime stat is dropped from the Monday LinkedIn/social copy” and identifies the “MSA SLA of 99.9%.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 5,\n    \"spurious_or_wrong_items\": [\n      \"Priya's Friday afternoon visual sign-off is marked conditional; ground truth includes it in her unconditional Legal action.\"\n    ],\n    \"missed_items\": [\n      \"Carlos's action covers testing and reporting but omits his composite-constraint and Redis-lock fix, the 24-hour duration, and the JSONB consent keys.\",\n      \"Priya's Thursday wording handoff is correct, but her full commitment is not captured with the correct status.\",\n      \"Chloe's conditional Friday-noon action omits the Playwright E2E test updates; generic staging QA does not specify that work.\",\n      \"Derek's rescheduling action gives December 7 and the end-of-day coordination deadline but omits the 10 AM Eastern target time for the blast and embargo.\",\n      \"The load-test metric gives the 2,000 req/min burst rate, not the full acceptance target of sustaining that rate for 24 hours. The duration appears outside the two scored sections.\",\n      \"The 42,000-subscriber HubSpot audience is missing.\"\n    ]\n  },\n  \"executive_signal_score\": 12,\n  \"executive_signal_notes\": \"The summary clearly explains the date changes and Friday veto, but its legal framing omits California's auto-renewal rules. The risk list correctly rates the webhook defect HIGH and the Friday wording slip and ownerless FAQ MEDIUM, but duplicates the legal issue at HIGH and incorrectly treats Carlos's consent logging as uncommitted.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

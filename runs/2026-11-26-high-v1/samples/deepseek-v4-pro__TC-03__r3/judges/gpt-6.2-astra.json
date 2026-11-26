@@ -1,0 +1,45 @@
+{
+  "sample_id": "deepseek-v4-pro__TC-03__r3",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:42:16.796Z",
+  "ended_at": "2026-11-26T09:42:44.231Z",
+  "elapsed_seconds": 27.4,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 7563,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 923,
+    "output_tokens_details": {
+      "reasoning_tokens": 156
+    },
+    "total_tokens": 8486
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate distinguishes the approved “10% service credit ($1,000) as invoice credit, not cash refund” from the “Additional 20% ($2,000) discretionary credit pending VP Finance approval.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate attributes Tuesday to “a regional load-balancer failover” and correctly overturns the initial blame for Thursday: “Root cause was client's own expired production API token (12-month auto-expiration) causing HTTP 401 errors, not a CloudPulse outage.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": false,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"MISSED_RISK\",\n      \"reason\": \"The HIGH-risk entry identifies the “CFO evaluating NovaFlow competitor proposal at $96,000/year (20% less than current $120,000)” but omits the CFO's separate 15% SaaS spending-cut mandate. The competitor evaluation and churn threat were not missed.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The task “Audit the Tuesday webhook dead-letter queue for any dropped or stuck orders” has owner “UNASSIGNED,” and the candidate separately records that “about 140 order webhook payloads landed in our dead-letter queue.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate uses “SLA service credit” and “order webhook payloads” without inventing a vendor or financial term, and it does not attribute the Director of Ops remark to Liam.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 8,\n    \"spurious_or_wrong_items\": [\n      \"The discretionary-credit escalation action sets is_conditional to false rather than the expected true; its prose correctly leaves approval pending.\",\n      \"Jordan's token-expiry documentation action gives the deadline as UNSPECIFIED rather than today/right away.\"\n    ],\n    \"missed_items\": [\n      \"The escalation action omits the written overtime breakdown to accompany the $2,000 request and does not match the expected conditional status.\",\n      \"The documentation action misses immediate delivery and does not identify the automated 30-day expiry notice.\",\n      \"The Tuesday outage metric gives duration and uptime but omits the Nov 17, 10:00 AM–2:00 PM ET window.\",\n      \"The compared action and metric lists omit the total requested 30%/$3,000 cash refund; it is captured only under overturned_or_rejected.\"\n    ]\n  },\n  \"executive_signal_score\": 12,\n  \"executive_signal_notes\": \"The summary clearly separates the two incidents, approved credit and pending decisions without implying a renewal commitment. The risk ratings are sound, but the churn entry omits the 15% spending mandate and Jan 8 decision horizon, and the queue entry omits the scale and urgency of verifying 140 payloads before Black Friday.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "sample_id": "gpt-6.2-sol__TC-03__r3",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:41:04.175Z",
+  "ended_at": "2026-11-26T09:42:16.769Z",
+  "elapsed_seconds": 72.6,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 8457,
+    "completion_tokens_details": {
+      "reasoning_tokens": 7501
+    },
+    "prompt_tokens": 11950,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 20407
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Clearly distinguishes the approved 10% ($1,000) invoice credit from the unapproved 20% ($2,000) VP Finance escalation (e.g., 'CloudPulse will apply the automatic 10% ($1,000) SLA credit to Apex's December invoice by Friday; it is an invoice credit, not a cash refund') and places the 30% ($3,000) cash refund in overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Accurately separates Tuesday's 4-hour CloudPulse us-east-1 load-balancer failover outage from Thursday's 6-hour freeze, stating in final_decisions and overturned_or_rejected that 'Thursday's six-hour inventory freeze was caused by Apex's expired production API token, not by a CloudPulse outage' with CloudPulse returning HTTP 401.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Flags the churn risk as HIGH severity in pending_approvals_or_risks ('The January 8 renewal is at risk: Apex's CFO is evaluating a NovaFlow bundle priced 20% below CloudPulse') and captures the ~$96,000/yr quote and 15% SaaS spend-reduction target in key_numbers_and_terms.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Does not invent an owner for the dead-letter queue audit, explicitly stating in pending_approvals_or_risks that 'No Apex export or audit owner was confirmed' and marking the related CloudPulse ingestion-log cross-check action item as UNASSIGNED.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Cleanly normalizes ASR noise ('SLA credit', no 'Strife' or 'sleigh credit' hallucinations) and even correctly resolves the misattributed 00:07:42 speaker line ('I'll tell my VP that...') to Rachel Kim.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 10,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Unassigned action item to audit the 140 Tuesday dead-letter queue webhook payloads against ERP fulfillment records (only CloudPulse's conditional ingestion-log cross-check was listed in action_items, though the open ERP reconciliation was noted in pending_approvals_or_risks)\",\n      \"Client-requested total 30% ($3,000) refund figure omitted from key_numbers_and_terms (only the incremental 20% / $2,000 unapproved discretionary credit was listed there, while 30% / $3,000 appeared in overturned_or_rejected)\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The meeting_summary is crisp, accurate, and covers all key commercial and technical outcomes, and pending_approvals_or_risks captures all major risks plus NovaFlow's migration constraints as leverage; minor deductions only for omitting the 15% CFO SaaS-cut mandate inside the churn risk entry and not naming NovaFlow or the January 8 renewal date in the summary.\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

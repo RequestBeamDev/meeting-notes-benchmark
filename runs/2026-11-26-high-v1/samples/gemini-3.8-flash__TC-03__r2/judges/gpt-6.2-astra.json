@@ -1,0 +1,45 @@
+{
+  "sample_id": "gemini-3.8-flash__TC-03__r2",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:11:20.866Z",
+  "ended_at": "2026-11-26T08:11:48.508Z",
+  "elapsed_seconds": 27.6,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 8330,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 930,
+    "output_tokens_details": {
+      "reasoning_tokens": 63
+    },
+    "total_tokens": 9260
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate distinguishes the approved “10% ($1,000) SLA service credit to Apex's December invoice” from the “20% invoice credit request ($2,000)” that “is unapproved and requires VP of Finance authorization.” It rejects the $3,000 cash demand, though “vendor policy does not permit cash refunds” overstates a practice described as almost never granting them.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate attributes Tuesday to a “regional load-balancer failover failure in us-east-1” and Thursday's six-hour freeze to “Apex's own unrotated, expired API token,” with CloudPulse “returning HTTP 401 Unauthorized the whole time.” It omits the token's 12-month lifetime but preserves the causal reversal.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The HIGH risk explicitly states that the “Apex CFO evaluates a competing proposal from NovaFlow offering 20% lower pricing ($96,000/year) amid a corporate 15% SaaS reduction mandate.” The renewal entry supplies “45 days (January 8 renewal date).”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The task “Audit webhook dead-letter queue from Tuesday's outage” has owner “UNASSIGNED,” and the candidate identifies “140 order webhook payloads.” The incorrect Jordan assignment is for the separate conditional ingestion-log cross-check, not the audit.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate uses “SLA service credit” and describes the real technical issue as “expired API credentials.” It introduces neither a fictitious webhook vendor nor a financial term from the ASR noise, and does not attribute the Director of Ops remark to Liam.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 9,\n    \"spurious_or_wrong_items\": [\n      \"The discretionary-credit escalation is marked is_conditional: false rather than true; the escalation and Tuesday reply are promised, but approval is not.\",\n      \"The token-expiry documentation task gives an UNSPECIFIED deadline despite Jordan saying he was sending it immediately.\",\n      \"The conditional ingestion-log cross-check is assigned to Jordan, but Jordan offered support engineers to perform it if Apex exported the event IDs.\",\n      \"The scheduling-slots item treats “next week” as the deadline for sending slots; it describes the proposed meeting times, not a send deadline.\"\n    ],\n    \"missed_items\": [\n      \"The Finance escalation item lacks the required overtime breakdown attachment and the ground-truth conditional status.\",\n      \"The documentation action misses the today/right-away timing.\",\n      \"The key-number entries capture the extra 20% ($2,000), but not the client's total 30% ($3,000) cash request; that total appears only under rejected items.\"\n    ]\n  },\n  \"executive_signal_score\": 11,\n  \"executive_signal_notes\": \"The summary clearly separates the incidents and credit decisions, but says the parties “scheduled” a meeting when Jordan had only agreed to schedule it, and leaves the CFO's competing offer out of the renewal summary. The risk list correctly rates churn and Finance approval HIGH, but rates the unverified queue HIGH rather than MEDIUM and does not flag the audit's ownership gap there.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

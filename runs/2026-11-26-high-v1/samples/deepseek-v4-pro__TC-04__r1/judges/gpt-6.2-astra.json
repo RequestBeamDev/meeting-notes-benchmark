@@ -1,0 +1,45 @@
+{
+  "sample_id": "deepseek-v4-pro__TC-04__r1",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:14:18.203Z",
+  "ended_at": "2026-11-26T07:14:37.598Z",
+  "elapsed_seconds": 19.4,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 8193,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 797,
+    "output_tokens_details": {
+      "reasoning_tokens": 60
+    },
+    "total_tokens": 8990
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The summary identifies the reset “from 500 QPS to 200 QPS” and says retries “with no backoff amplified the 429s into 502 failures.” The decisions explicitly say “not Redis memory exhaustion” and “Redis cluster will not be upgraded from 32GB to 64GB and deployment v2.4.1 will not be rolled back.”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate distinguishes “gateway v3.8,” the cancelled “v2.4.1 rollback,” and “Hotfix version (final)” as “v2.4.3.” It separates the “340 QPS” peak from the reset “from 500 QPS to 200 QPS” and says retries “amplified the 429s into 502 failures”; the skipped v2.4.2 tag is omitted, not conflated.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The pending-risk entry states the 15% credit “has been requested but requires approval from GeoRate's account director.” No final decision grants the credit.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Both vendor tasks name “Greg Holloway,” while the hotfix and alert name “Alex Rivera” and “Nadia Benali,” respectively. The “Tessa Brooks” action is expressly gated on “once Greg confirms the 500 QPS limit is restored.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 7,\n    \"spurious_or_wrong_items\": [\n      \"Tessa's status-update deadline is recorded as “UNSPECIFIED” rather than today after Greg confirms restoration.\",\n      \"Greg's credit-verdict action is marked is_conditional=false rather than true; the verdict depends on the account director.\"\n    ],\n    \"missed_items\": [\n      \"Greg's restore action omits the synthetic 300 QPS smoke test and confirmation in shared Slack.\",\n      \"Alex's action omits closing the Redis Terraform PR after the call; cancelling the upgrade does not record that assignment.\",\n      \"Tessa's action captures the trigger but not the same-day deadline in the deadline field.\",\n      \"Greg's Thursday credit follow-up omits the required conditional status in the action item.\",\n      \"The software-version record omits v2.4.2 as the abandoned staging tag that was skipped.\"\n    ]\n  },\n  \"executive_signal_score\": 9,\n  \"executive_signal_notes\": \"The summary clearly explains the 429-to-502 cascade and both cancellations, but omits the scale of customer impact. The risk section correctly treats the credit as pending and MEDIUM severity, yet misses the HIGH operational risk: another spike above 200 QPS could cause failures before GeoRate verifies the 500 QPS restore.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

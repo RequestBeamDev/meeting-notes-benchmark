@@ -1,0 +1,45 @@
+{
+  "sample_id": "deepseek-v4.1-flash__TC-03__r1",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T06:59:20.923Z",
+  "ended_at": "2026-11-26T06:59:44.581Z",
+  "elapsed_seconds": 23.7,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 8711,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 849,
+    "output_tokens_details": {
+      "reasoning_tokens": 144
+    },
+    "total_tokens": 9560
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate distinguishes the approved “$1,000” service credit “toward the December invoice rather than a cash refund” from the “extra 20% ($2,000) discretionary credit” that “is unapproved.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"It separates “Tuesday's four-hour us-east-1 load-balancer outage” from Thursday's freeze, which it traces to “Apex's own expired production API token returning HTTP 401.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"It rates the CFO's review of a bid “roughly 20% below the current $120,000 contract (~$96,000/year)” as HIGH churn risk and identifies the mandate to “cut SaaS spend by 15%” ahead of the January 8 renewal.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"For the “Unverified ~140 order webhook payloads,” the candidate explicitly says “no internal owner has been assigned to the audit.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": false,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"ASR_ERROR\",\n      \"reason\": \"It uses “SLA service credit” correctly but assigns “Tell his VP that Thursday's six-hour freeze was Apex's own expired API token” to “Liam O'Connor.” That commitment came from Rachel's misattributed Director of Ops turn.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 9,\n    \"spurious_or_wrong_items\": [\n      \"Jordan's Finance escalation and response is marked is_conditional: false rather than true; the prose correctly leaves approval open.\",\n      \"Jordan's token-expiry documentation task has deadline UNSPECIFIED rather than today/right away.\",\n      \"The commitment to brief the VP on Thursday's root cause is assigned to Liam instead of Rachel.\"\n    ],\n    \"missed_items\": [\n      \"Conditional status on the extra $2,000 Finance credit action.\",\n      \"Immediate deadline for Jordan to send the token-expiry webhook documentation.\",\n      \"Unassigned action to reconcile all 140 payloads against ERP fulfillment records. The conditional export for a support ingestion-log check is a valid separate step, not the reconciliation itself.\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary clearly separates incident ownership, approved relief and unresolved renewal terms. The risk section quantifies the competitive threat and Finance dependency, but rates the unverified queue HIGH rather than MEDIUM despite no confirmed dropped orders.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

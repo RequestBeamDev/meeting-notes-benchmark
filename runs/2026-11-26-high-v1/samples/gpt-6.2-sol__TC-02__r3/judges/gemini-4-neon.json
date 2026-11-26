@@ -1,0 +1,34 @@
+{
+  "sample_id": "gpt-6.2-sol__TC-02__r3",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:53:16.222Z",
+  "ended_at": "2026-11-26T08:54:04.378Z",
+  "elapsed_seconds": 48.2,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 5052,
+    "completion_tokens_details": {
+      "reasoning_tokens": 4431
+    },
+    "prompt_tokens": 13690,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 18742
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC02-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate locks 'Monday, December 7 at 10 AM Eastern' in final_decisions and key_numbers_and_terms, and explicitly logs 'Tuesday, December 1 launch target', 'Tentative Thursday, December 3 launch', and 'Friday, December 4 afternoon launch' under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate logs 'V1 in-dashboard 20% holiday promo banner and the fallback static banner with a hardcoded Stripe checkout link' under overturned_or_rejected and only includes Derek's approved alternative ('Put the holiday offer on the landing page and in outbound emails') in action_items.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate assigns owner 'UNASSIGNED' to 'Update the public pricing FAQ to explain how mid-cycle seat true-ups are billed on the next monthly invoice' in action_items and flags the missing owner in pending_approvals_or_risks.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate logs 'Public LinkedIn claim of 99.99% billing uptime' under overturned_or_rejected noting the actual '99.9% MSA SLA', records '99.9% uptime' under Contractual MSA SLA, and includes Derek's action item to remove the uptime statistic from social copy.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": []\n  },\n  \"executive_signal_score\": 15,\n  \"executive_signal_notes\": \"The meeting_summary is crisp, accurate, and captures the final launch date, replaced targets, remaining blockers, and cut scope (7/7). All operational, legal, and ownership risks are thoroughly covered in pending_approvals_or_risks with well-calibrated HIGH and MEDIUM severities (8/8).\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

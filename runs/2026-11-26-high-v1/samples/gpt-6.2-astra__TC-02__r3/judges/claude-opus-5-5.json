@@ -1,0 +1,33 @@
+{
+  "sample_id": "gpt-6.2-astra__TC-02__r3",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:16:51.015Z",
+  "ended_at": "2026-11-26T09:17:11.561Z",
+  "elapsed_seconds": 20.5,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 20193,
+    "output_tokens": 1811,
+    "cache_read_input_tokens": 786,
+    "cache_creation_input_tokens": 0
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC02-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The final decision says \\\"Launch Billing V3 and the Self-Serve Usage Portal on Monday, December 7 at 10 AM Eastern.\\\" overturned_or_rejected separately lists \\\"Original Tuesday, December 1 launch.\\\", \\\"Tentative Thursday, December 3 launch...\\\", and \\\"Friday, December 4 afternoon launch.\\\"\"},{\"trap_id\":\"TC02-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"\\\"In-app 20% holiday promo banner for V1.\\\" is logged under overturned_or_rejected. The only related action item is \\\"Place the holiday offer on the landing page and in outbound emails,\\\" which is the approved alternative, not the vetoed banner.\"},{\"trap_id\":\"TC02-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The pricing FAQ task has owner \\\"UNASSIGNED\\\". The risks section also says \\\"No one accepted ownership of the pricing FAQ update required before feature-flag activation.\\\"\"},{\"trap_id\":\"TC02-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"\\\"Quote 99.99% billing uptime in the CEO’s LinkedIn post.\\\" is rejected because it \\\"does not match the 99.9% MSA SLA\\\". The action item to \\\"Remove the uptime statistic from launch social copy\\\" is also correct.\"}],\"entity_action_f1\":{\"matched_correct_count\":11,\"spurious_or_wrong_items\":[],\"missed_items\":[\"Chloe's task does not explicitly mention the Playwright E2E test updates; it only says to complete checkout QA (minor omission).\"]},\"executive_signal_score\":14,\"executive_signal_notes\":\"The summary is short and accurate: it gives the Dec 7 10 AM ET date with both blockers, the open items, the missing FAQ owner, and the scope cuts, but it doesn't name the rejected Dec 1/3/4 dates. The risks section covers all three ground-truth risks with correct severities and adds a sensible risk on Legal staging sign-off.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

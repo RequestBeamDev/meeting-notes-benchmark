@@ -1,0 +1,45 @@
+{
+  "sample_id": "kimi-k3__TC-02__r2",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:26:23.580Z",
+  "ended_at": "2026-11-26T08:26:54.695Z",
+  "elapsed_seconds": 31.1,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 9403,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 981,
+    "output_tokens_details": {
+      "reasoning_tokens": 274
+    },
+    "total_tokens": 10384
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC02-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate states “Final launch date locked: Monday, December 7 at 10 AM Eastern” and lists “Original launch date of Tuesday, December 1,” “Revised launch date of Thursday, December 3,” and “Friday, December 4 launch” as rejected.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate lists “In-app Holiday 20% Promo Banner inside the V3 billing dashboard” under rejected items. Its decision records that the banner was “officially cut from V1,” not that anyone will build it.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The FAQ action names “UNASSIGNED” as owner, and the risk entry confirms it “received no owner before the call moved on.”\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate records the LinkedIn decision as “with the uptime claim dropped” and explains that the proposed 99.99% claim “does not match the contractual MSA SLA of 99.9%.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 7,\n    \"spurious_or_wrong_items\": [\n      \"Carlos’s consent-metadata action gives “Within twenty minutes” as a deadline; twenty minutes was an effort estimate, not a promised delivery time.\",\n      \"Priya’s Friday staging sign-off is marked conditional, whereas ground truth records it as part of her committed legal action.\",\n      \"The FAQ deadline field says “UNSPECIFIED,” contradicting the pre-feature-flag deadline stated in the task itself.\"\n    ],\n    \"missed_items\": [\n      \"Carlos’s combined backend action is only a partial match: the fix, soak test and Wednesday report are captured, but the metadata subtask has an invented deadline.\",\n      \"Priya’s wording delivery and sign-off times are captured, but the sign-off commitment has the wrong status.\",\n      \"Chloe’s action omits the requirement that both consent boxes start unchecked, one for annual renewal and one for mid-cycle seat overages.\",\n      \"The FAQ action omits the essential customer-facing explanation that true-ups appear on the next monthly invoice and fails to record the known deadline in its deadline field.\"\n    ]\n  },\n  \"executive_signal_score\": 13,\n  \"executive_signal_notes\": \"The summary clearly explains the date changes, but “EU/UK” leaves out the California legal basis, and Friday-noon QA reads as unconditional despite its dependency on approved copy. The risk list correctly rates the webhook gate HIGH and the counsel delay and ownerless FAQ MEDIUM; stating the projected 72 affected workspaces there would make the billing exposure clearer.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

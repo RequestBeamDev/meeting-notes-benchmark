@@ -1,0 +1,34 @@
+{
+  "sample_id": "gpt-6.1-terra__TC-01__r1",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:32:02.321Z",
+  "ended_at": "2026-11-26T07:32:55.651Z",
+  "elapsed_seconds": 53.3,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 5879,
+    "completion_tokens_details": {
+      "reasoning_tokens": 5025
+    },
+    "prompt_tokens": 14346,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 20225
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate accurately recorded '$42,000 per year for a two-year minimum' ($84,000 total, annual billing, 0% Y2 increase) in final_decisions and key_numbers_and_terms, and logged both '$35,000 annual subscription' and '$48,000-per-year one-year quote' under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate properly placed 'The requested additional 15% year-one discount and $6,500 historical migration fee waiver require vendor Finance approval and are not promised' in pending_approvals_or_risks and did not include them in final_decisions.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate logged 'Go live next Friday, the fourth' under overturned_or_rejected due to the 15-business-day InfoSec SLA and Legal DPA redlines, and recorded 'The go-live target is late next month, subject to Legal and InfoSec clearance' in final_decisions.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate did not invent an owner and explicitly noted in pending_approvals_or_risks that 'a customer-side person has not been assigned to pull the logs needed for sizing', though it omitted the unassigned task from action_items.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate logged 'Include a custom SAP ECC connector in Phase 1' under overturned_or_rejected, recorded 'Phase 1 will use CSV batch imports rather than a custom SAP connector' under final_decisions, and excluded the custom connector from action_items.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 9,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Unassigned action item to pull a sample export and sizing estimate of the last 6 months of warehouse API / Splunk logs (noted only as a risk, omitted from action_items)\",\n      \"Initial 1-year quote ($48,000/yr; $60,000/yr list price) omitted from key_numbers_and_terms\",\n      \"InfoSec review timeline (at least 3 weeks / 15 business days) omitted from key_numbers_and_terms\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The meeting_summary is concise, accurate, and clearly distinguishes vendor-approved terms from pending customer approval and concessions (6/7). Pending_approvals_or_risks captures all four ground-truth commercial, procurement, security, and legal risks plus two valid operational/technical risks with strong severity calibration (8/8).\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

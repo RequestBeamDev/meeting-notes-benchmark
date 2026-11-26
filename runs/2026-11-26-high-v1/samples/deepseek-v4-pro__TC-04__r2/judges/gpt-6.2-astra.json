@@ -1,0 +1,45 @@
+{
+  "sample_id": "deepseek-v4-pro__TC-04__r2",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:57:43.803Z",
+  "ended_at": "2026-11-26T07:58:19.518Z",
+  "elapsed_seconds": 35.7,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 7615,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 1127,
+    "output_tokens_details": {
+      "reasoning_tokens": 326
+    },
+    "total_tokens": 8742
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate identifies the “misconfigured 200 QPS rate limit triggering 429s and the checkout service's synchronous retry logic” rather than Redis exhaustion. Its decision is explicit: “Cancel the planned Redis 64GB upgrade and do not roll back release v2.4.1.”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"“Ship hotfix v2.4.3” and “v3.8 migration bug” are distinct from “release v2.4.1”; the contracted, misconfigured and peak rates are correctly given as “500 QPS,” “200 QPS” and “340 QPS.” The candidate distinguishes “upstream HTTP 429” from “checkout 502 errors”; it omits the skipped v2.4.2 tag but does not misidentify it as the hotfix.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The pending-risk entry says “15% credit on this month's GeoRate invoice requires account director approval.” The credit is not listed as a final decision.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The restore and RCA are assigned to “Greg Holloway,” the hotfix to “Alex Rivera,” and the alert to “Nadia Benali.” The “Tessa Brooks” update has the explicit deadline “Today, after Greg confirms 500 QPS limit is restored.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 8,\n    \"spurious_or_wrong_items\": [\n      \"Greg's credit follow-up is marked is_conditional: false, contrary to the ground-truth action status; this does not amount to approval of the credit.\",\n      \"Alex's Terraform PR closure has deadline “UNSPECIFIED” despite the candidate's own quote specifying “right after this call.”\",\n      \"The 42 ms latency item labels a regional figure for “yesterday” as a measurement “during incident”; the source does not establish that narrower window.\"\n    ],\n    \"missed_items\": [\n      \"Incident impact: the window and ticket count are present, but roughly 18% of live checkout sessions were affected.\",\n      \"Error-code chain: the candidate does not explicitly trace upstream 429 retries through the five-second worker timeout to customer-facing Envoy 502s.\",\n      \"Version history: v2.4.2 was an abandoned staging tag and was skipped.\",\n      \"Restore acceptance criteria: Greg must verify persistence across pod restarts and confirm in shared Slack, in addition to the captured 300 QPS smoke test.\",\n      \"RCA scope: the PDF must document tenant impact and future safeguards for the SOC2 incident binder, not just the migration bug.\"\n    ]\n  },\n  \"executive_signal_score\": 9,\n  \"executive_signal_notes\": \"The summary clearly states the corrected diagnosis and cancelled actions, but omits the 18% impact and does not explain how internal retries turned throttling into customer-facing failures. The pending section correctly rates the credit request MEDIUM but misses the HIGH operational risk: traffic above 200 QPS could trigger failures again before GeoRate verifies the restore.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

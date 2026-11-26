@@ -1,0 +1,45 @@
+{
+  "sample_id": "claude-sonnet-5-5__TC-03__r2",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:36:15.314Z",
+  "ended_at": "2026-11-26T08:36:39.029Z",
+  "elapsed_seconds": 23.7,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 8651,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 918,
+    "output_tokens_details": {
+      "reasoning_tokens": 153
+    },
+    "total_tokens": 9569
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate describes the $1,000 as “an invoice credit and not a cash refund” and states, “The additional 20% ($2,000) discretionary credit is NOT approved.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Tuesday is recorded as “4 hours, Nov 17, 10:00 AM–2:00 PM Eastern; regional load-balancer failover failure in us-east-1.” Thursday is separately attributed to the client: “About 6 hours; client's production API token expired after its 12-month auto-expiration; HTTP 401 Unauthorized.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate rates both “the client's CFO is reviewing an annual bundle proposal from NovaFlow priced 20% under the current contract (about $96,000 a year)” and “the CFO is requiring a 15% SaaS spend cut next fiscal year” as HIGH. It also records “January 8, about 45 days out, on the $120,000 annual agreement.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The audit explicitly covers “about 140 payloads” and has owner “UNASSIGNED,” consistent with the candidate's observation that “No owner was named.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate uses “SLA service credit” and “inventory/webhook freeze” without inventing a vendor or financial term from the ASR noise. It correctly notes that the “speaker label appears misattributed to Liam; context indicates Rachel.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [\n      \"Jordan's discretionary-credit escalation is marked is_conditional=false rather than true as specified in ground truth, although the narrative correctly says approval is pending.\",\n      \"The written escalation and overtime attachment are split into an UNASSIGNED task; they belong to Jordan's Finance escalation.\",\n      \"The audit item adds “export the 140 failed event IDs” as unconditional work. The audit itself is correctly captured, but exporting IDs was only a prerequisite for optional support assistance.\"\n    ],\n    \"missed_items\": [\n      \"No fully correct entry for Jordan's conditional $2,000 VP Finance escalation with the overtime breakdown attached and an answer due Tuesday next week.\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary clearly separates the incidents, approved credit, pending request, and uncommitted renewal; the risk section quantifies both the competing offer and the CFO's cost mandate. The main calibration error is rating the 140 unverified payloads HIGH rather than MEDIUM: most replayed, and no dropped order was confirmed.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

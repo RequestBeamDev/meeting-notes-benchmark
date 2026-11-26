@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6.2-sol__TC-04__r1",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:20:11.721Z",
+  "ended_at": "2026-11-26T07:20:31.674Z",
+  "elapsed_seconds": 20,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2089,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 16286,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 16286
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 897
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate states the confirmed trigger was \\\"GeoRate's v3.8 migration overwriting the tenant's contracted 500 QPS limit with the 200 QPS standard-tier default\\\", amplified by \\\"Checkout's synchronous retries of GeoRate HTTP 429s\\\". It lists the Redis exhaustion hypothesis, the 32→64 GB upgrade and the v2.4.1 rollback under overturned_or_rejected, and decides to \\\"Cancel the 64 GB Redis upgrade and keep checkout v2.4.1 in production without a rollback.\\\"\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate correctly states \\\"v2.4.3 is the hotfix; v2.4.2 was an abandoned staging tag\\\", names gateway v3.8, and keeps 500 QPS contracted, 200 QPS erroneous cap and 340 QPS peak separate. It assigns HTTP 429 to the upstream and HTTP 502 to customers (\\\"retries of GeoRate HTTP 429s caused worker timeouts and the customer-facing HTTP 502s\\\"), and gets the 47-minute window (14:12–14:59 UTC) right.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The 15% credit appears only in pending_approvals_or_risks (\\\"unapproved and requires the account director's review\\\") and in key numbers (\\\"15% of this month's GeoRate invoice; not approved\\\"). The action item explicitly says \\\"without committing to approval.\\\"\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Ownership is correct throughout. Greg owns the 500 QPS restore (18:00 UTC today), the Slack confirmation, the RCA PDF (Wednesday 17:00 UTC) and the credit escalation. Alex owns v2.4.3, the WARN logging and the Terraform PR closure; Nadia owns the Datadog alert. Tessa's update is marked is_conditional true, \\\"once Greg confirms restoration of the 500 QPS limit.\\\"\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 12,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": []\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary is concise and accurate: 47 min, ~18% 502s, the 500→200 QPS vendor root cause with the retry amplification, the Redis upgrade and rollback cancelled, the conditional customer update and the unapproved 15% credit. The risks correctly rate the unconfirmed 500 QPS restore HIGH and the credit as pending, and add valid resilience, monitoring and SOC2-RCA risks. The restore risk does not explicitly call out exposure to a traffic spike while still capped at 200 QPS, and the credit report-back item is not flagged conditional.\"\n}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

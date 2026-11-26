@@ -1,0 +1,45 @@
+{
+  "sample_id": "gemini-4-neon__TC-02__r2",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:25:33.734Z",
+  "ended_at": "2026-11-26T08:26:04.521Z",
+  "elapsed_seconds": 30.8,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 10574,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 1072,
+    "output_tokens_details": {
+      "reasoning_tokens": 392
+    },
+    "total_tokens": 11646
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC02-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The final decision is “Launch Billing V3 and the Self-Serve Usage Portal on Monday, December 7 at 10 AM Eastern.” The rejected list separately identifies “Tuesday, December 1,” “Thursday, December 3,” and “Friday, December 4 afternoon.”\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The banner is logged as “Vetoed by Engineering and PM.” The decision is to “Cut the in-app Holiday 20% Promo Banner from Billing V3 V1,” not to build it, and no action item reinstates it.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The task to “Update the public pricing FAQ section explaining how mid-cycle seat true-ups are billed on the next monthly invoice” has owner “UNASSIGNED” and deadline “Before flipping the feature flag.”\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate explicitly records “dropping the 99.99% billing uptime statistic from social copy” and identifies the contractual figure as “99.9% (99.99% claim rejected for public marketing).”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 8,\n    \"spurious_or_wrong_items\": [\n      \"Carlos’s consent_metadata action has deadline “UNSPECIFIED”; the ground truth includes it in his Wednesday-EOD deliverable.\",\n      \"Priya’s Friday visual sign-off is marked conditional; the ground truth records it as a committed part of her legal action.\"\n    ],\n    \"missed_items\": [\n      \"Carlos’s action items cover testing, reporting, and metadata, but do not assign him the composite-constraint and Redis-lock fix itself; it appears only as a decision.\",\n      \"Priya’s wording and sign-off deadlines are both present, but her full commitment is not captured with the correct status.\",\n      \"Derek’s rescheduling action gives December 7 and the EOD coordination deadline, but does not specify 10 AM Eastern for the blast and embargo. That time is stated for the product launch only.\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary clearly separates the locked launch from rejected options, and the risk list distinguishes the high-risk webhook gate from the medium counsel-delay and FAQ ownership risks. The webhook risk would be more useful with the projected 72 affected workspaces stated alongside it; the Safari risk also overstates exposure by treating mobile email clicks as evidence of a viewport under 375 pixels.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

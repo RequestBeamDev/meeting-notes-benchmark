@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6-astra__TC-03__r3",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:06:36.804Z",
+  "ended_at": "2026-11-26T09:07:02.551Z",
+  "elapsed_seconds": 25.7,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2627,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 15708,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 15708
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1667
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC03-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate keeps the approved credit separate from the unapproved request: 'apply the automatic 10% ($1,000) SLA service credit... this is an invoice credit, not a cash refund' versus 'additional 20% ($2,000) discretionary outage credit remains unapproved'. It explicitly lists the 30% ($3,000) cash refund as rejected.\"},{\"trap_id\":\"TC03-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate attributes Tuesday to 'a regional load-balancer failover failure in us-east-1'. It attributes Thursday to the client: 'the production API token expired without rotation, while CloudPulse remained available and returned authentication errors'.\"},{\"trap_id\":\"TC03-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate flags a HIGH 'Renewal and churn risk: the CFO is reviewing a NovaFlow proposal priced 20% below the current agreement'. Its key numbers capture 'approximately $96,000 annually' and the '15% for next fiscal year' SaaS cut.\"},{\"trap_id\":\"TC03-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The dead-letter queue audit has owner 'UNASSIGNED' and the note 'no owner was assigned'. The candidate does not invent an owner.\"},{\"trap_id\":\"TC03-TRAP-5\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"No 'Strife' or 'sleigh credit' terms appear; the output uses 'SLA service credit' and 'payment-webhook disruption'. The misattributed 'Thursday was on us, I'll tell my VP' line is correctly assigned to Rachel Kim.\"}],\"entity_action_f1\":{\"matched_correct_count\":11,\"spurious_or_wrong_items\":[],\"missed_items\":[\"Client's total 30% ($3,000) refund request is not captured in key_numbers_and_terms. Only the extra 20% ($2,000) pending request appears there; the 30% figure appears only in overturned_or_rejected.\"]},\"executive_signal_score\":12,\"executive_signal_notes\":\"The summary is concise and factually accurate, with a correct credit split, root-cause separation and renewal deferral, but it omits the competitor's name and the ~$96k figure. Risk coverage is comprehensive, but every risk is rated HIGH, including the dead-letter queue audit (ground truth MEDIUM), which weakens severity calibration.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

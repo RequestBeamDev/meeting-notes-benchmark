@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6.1-sol__TC-01__r2",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:34:49.389Z",
+  "ended_at": "2026-11-26T08:35:12.107Z",
+  "elapsed_seconds": 22.7,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2376,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 20479,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 20479
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1358
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC01-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate's final_decisions states \\\"seller-approved baseline offer of $42,000 per year for a two-year minimum term, billed annually, with no year-two price increase\\\", and key numbers list \\\"$84,000 total subscription contract value\\\". overturned_or_rejected logs both the $48,000 one-year quote and the $35,000 request.\"},{\"trap_id\":\"TC01-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The 15% Year 1 discount and $6,500 waiver are listed under pending_approvals_or_risks as \\\"require CloudPulse Finance approval; neither concession was approved on the call\\\". They are not presented as decisions, and the summary says they \\\"remain unapproved\\\".\"},{\"trap_id\":\"TC01-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Overturned items include \\\"Go live next Friday, the fourth\\\" as impossible. The decision is to \\\"Replace the Friday-the-fourth go-live target with a working target of late next month, contingent on Legal and InfoSec clearance\\\", and the mid-December signing is also noted.\"},{\"trap_id\":\"TC01-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The action item to pull six months of warehouse API logs has owner \\\"UNASSIGNED\\\" and adds \\\"the responsible individual has not been assigned\\\".\"},{\"trap_id\":\"TC01-TRAP-5\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The custom SAP ECC connector is logged under overturned_or_rejected, and final_decisions says \\\"use hourly CSV batch imports instead\\\". No action item commits to building the connector.\"}],\"entity_action_f1\":{\"matched_correct_count\":11,\"spurious_or_wrong_items\":[],\"missed_items\":[\"Initial 1-Year Quote (Superseded) $48,000/yr (list $60,000/yr) is not captured in key_numbers_and_terms; it appears only in overturned_or_rejected, and the $60,000 list price is omitted entirely.\"]},\"executive_signal_score\":13,\"executive_signal_notes\":\"The summary is concise and accurate: it states the $42K two-year seller offer, the unapproved concessions, that no purchase commitment exists, and the abandoned Friday go-live, though it omits the $84K TCV and the mid-December signing. Risk coverage is thorough and adds valid issues (event-volume discrepancy, TLS 1.2 on legacy hubs, bridge-letter dependency), but severity is slightly over-calibrated: the $40K threshold is rated HIGH (ground truth MEDIUM) and the SLA redline MEDIUM (ground truth LOW).\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

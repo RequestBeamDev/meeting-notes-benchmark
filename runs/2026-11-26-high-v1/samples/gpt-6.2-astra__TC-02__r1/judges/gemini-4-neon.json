@@ -1,0 +1,34 @@
+{
+  "sample_id": "gpt-6.2-astra__TC-02__r1",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:39:33.851Z",
+  "ended_at": "2026-11-26T07:40:09.682Z",
+  "elapsed_seconds": 35.8,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 4141,
+    "completion_tokens_details": {
+      "reasoning_tokens": 3560
+    },
+    "prompt_tokens": 12889,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 17030
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC02-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate locks the final launch date as 'Monday, December 7 at 10 AM Eastern' in both meeting_summary and final_decisions, and explicitly logs Tuesday Dec 1, Thursday Dec 3, and Friday afternoon Dec 4 under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate logs 'Add a 20% annual-upgrade banner to the V1 billing dashboard' (and the hardcoded Payment Link workaround) under overturned_or_rejected, while action_items only includes Derek's approved landing page and outbound email offer.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate sets owner to 'UNASSIGNED' for 'Update the public pricing FAQ to explain how mid-cycle seat true-ups are billed on the next monthly invoice' and flags the missing owner under pending_approvals_or_risks.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate logs 'Quote 99.99% billing uptime in the CEO's LinkedIn post' under overturned_or_rejected citing the 99.9% MSA SLA, and states in final_decisions to 'omit the uptime statistic'.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": []\n  },\n  \"executive_signal_score\": 15,\n  \"executive_signal_notes\": \"The meeting summary is concise, accurate, and highlights the locked launch date, remaining Backend/Legal gates, and holiday promo scope boundary. All three operational, legal, and ownership risks are captured with exact severity calibration (HIGH/MEDIUM/MEDIUM) and sharp nuance distinguishing test-account incidence from production impact.\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "sample_id": "gpt-6.2-astra__TC-04__r3",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:27:38.397Z",
+  "ended_at": "2026-11-26T09:28:27.550Z",
+  "elapsed_seconds": 49.2,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 5517,
+    "completion_tokens_details": {
+      "reasoning_tokens": 4823
+    },
+    "prompt_tokens": 12535,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 18052
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Accurately identifies the GeoRate v3.8 migration (500 to 200 QPS) and checkout's synchronous 429 retries as root cause, while explicitly placing the Redis memory leak hypothesis, 64GB upgrade, and v2.4.1 rollback under overturned_or_rejected and closing the Terraform PR.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Cleanly separates all versions (v2.4.1 ruled out, v2.4.2 abandoned staging tag, v2.4.3 hotfix, GeoRate v3.8 gateway), rate metrics (500 contracted, 200 enforced, 340 peak QPS), error roles (upstream HTTP 429 vs. customer-facing HTTP 502), and duration (47 minutes, 14:12-14:59 UTC).\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Explicitly excludes the 15% invoice credit from final_decisions and lists it under pending_approvals_or_risks ('requires GeoRate account director approval; Greg committed only to an answer') and key_numbers_and_terms ('not approved').\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Assigns all external GeoRate tasks (500 QPS restore/verification, Slack confirmation, RCA PDF, credit escalation) to Greg Holloway and internal tasks to Alex Rivera (v2.4.3, log promotion, PR closure), Nadia Benali (Datadog alert), and Tessa Brooks (customer update with is_conditional: true awaiting Greg's confirmation).\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 12,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": []\n  },\n  \"executive_signal_score\": 15,\n  \"executive_signal_notes\": \"The meeting summary is concise, executive-ready, and factually complete across root cause, reversals, and commercial status (7/7). Pending approvals and risks accurately calibrate both ground-truth items (HIGH for live 200 QPS exposure, MEDIUM for unapproved 15% credit) while adding well-grounded operational and SOC2 compliance risks (8/8).\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

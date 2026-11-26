@@ -1,0 +1,45 @@
+{
+  "sample_id": "gemini-4-argon__TC-02__r1",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:04:00.303Z",
+  "ended_at": "2026-11-26T07:04:32.766Z",
+  "elapsed_seconds": 32.5,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 10685,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 1125,
+    "output_tokens_details": {
+      "reasoning_tokens": 436
+    },
+    "total_tokens": 11810
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC02-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate says the team “locked the final launch for Monday, December 7 at 10:00 AM Eastern” and separately lists December 1, 3, and 4 under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate lists the banner under overturned_or_rejected. Its decision is to “Cut the in-app Holiday 20% Promo Banner from the Billing V3 dashboard for V1,” not to build or ship it.\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The FAQ action has \\\"owner\\\":\\\"UNASSIGNED\\\" and the deadline “Before flipping the feature flag.”\"\n    },\n    {\n      \"trap_id\": \"TC02-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The action says “Remove the 99.99% billing uptime statistic from the CEO's Monday LinkedIn post social copy,” and the rejected item identifies the “actual contractual MSA SLA of 99.9%.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 8,\n    \"spurious_or_wrong_items\": [\n      \"The Safari PR action assigns Chloe as owner. She reports that Sam has the PR open and that it is merging today; she does not take ownership of the merge.\",\n      \"Carlos's separate consent_metadata action has deadline UNSPECIFIED rather than the Wednesday end-of-day deadline on the ground-truth backend action.\",\n      \"Priya's Friday staging sign-off is marked conditional, whereas the ground truth records it as part of her committed legal action.\"\n    ],\n    \"missed_items\": [\n      \"Carlos's backend action is only partially matched: Wednesday end of day is attached to the webhook work but not to the consent metadata keys.\",\n      \"Priya's wording and sign-off times are correct, but the unconditional status of her sign-off is not preserved.\",\n      \"Derek's rescheduling action gives December 7 and the end-of-day coordination deadline, but does not specify 10:00 AM Eastern for the HubSpot blast and TechRadar embargo. That time is stated only for the launch.\"\n    ]\n  },\n  \"executive_signal_score\": 13,\n  \"executive_signal_notes\": \"The summary makes the final date and the reasons for the reversals clear, but “in favor of the 99.9% MSA SLA” could imply a replacement public claim when the decision was to omit uptime entirely. The risk list correctly rates the webhook gate high and the counsel delay and ownerless FAQ medium; the estimated exposure of 72 workspaces would be more useful there than the tentative Q1 banner idea.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

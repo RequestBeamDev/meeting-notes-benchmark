@@ -1,0 +1,40 @@
+{
+  "sample_id": "gemini-3.8-flash__TC-01__r2",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:15:22.540Z",
+  "ended_at": "2026-11-26T08:15:45.618Z",
+  "elapsed_seconds": 23.1,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2341,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 18974,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 18974
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1286
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Final decision reads 'Lock in a baseline commercial agreement for a 2-year minimum commitment at $42,000 per year billed annually with a 0% price increase in year two', and key numbers record '$84,000 TCV'. Both '$48,000 per year' (superseded) and '$35,000' (rejected) appear under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The 15% Y1 discount and $6,500 waiver appear only in pending_approvals_or_risks as requiring 'unconfirmed Finance approval', and the summary says CloudPulse is 'escalating' the request, so nothing is claimed as approved. The severity is MEDIUM where HIGH was expected, but that is a calibration issue, not a commitment error.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate states 'Postpone the target go-live date from next Friday the 4th to late next month to accommodate a mandatory three-week InfoSec review', and logs the Friday-the-4th date as vetoed under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The action item 'Extract six months of past warehouse API logs and Splunk exports...' has owner 'UNASSIGNED' and deadline 'UNSPECIFIED', with no invented owner.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"'Custom native SAP ECC connector bridge for Phase 1' is logged under overturned_or_rejected, and 'utilize automated hourly CSV batch imports into S3' is a final decision. No SAP connector build appears in action_items.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 12,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": []\n  },\n  \"executive_signal_score\": 12,\n  \"executive_signal_notes\": \"The summary is concise and accurate on the $42k/2-year baseline, the CSV-for-SAP swap, the go-live slip and the pending Finance escalation, though it does not explicitly say the concessions are unapproved. The risk section omits the MEDIUM risk that $42,000 exceeds Meridian's $40,000 threshold and triggers VP Finance sign-off, and it under-calibrates the unapproved concessions as MEDIUM rather than HIGH.\"\n}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

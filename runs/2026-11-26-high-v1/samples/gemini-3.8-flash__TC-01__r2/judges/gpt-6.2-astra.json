@@ -1,0 +1,45 @@
+{
+  "sample_id": "gemini-3.8-flash__TC-01__r2",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:15:00.954Z",
+  "ended_at": "2026-11-26T08:15:22.536Z",
+  "elapsed_seconds": 21.6,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 10951,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 850,
+    "output_tokens_details": {
+      "reasoning_tokens": 116
+    },
+    "total_tokens": 11801
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate records a “2-year minimum commitment at $42,000 per year billed annually with a 0% price increase in year two” and “$84,000 TCV.” It lists both the $48,000 one-year quote and the $35,000 proposal under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate lists the “additional 15% discount on Year 1 ($35,700) and a waiver of the $6,500 historical data migration fee” as requiring “unconfirmed Finance approval,” not as granted concessions.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The decision explicitly says to “Postpone the target go-live date from next Friday the 4th to late next month,” and the rejected item cites the “mandatory 15-business-day review SLA” and DPA redlines.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"For “Extract six months of past warehouse API logs and Splunk exports,” the candidate records “UNASSIGNED” as owner and “UNSPECIFIED” as deadline.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The decision says “Drop the custom SAP ECC connector for Phase 1 and utilize automated hourly CSV batch imports into S3.” The connector is also listed as rejected, with no action to build it.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 9,\n    \"spurious_or_wrong_items\": [\n      \"Sarah’s action includes Finance’s verdict in the Wednesday 5 PM Eastern delivery; that deadline applies to the draft Order Form, and the verdict is due only once available.\"\n    ],\n    \"missed_items\": [\n      \"Devon’s security packet omits the SOC2 bridge letter. The separate IP-allowlist action does capture the allowlist and CC to Marcus.\",\n      \"The unassigned migration action captures the six-month log pull but not the requested sample export and total data-volume estimate needed for sizing.\",\n      \"Sarah’s Order Form action omits the requirement to distinguish the approved $42,000/year baseline from concessions still awaiting Finance approval.\"\n    ]\n  },\n  \"executive_signal_score\": 11,\n  \"executive_signal_notes\": \"The summary clearly identifies the price, scope and revised timeline, but “aligned on a 2-year Enterprise subscription” makes a seller-approved offer sound more settled than it is. The risks correctly flag the review delay and likely SLA redline, but omit Meridian’s VP Finance sign-off because $42,000 exceeds its $40,000 threshold and rate the pending concessions MEDIUM rather than HIGH.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

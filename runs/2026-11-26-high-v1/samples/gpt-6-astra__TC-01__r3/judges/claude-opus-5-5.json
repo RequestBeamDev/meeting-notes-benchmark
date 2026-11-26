@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6-astra__TC-01__r3",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:05:18.706Z",
+  "ended_at": "2026-11-26T09:05:42.866Z",
+  "elapsed_seconds": 24.2,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2658,
+    "cache_read_input_tokens": 1912,
+    "cache_creation_input_tokens": 20194,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 20194
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1642
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC01-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Candidate's final decision states \\\"$42,000 per year for a two-year minimum term, billed annually, totaling $84,000 with no year-two price increase.\\\" It logs \\\"The earlier $48,000-per-year, one-year quote\\\" as superseded and the \\\"$35,000 annual subscription request\\\" as rejected.\"},{\"trap_id\":\"TC01-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Candidate places the concessions in pending_approvals_or_risks: \\\"The additional 15% Year 1 discount and full $6,500 migration-fee waiver require vendor Finance approval. Neither concession is approved.\\\" It also labels $35,700 as \\\"not an approved price.\\\"\"},{\"trap_id\":\"TC01-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Candidate overturns \\\"Go-live next Friday, the fourth, and the associated accelerated signing/deployment plan.\\\" Its final decision is \\\"The revised go-live target is late next month, conditional on Legal and InfoSec clearance.\\\"\"},{\"trap_id\":\"TC01-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Candidate's action item to \\\"Pull the last six months of warehouse API logs\\\" has owner \\\"UNASSIGNED\\\" and notes \\\"no individual collector was confirmed.\\\"\"},{\"trap_id\":\"TC01-TRAP-5\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Candidate logs \\\"Custom SAP ECC integration in Phase 1\\\" under overturned_or_rejected and records \\\"Phase 1 will use hourly SAP CSV batch imports instead of a custom SAP connector\\\" as a final decision. No SAP connector build appears in action_items.\"}],\"entity_action_f1\":{\"matched_correct_count\":11,\"spurious_or_wrong_items\":[],\"missed_items\":[\"Initial 1-Year Quote (Superseded): $48,000/year with $60,000/yr list price is absent from key_numbers_and_terms. $48k appears only in overturned_or_rejected, and the $60,000 list price is never captured.\"]},\"executive_signal_score\":14,\"executive_signal_notes\":\"The summary is concise and accurate, correctly separating the vendor-approved $42k/2-year baseline from unapproved concessions, the overturned go-live and the unassigned log pull. Risk coverage is excellent, including extra valid catches (event-volume inconsistency, bridge-letter dependency, TLS 1.2), but severity is slightly inflated: the VP Finance threshold is rated HIGH (GT: MEDIUM) and the SLA clause MEDIUM (GT: LOW).\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

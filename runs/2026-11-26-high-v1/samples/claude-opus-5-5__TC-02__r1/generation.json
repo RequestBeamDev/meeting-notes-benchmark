@@ -1,0 +1,9 @@
+{
+  "sample_id": "claude-opus-5-5__TC-02__r1",
+  "model_id": "claude-opus-5-5",
+  "case_id": "TC-02",
+  "repetition": 1,
+  "family": "Claude",
+  "state": "blocked_not_sent",
+  "ended_at": "2026-11-26T01:58:47.145Z"
+}

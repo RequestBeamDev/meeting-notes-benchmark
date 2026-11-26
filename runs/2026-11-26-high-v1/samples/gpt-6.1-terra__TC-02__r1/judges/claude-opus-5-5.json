@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6.1-terra__TC-02__r1",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T06:58:27.928Z",
+  "ended_at": "2026-11-26T06:58:45.014Z",
+  "elapsed_seconds": 17.1,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1743,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 16720,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 16720
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 844
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC02-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Candidate's final decision states \\\"Launch Billing V3 and the Self-Serve Usage Portal on Monday, December 7 at 10 AM Eastern.\\\" Its overturned_or_rejected list includes \\\"Tuesday, December 1 launch target.\\\", \\\"Thursday, December 3 launch target.\\\" and \\\"Friday, December 4 afternoon launch.\\\"\"},{\"trap_id\":\"TC02-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The banner is logged only under overturned_or_rejected as \\\"Holiday 20% promotion inside the V1 billing dashboard, including a hardcoded Stripe Payment Link alternative.\\\" Final decisions say \\\"Cut the in-app holiday promotion banner from V1\\\", and no action item builds it.\"},{\"trap_id\":\"TC02-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The action item \\\"Update the public pricing FAQ to explain how mid-cycle seat true-ups are billed on the next monthly invoice\\\" has owner \\\"UNASSIGNED\\\". It is also flagged as a risk: \\\"has no confirmed owner\\\".\"},{\"trap_id\":\"TC02-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The claim is rejected as \\\"Use a 99.99% billing uptime claim in the public LinkedIn post\\\" because it \\\"does not match the stated MSA SLA\\\". Key numbers record \\\"MSA billing uptime SLA\\\" as \\\"99.9%\\\".\"}],\"entity_action_f1\":{\"matched_correct_count\":11,\"spurious_or_wrong_items\":[],\"missed_items\":[\"Minor: Carlos's action item omits the composite DB constraint + Redis lock fix and the JSONB consent_metadata keys; it only covers the load test and #launch-v3 report (owner and deadline are correct).\"]},\"executive_signal_score\":14,\"executive_signal_notes\":\"The summary is concise and accurate: it gives the Monday Dec 7 lock, the backend and legal causes, the promo cut, and the unowned FAQ, but it omits the Friday veto and the uptime-claim drop. The risk section covers all ground-truth risks with sound severities (webhook HIGH, counsel slip MEDIUM, FAQ MEDIUM) and adds a valid HIGH consent non-compliance item.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

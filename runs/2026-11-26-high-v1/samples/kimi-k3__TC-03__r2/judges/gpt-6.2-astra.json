@@ -1,0 +1,45 @@
+{
+  "sample_id": "kimi-k3__TC-03__r2",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:22:17.333Z",
+  "ended_at": "2026-11-26T08:22:47.034Z",
+  "elapsed_seconds": 29.7,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 8321,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 842,
+    "output_tokens_details": {
+      "reasoning_tokens": 85
+    },
+    "total_tokens": 9163
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate distinguishes the “10% ($1,000) service credit applied to the December invoice per MSA Section 8.2, not a cash refund” from the “Additional 20% ($2,000) discretionary credit” for which “approval is explicitly not guaranteed.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate separates the “four-hour Tuesday outage” from Thursday’s failure, which it attributes to “the client's own expired production API token (HTTP 401 responses), not to CloudPulse.” It gets the responsibility reversal right but omits Tuesday’s us-east-1 load-balancer failover failure.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate rates competitive churn “HIGH” and identifies the “NovaFlow bid roughly 20% cheaper (~$96,000) under a 15% SaaS cost-cut mandate,” with the CFO reviewing it “45 days before the January 8 renewal.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"For “Audit the 140 webhook events in the dead-letter queue,” the candidate gives the owner as “UNASSIGNED.” It does not mistake CloudPulse support’s conditional cross-check for ownership of the audit.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate uses “SLA service credit” correctly, introduces no fictitious webhook vendor, and does not attribute the Director of Ops remarks to Liam.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 9,\n    \"spurious_or_wrong_items\": [\n      \"The discretionary-credit escalation action is marked is_conditional=false rather than true. The escalation and Tuesday reply are firm, but the credit remains conditional on Finance approval.\",\n      \"The token-expiry documentation action gives the deadline as UNSPECIFIED rather than today/right away.\",\n      \"The dead-letter audit is marked is_conditional=true. Only support’s ingestion-log cross-check depends on an event-ID export; the audit itself is required.\"\n    ],\n    \"missed_items\": [\n      \"Conditional status on the discretionary-credit action, despite correctly stating the approval dependency elsewhere.\",\n      \"Jordan’s immediate deadline for sending the 30-day token-expiry webhook documentation.\",\n      \"An unconditional audit of all 140 payloads against ERP fulfillment records, distinct from the optional support cross-check.\"\n    ]\n  },\n  \"executive_signal_score\": 12,\n  \"executive_signal_notes\": \"The summary clearly separates the approved credit from the pending request, corrects Thursday’s attribution, and explains why renewal remains open, though it omits Tuesday’s infrastructure cause. The risk section correctly rates competitive churn HIGH but rates the Finance decision MEDIUM instead of HIGH and the unverified orders HIGH instead of MEDIUM.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

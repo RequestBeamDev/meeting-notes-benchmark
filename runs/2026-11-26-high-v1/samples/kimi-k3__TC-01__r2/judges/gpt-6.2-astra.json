@@ -1,0 +1,25 @@
+{
+  "sample_id": "kimi-k3__TC-01__r2",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "incomplete_stream",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:59:35.367Z",
+  "ended_at": "2026-11-26T08:00:06.006Z",
+  "elapsed_seconds": 30.6,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "failed",
+  "truncated": false,
+  "usage": null,
+  "response_reasoning": null,
+  "output_text": "",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

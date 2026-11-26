@@ -1,0 +1,34 @@
+{
+  "sample_id": "gpt-6-astra__TC-01__r1",
+  "model_id": "gemini-4-neon",
+  "family": "Gemini",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:17:50.479Z",
+  "ended_at": "2026-11-26T07:18:36.192Z",
+  "elapsed_seconds": 45.7,
+  "response_model": "gemini-4-neon",
+  "finish_reason": "stop",
+  "truncated": false,
+  "usage": {
+    "completion_tokens": 5577,
+    "completion_tokens_details": {
+      "reasoning_tokens": 4800
+    },
+    "prompt_tokens": 15393,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "total_tokens": 20970
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate accurately records '$42,000 per year for a two-year minimum term, billed annually, totaling $84,000 with no year-two price increase' in final_decisions and logs both '$35,000 annual subscription' and 'initial $48,000-per-year, one-year quote' under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate logs 'The additional 15% Year 1 discount and complete $6,500 migration-fee waiver are requests only, pending vendor Finance approval' under pending_approvals_or_risks and explicitly separates them from the approved baseline in final_decisions.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate places 'The tentative Monday-signature plan and next-Friday-the-fourth go-live target' in overturned_or_rejected and records 'Reset the go-live target to late next month, contingent on Legal and InfoSec completing their review' in final_decisions.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate sets owner to 'UNASSIGNED' for the task 'Pull the last six months of warehouse API logs to support migration sizing; the responsible regional administrator has not been assigned.'\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate logs 'Custom SAP ECC integration in Phase 1' in overturned_or_rejected, records using hourly CSV batch imports in final_decisions, and does not include building a custom SAP connector in action_items.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Initial 1-Year Quote ($48,000/year, $60,000/year list price) omitted from key_numbers_and_terms (list price absent from output)\"\n    ]\n  },\n  \"executive_signal_score\": 15,\n  \"executive_signal_notes\": \"The meeting_summary is crisp, accurate, and covers all key scope, pricing, approval, and timeline decisions (7/7). Risk coverage is exceptional (8/8), capturing all four ground-truth risks plus subtle operational risks including the unassigned migration sizing, Windows Server 2016 TLS 1.2 requirement, bridge-letter dependency, and the sandbox-vs-commercial event-volume discrepancy.\"\n}",
+  "request_params": {
+    "model": "gemini-4-neon",
+    "reasoning_effort": "high",
+    "max_tokens": 8192
+  }
+}

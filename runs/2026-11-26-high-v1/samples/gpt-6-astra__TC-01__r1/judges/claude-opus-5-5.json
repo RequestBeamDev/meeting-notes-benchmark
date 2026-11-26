@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6-astra__TC-01__r1",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:17:26.879Z",
+  "ended_at": "2026-11-26T07:17:50.469Z",
+  "elapsed_seconds": 23.6,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2697,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 20035,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 20035
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1589
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC01-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate records \\\"$42,000 per year for a two-year minimum term, billed annually, totaling $84,000 with no year-two price increase\\\" as the decision. It also logs both \\\"$35,000 annual subscription\\\" and \\\"initial $48,000-per-year, one-year quote\\\" under overturned_or_rejected.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate lists \\\"The additional 15% Year 1 discount and complete $6,500 migration-fee waiver are requests only, pending vendor Finance approval\\\" under pending_approvals_or_risks (HIGH). Neither concession appears in final_decisions.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate rejects \\\"The tentative Monday-signature plan and next-Friday-the-fourth go-live target\\\". Its decision is \\\"Reset the go-live target to late next month, contingent on Legal and InfoSec completing their review.\\\"\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The log-pull action item has owner \\\"UNASSIGNED\\\" and notes \\\"the responsible regional administrator has not been assigned\\\", so no owner is invented.\"\n    },\n    {\n      \"trap_id\": \"TC01-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Candidate logs \\\"Custom SAP ECC integration in Phase 1\\\" as rejected and has the decision \\\"use hourly CSV batch imports instead\\\". No action item commits to building a SAP connector.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Initial $48,000/yr 1-year quote (superseded; list $60,000/yr) is not captured in key_numbers_and_terms. It appears only in overturned_or_rejected, and the $60,000 list price is never captured.\"\n    ]\n  },\n  \"executive_signal_score\": 13,\n  \"executive_signal_notes\": \"The summary is concise and accurate on scope, the SAP/CSV swap, the $42k two-year baseline, the unresolved concessions and the timeline reset, though it does not state the $84k TCV or the rejected $48k/$35k figures. The risk section covers all four ground-truth risks plus valid extras (TLS 1.2, bridge-letter dependency, the 1.4M events-per-hub vs per-three-hubs inconsistency), but it slightly over-rates the $40k threshold (HIGH vs MEDIUM) and the SLA termination redline (MEDIUM vs LOW).\"\n}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

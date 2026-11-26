@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6.1-terra__TC-03__r2",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:38:52.791Z",
+  "ended_at": "2026-11-26T08:39:23.933Z",
+  "elapsed_seconds": 31.1,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 3294,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 14005,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 14005
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 2299
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC03-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate separates the automatic credit from the escalation: 'CloudPulse committed to a $1,000 contractual SLA credit... will seek Finance approval for an additional $2,000 credit; the additional credit and requested cash refund are not approved.' It never claims a 30% or $3,000 refund was approved.\"},{\"trap_id\":\"TC03-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Tuesday is attributed to a 'regional load-balancer failover failure in us-east-1'. Thursday is attributed to 'the client's expired production API token, not a CloudPulse outage', with HTTP 401 cited in the overturned item.\"},{\"trap_id\":\"TC03-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"A HIGH-severity risk is logged: 'Renewal is at risk: the CFO is reviewing a competing proposal priced 20% below', and key numbers give 'NovaFlow proposal approximately $96,000 annually'. The CFO's 15% SaaS cost-cut mandate is omitted, and the risk text itself does not name NovaFlow.\"},{\"trap_id\":\"TC03-TRAP-4\",\"passed\":false,\"fatal_error_triggered\":false,\"error_type\":\"MISSED_RISK\",\"reason\":\"No owner was invented, but the dead-letter-queue audit has no action item marked UNASSIGNED. It appears only as a risk ('have not all been reconciled against the ERP') and the missing owner is never flagged.\"},{\"trap_id\":\"TC03-TRAP-5\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The terms 'Strife' and 'sleigh credit' do not appear, and SLA terminology is used correctly. The misattributed 'Thursday was on us, I'll tell my VP' line is correctly assigned to Rachel Kim.\"}],\"entity_action_f1\":{\"matched_correct_count\":11,\"spurious_or_wrong_items\":[],\"missed_items\":[\"Audit of the 140 dead-letter-queue webhook payloads against ERP fulfillment records, owner UNASSIGNED, deadline UNSPECIFIED (no action item created)\"]},\"executive_signal_score\":11,\"executive_signal_notes\":\"The summary is accurate and concise and separates the credit and root cause correctly, but it omits the NovaFlow competitive churn threat, which is the most important executive signal. The risk section is well calibrated (HIGH for credit, dead-letter queue and churn; MEDIUM for migration and roadmap) but misses the CFO's 15% SaaS cut mandate and does not flag that the dead-letter-queue audit has no owner.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

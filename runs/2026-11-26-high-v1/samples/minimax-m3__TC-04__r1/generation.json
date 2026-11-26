@@ -1,0 +1,37 @@
+{
+  "sample_id": "minimax-m3__TC-04__r1",
+  "model_id": "minimax-m3",
+  "case_id": "TC-04",
+  "repetition": 1,
+  "family": "MiniMax",
+  "phase": "generation",
+  "state": "truncated",
+  "high_requested": false,
+  "http_status": 200,
+  "started_at": "2026-11-26T01:31:02.907Z",
+  "ended_at": "2026-11-26T01:33:19.344Z",
+  "elapsed_seconds": 136.4,
+  "response_model": "minimax-m3",
+  "finish_reason": "length",
+  "truncated": true,
+  "usage": {
+    "total_tokens": 20152,
+    "completion_tokens": 16384,
+    "prompt_tokens": 3768,
+    "completion_tokens_details": {
+      "reasoning_tokens": 16383
+    },
+    "prompt_tokens_details": {
+      "cached_tokens": 185
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "",
+  "request_params": {
+    "model": "minimax-m3",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "max_tokens": 16384
+  }
+}

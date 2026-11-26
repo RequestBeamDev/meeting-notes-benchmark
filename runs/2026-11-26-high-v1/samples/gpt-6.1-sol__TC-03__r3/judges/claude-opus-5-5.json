@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6.1-sol__TC-03__r3",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:01:52.730Z",
+  "ended_at": "2026-11-26T09:02:19.640Z",
+  "elapsed_seconds": 26.9,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2856,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 15327,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 15327
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1675
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate separates the approved credit (\\\"Apply the approved automatic 10% SLA service credit of $1,000... this is an invoice credit, not a cash refund\\\") from the pending one (\\\"additional 20% ($2,000)... escalation and a response were promised, not approval or a cash refund\\\"). It never claims the 30%/$3,000 refund was approved.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Tuesday is attributed to a \\\"Regional load-balancer failover failure in us-east-1.\\\" Thursday is attributed to \\\"the client's expired production API token, not a CloudPulse outage\\\" with \\\"HTTP 401 Unauthorized,\\\" which correctly reflects the reversal.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"Flags HIGH risk: \\\"the CFO is reviewing NovaFlow's proposal at 20% below the current annual price... reinforcing existing cost-cutting pressure.\\\" Key numbers capture \\\"NovaFlow approximately $96,000 annually\\\" and the \\\"15% for next fiscal year\\\" SaaS cut, though the risk entry itself omits the $96k figure and the Jan 8 date.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The dead-letter queue audit is listed with owner \\\"UNASSIGNED\\\" and the task text says \\\"no owner was assigned.\\\" No owner was invented.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"No 'Strife' or 'sleigh credit' terms appear; the candidate uses only \\\"SLA service credit.\\\" The misattributed 'tell my VP' line is correctly assigned to owner \\\"Rachel Kim.\\\"\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [],\n    \"missed_items\": [\n      \"Client's total requested 30% ($3,000) cash refund is absent from key_numbers_and_terms; only the extra 20% ($2,000) is captured there, and the 30% figure appears only in overturned_or_rejected\"\n    ]\n  },\n  \"executive_signal_score\": 12,\n  \"executive_signal_notes\": \"The summary is concise and accurate: it covers the $1,000 credit vs. the pending $2,000, the Tuesday/Thursday root-cause split, the 140 unverified webhooks, and the deferred renewal, but it omits NovaFlow, the ~$96k price, and the Jan 8 date. The risks section correctly flags churn and the Finance escalation as HIGH, but the NovaFlow risk lacks dollar and timeline specifics, and labeling migration infeasibility and the DLQ as HIGH is somewhat over-calibrated.\"\n}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

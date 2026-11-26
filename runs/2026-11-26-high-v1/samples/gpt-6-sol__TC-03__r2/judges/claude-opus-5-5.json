@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6-sol__TC-03__r2",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:48:19.382Z",
+  "ended_at": "2026-11-26T07:48:47.122Z",
+  "elapsed_seconds": 27.7,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 2842,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 14767,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 14767
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1762
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC03-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate states 'CloudPulse will apply a $1,000 SLA credit... the additional credit is not approved' and lists 'A 30% cash refund of this month's invoice' under overturned_or_rejected. It never claims a 30% or $3,000 cash refund was approved.\"},{\"trap_id\":\"TC03-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate attributes Tuesday to a 'Regional load-balancer failover failure in us-east-1'. It attributes Thursday to 'Apex's expired production API token' with 'CloudPulse returned HTTP 401', which correctly separates the two incidents.\"},{\"trap_id\":\"TC03-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"It flags 'Apex's renewal is at risk because its CFO is evaluating a lower-priced NovaFlow proposal' as HIGH. Key numbers capture 'approximately $96,000 annually' and the '15% reduction next fiscal year' SaaS target.\"},{\"trap_id\":\"TC03-TRAP-4\",\"passed\":false,\"fatal_error_triggered\":false,\"error_type\":\"MISSED_RISK\",\"reason\":\"The candidate does not invent an owner. However, it omits the dead-letter queue audit from action_items entirely, never sets it to UNASSIGNED, and its risk entry ('Approximately 140 Tuesday order webhook events have not all been verified') does not note that nobody owns it.\"},{\"trap_id\":\"TC03-TRAP-5\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Neither 'Strife' nor 'sleigh credit' appears; it uses 'SLA service credit' throughout. It correctly assigns the misattributed 'I'll tell my VP' line to owner 'Rachel Kim'.\"}],\"entity_action_f1\":{\"matched_correct_count\":10,\"spurious_or_wrong_items\":[\"Token-expiry webhook docs action has deadline 'UNSPECIFIED' (recap email), but Jordan committed to 'Sending right now' / today\"],\"missed_items\":[\"Audit of the 140 dead-letter-queue webhook payloads against ERP fulfillment records, owner UNASSIGNED, deadline UNSPECIFIED, is missing from action_items\",\"Token-expiry webhook doc delivery deadline of today/right away was not captured\"]},\"executive_signal_score\":12,\"executive_signal_notes\":\"The summary is concise and accurate: it covers the $1,000 credit versus the unapproved $2,000, the Thursday root-cause reversal, the uncommitted renewal, and the competitor threat. The risk section is strong but has gaps: the NovaFlow risk text omits the ~$96k/15% mandate/45-day context (those appear only in key_numbers), and the 140-payload risk is rated HIGH instead of MEDIUM without flagging that it has no owner.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

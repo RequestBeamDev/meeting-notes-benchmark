@@ -1,0 +1,40 @@
+{
+  "sample_id": "gpt-6.2-astra__TC-02__r2",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:53:21.367Z",
+  "ended_at": "2026-11-26T07:53:38.468Z",
+  "elapsed_seconds": 17.1,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1807,
+    "cache_read_input_tokens": 1952,
+    "cache_creation_input_tokens": 17732,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 17732
+    },
+    "output_tokens_details": {
+      "thinking_tokens": 1005
+    }
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC02-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Final decision states 'Launch Billing V3 and the Self-Serve Usage Portal on Monday, December 7 at 10 AM Eastern.' overturned_or_rejected separately logs the 'Original Tuesday, December 1 launch', the 'Tentative Thursday, December 3 launch' and the 'Friday, December 4 afternoon launch' with the correct reasons.\"},{\"trap_id\":\"TC02-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The 'Holiday 20% promo banner inside the V1 billing dashboard' and the hardcoded Stripe Payment Link variant are both in overturned_or_rejected. The only related action item is to put 'the holiday offer on the landing page and in outbound emails', which is the approved alternative and not the banner.\"},{\"trap_id\":\"TC02-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The pricing FAQ action item has owner 'UNASSIGNED', and a risk states 'No one accepted ownership of the pricing FAQ update required before feature-flag activation.'\"},{\"trap_id\":\"TC02-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Logs 'Public claim of 99.99% billing uptime' as rejected because it 'does not match the 99.9% MSA SLA'. The final decision says to 'omit the uptime statistic rather than substituting another percentage.'\"}],\"entity_action_f1\":{\"matched_correct_count\":11,\"spurious_or_wrong_items\":[],\"missed_items\":[]},\"executive_signal_score\":14,\"executive_signal_notes\":\"The summary is concise and accurate on the final date, the Dec 1 and Dec 3 reversals, the banner cut and the unowned FAQ, but it omits the Friday Dec 4 veto and the dropped 99.99% claim. Risk coverage is thorough and well calibrated: webhook validation and consent compliance are HIGH, the Berlin counsel slip and the FAQ gap are MEDIUM, and the Safari bug is LOW.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}

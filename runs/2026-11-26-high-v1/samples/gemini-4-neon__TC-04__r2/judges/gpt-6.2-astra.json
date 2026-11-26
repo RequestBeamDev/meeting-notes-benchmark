@@ -1,0 +1,45 @@
+{
+  "sample_id": "gemini-4-neon__TC-04__r2",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T07:58:47.533Z",
+  "ended_at": "2026-11-26T07:59:12.980Z",
+  "elapsed_seconds": 25.4,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 9479,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 685,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 10164
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate identifies the “v3.8 gateway migration overwriting the contracted 500 QPS limit with a 200 QPS cap” and “tight synchronous retries (5x back-to-back with no exponential backoff)” as the failure chain. It explicitly reports “canceling both the 64GB Redis Terraform upgrade ($1,200/month) and any rollback of v2.4.1.”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate distinguishes “v2.4.1 (live, innocent), v2.4.2 (skipped dead staging tag), v2.4.3 (upcoming resilience hotfix)” from “Gateway v3.8” and separates the “contracted 500 QPS limit,” “200 QPS cap,” and “~340 QPS peak.” It correctly attributes “customer-facing HTTP 502s” to retries of “our mistaken 429s” and gives the window as “47 minutes (14:12 UTC to 14:59 UTC).”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The pending-risk entry says “Greg Holloway cannot approve commercial credits and must obtain a decision from GeoRate's account director by Thursday.” The 15% request is not listed as an approved decision.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The actions assign “Greg Holloway” the restore “today by 18:00 UTC” and the RCA “Wednesday at 17:00 UTC,” while “Alex Rivera” owns the hotfix and “Nadia Benali” owns the alert. The “Tessa Brooks” action is explicitly gated on “once Greg confirms the 500 QPS limit is restored.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [\n      \"Greg's credit-escalation action has is_conditional=false; the ground truth marks it true. The owner, Thursday deadline, and pending credit decision are correct.\"\n    ],\n    \"missed_items\": [\n      \"The conditional status of Greg's credit follow-up is missing from the action item itself.\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary captures the cause and canceled remedies, but its wording suggests missing alerting amplified the outage rather than obscured the upstream 429s. The risk section correctly rates the live 200 QPS cap HIGH and the unapproved 15% credit MEDIUM, with clear resolution deadlines for both.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

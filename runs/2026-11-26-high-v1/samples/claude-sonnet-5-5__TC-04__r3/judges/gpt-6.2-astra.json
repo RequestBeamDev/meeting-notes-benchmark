@@ -1,0 +1,45 @@
+{
+  "sample_id": "claude-sonnet-5-5__TC-04__r3",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T08:51:38.681Z",
+  "ended_at": "2026-11-26T08:52:04.016Z",
+  "elapsed_seconds": 25.3,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 8626,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 959,
+    "output_tokens_details": {
+      "reasoning_tokens": 184
+    },
+    "total_tokens": 9585
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC04-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate says the migration “overwrote the contracted 500 QPS limit with a 200 QPS default” and identifies a “tight synchronous retry loop with zero exponential backoff” behind the 502s. It explicitly states, “The Redis upgrade and the rollback are cancelled.”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"“v2.4.1 is declared not at fault” and “v2.4.3 (v2.4.2 was an abandoned staging tag and was skipped)” distinguish the checkout versions from “GeoRate gateway v3.8.” The candidate correctly separates the 500 QPS contract, 200 QPS cap, and “about 340 QPS” peak, reports “14:12 to 14:59 UTC, 47 minutes,” and says retries “turned those 429s into customer-facing 502s.”\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The credit appears under pending risks, not final decisions: “GeoRate has not approved it and must route it through its account director.” Greg owes an “answer by Thursday,” not a credit.\"\n    },\n    {\n      \"trap_id\": \"TC04-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"“Greg Holloway” owns the restore “Today by 18:00 UTC” and the RCA “Wednesday 17:00 UTC”; “Alex Rivera” owns the hotfix and “Nadia Benali” the alert. “Tessa Brooks” owns the customer update “only after Greg confirms the 500 QPS limit is restored.”\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 8,\n    \"spurious_or_wrong_items\": [\n      \"Greg’s credit-escalation action sets is_conditional to false; ground truth sets it to true. The owner, Thursday response deadline, and unapproved credit status are otherwise correct.\"\n    ],\n    \"missed_items\": [\n      \"Incident impact: the scored action and metric fields capture the window, duration, and 18% impact, but the roughly 65 support tickets appear only under risks.\",\n      \"Software versions: the scored fields identify v2.4.2, v2.4.3, and v3.8, but identify neither the deployed v2.4.1 nor its exoneration there; those appear elsewhere.\",\n      \"Redis utilization and spend: the 61% peak, capacity, and cancelled cost are present, but the measured Redis latency below 1.2 ms is missing.\",\n      \"The expected conditional flag on Greg’s credit action is missing.\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary clearly explains the reversal, but credits the Envoy logs with showing the migration overwrite: the logs revealed throttling, while Greg’s tenant-config check established its cause. The risks correctly distinguish immediate exposure at 200 QPS from the medium-severity pending credit and identify the retry risk that persists until the hotfix.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

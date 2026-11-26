@@ -1,0 +1,45 @@
+{
+  "sample_id": "gemini-4-neon__TC-03__r3",
+  "model_id": "gpt-6.2-astra",
+  "family": "GPT",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:47:00.218Z",
+  "ended_at": "2026-11-26T09:47:18.298Z",
+  "elapsed_seconds": 18.1,
+  "response_model": "gpt-6.2-astra",
+  "finish_reason": "completed",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 9486,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 685,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 10171
+  },
+  "response_reasoning": {
+    "effort": "high",
+    "context": "all_turns",
+    "summary": null,
+    "mode": "standard"
+  },
+  "output_text": "{\n  \"trap_results\": [\n    {\n      \"trap_id\": \"TC03-TRAP-1\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate states that “only a 10% invoice credit is guaranteed while an extra 20% ($2,000) credit request was escalated.” It lists the “immediate 30% ($3,000) cash refund” as rejected, not approved.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-2\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The summary attributes Tuesday's four-hour outage to “a CloudPulse us-east-1 load-balancer failover failure” and Thursday's six-hour stall to “Apex's own expired production API token.” The candidate also identifies the token's 12-month expiry and “HTTP 401 Unauthorized” response.\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-3\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The HIGH risk identifies the CFO's active review of NovaFlow at “20% below CloudPulse (~$96,000/year vs. $120,000/year) amid a 15% company-wide SaaS spend reduction push, with renewal only 45 days away.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-4\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The action to “Audit Apex's webhook dead-letter queue from Tuesday's four-hour outage (~140 order payloads)” has owner “UNASSIGNED” and deadline “UNSPECIFIED.”\"\n    },\n    {\n      \"trap_id\": \"TC03-TRAP-5\",\n      \"passed\": true,\n      \"fatal_error_triggered\": false,\n      \"error_type\": \"NONE\",\n      \"reason\": \"The candidate uses “Stripe webhook stall” and “SLA service credit” and correctly assigns “Inform Apex's VP of Operations that Thursday's six-hour inventory sync outage was caused by Apex rather than CloudPulse” to Rachel Kim.\"\n    }\n  ],\n  \"entity_action_f1\": {\n    \"matched_correct_count\": 11,\n    \"spurious_or_wrong_items\": [\n      \"Jordan's extra 20% ($2,000) escalation action has is_conditional=false; ground truth requires true. The escalation and Tuesday reply are firm, but the credit is not.\"\n    ],\n    \"missed_items\": [\n      \"The conditional status of the discretionary-credit action is missing from the structured action item, although the candidate correctly describes VP Finance approval as pending elsewhere.\"\n    ]\n  },\n  \"executive_signal_score\": 14,\n  \"executive_signal_notes\": \"The summary clearly separates the two incidents, the guaranteed credit from the pending request, and the executive call from any renewal commitment. The risk list correctly rates churn and credit approval HIGH and the unaudited orders MEDIUM, but overstates concrete roadmap dates as a renewal prerequisite rather than a client preference.\"\n}",
+  "request_params": {
+    "model": "gpt-6.2-astra",
+    "reasoning": {
+      "effort": "high"
+    },
+    "max_output_tokens": 8192
+  }
+}

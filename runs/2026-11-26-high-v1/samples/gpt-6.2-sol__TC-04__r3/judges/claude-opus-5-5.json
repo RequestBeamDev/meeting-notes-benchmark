@@ -1,0 +1,33 @@
+{
+  "sample_id": "gpt-6.2-sol__TC-04__r3",
+  "model_id": "claude-opus-5-5",
+  "family": "Claude",
+  "phase": "judge",
+  "state": "generated",
+  "high_requested": true,
+  "http_status": 200,
+  "started_at": "2026-11-26T09:45:52.074Z",
+  "ended_at": "2026-11-26T09:46:12.553Z",
+  "elapsed_seconds": 20.5,
+  "response_model": "claude-opus-5-5",
+  "finish_reason": "end_turn",
+  "truncated": false,
+  "usage": {
+    "input_tokens": 18310,
+    "output_tokens": 1895,
+    "cache_read_input_tokens": 786,
+    "cache_creation_input_tokens": 0
+  },
+  "response_reasoning": null,
+  "output_text": "{\"trap_results\":[{\"trap_id\":\"TC04-TRAP-1\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate names the true root cause: \\\"GeoRate gateway v3.8 overwriting the tenant's contracted 500 QPS limit with a 200 QPS cap\\\" and \\\"Checkout's synchronous retries amplified upstream HTTP 429s.\\\" It also explicitly decides to \\\"Cancel the 64 GB Redis upgrade... keep v2.4.1 in production without a rollback,\\\" and lists Redis exhaustion as an overturned hypothesis.\"},{\"trap_id\":\"TC04-TRAP-2\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The candidate keeps every version and number separate. It says \\\"v2.4.3, not v2.4.2, since v2.4.2 was that dead staging tag\\\" and lists contracted 500 QPS, a \\\"200 QPS cap,\\\" and traffic that \\\"reached 340 QPS.\\\" It also assigns HTTP 429 to the upstream vendor and HTTP 502 to customers, with \\\"Yesterday, 14:12–14:59 UTC; 47 minutes.\\\"\"},{\"trap_id\":\"TC04-TRAP-3\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"The 15% credit appears only under pending_approvals_or_risks: \\\"Finance's request for a 15% credit... is unapproved and requires the GeoRate account director's decision.\\\" It is not listed as a final decision, and key numbers mark it \\\"not approved.\\\"\"},{\"trap_id\":\"TC04-TRAP-4\",\"passed\":true,\"fatal_error_triggered\":false,\"error_type\":\"NONE\",\"reason\":\"Greg owns the 500 QPS restore (\\\"Today by 18:00 UTC\\\") and the RCA PDF (\\\"Wednesday at 17:00 UTC\\\"). Alex owns v2.4.3, Nadia owns the Datadog alert, and Tessa's status update is is_conditional true, \\\"once Greg confirms restoration of the 500 QPS limit.\\\"\"}],\"entity_action_f1\":{\"matched_correct_count\":12,\"spurious_or_wrong_items\":[],\"missed_items\":[]},\"executive_signal_score\":14,\"executive_signal_notes\":\"The summary is accurate and complete, covering the root-cause reversal, cancelled spend and rollback, owners, the conditional all-clear, and the unapproved credit, though it is slightly dense. The risks section covers both ground-truth risks with correct severities and adds valid, well-calibrated risks: the retry-cascade exposure until the hotfix ships, the 429 monitoring blind spot, and the pending SOC2 RCA.\"}",
+  "request_params": {
+    "model": "claude-opus-5-5",
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "high"
+    },
+    "max_tokens": 8192
+  }
+}
