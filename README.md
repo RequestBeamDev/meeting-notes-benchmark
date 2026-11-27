@@ -2,9 +2,9 @@
 
 Experiment inputs and results of the **RequestBeam meeting-notes extraction benchmark**, run `2026-11-26-high-v1`. The benchmark was designed and run by the [RequestBeam](https://requestbeam.com) research team.
 
-Analysis and model recommendations: **[RequestBeam 专题：2026 大模型会议纪要实测](https://requestbeam.com/cn/blog/llm-meeting-notes-benchmark-2026)**
+Analysis and model recommendations: **[RequestBeam Meeting Notes Benchmark 2026](https://requestbeam.com/cn/blog/llm-meeting-notes-benchmark-2026)**
 
-本仓库是 RequestBeam 研究团队会议纪要结构化提取评测的实验依据与结果数据，分析结论见上方专题页面。
+This repository contains only the experiment inputs and result data. For findings and model selection guidance, see the article linked above.
 
 ## Contents
 
