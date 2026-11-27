@@ -1,0 +1,12 @@
+Copyright (c) 2026 RequestBeam
+
+The data, prompts, transcripts and ground-truth files in this repository
+(everything outside the scoring/ directory) are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+You are free to share and adapt this material for any purpose, including
+commercially, provided you give appropriate credit ("RequestBeam Meeting Notes
+Benchmark", with a link to https://github.com/RequestBeamDev/meeting-notes-benchmark),
+provide a link to the license, and indicate if changes were made.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
